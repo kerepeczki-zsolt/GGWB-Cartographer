@@ -8,7 +8,7 @@ Leírás: LIGO-szintű matematikai jelfeldolgozó mag a gyökérkönyvtárhoz.
 """
 
 import numpy as np
-from scipy.signal import butter, filtffilt, welch
+from scipy.signal import butter, filtfilt, welch
 
 def butter_bandpass(lowcut, highcut, fs, order=4):
     """
@@ -24,11 +24,11 @@ def butter_bandpass(lowcut, highcut, fs, order=4):
 def apply_bandpass_filter(data, lowcut, highcut, fs, order=4):
     """
     Fáziseltolódás-mentes Butterworth sáváteresztő szűrés alkalmazása.
-    A filtffilt függvény kétszer futtatja le a szűrőt (előre és hátra),
+    A filtfilt függvény kétszer futtatja le a szűrőt (előre és hátra),
     így a jel fázisa matematikailag teljesen érintetlen marad.
     """
     b, a = butter_bandpass(lowcut, highcut, fs, order=order)
-    filtered_data = filtffilt(b, a, data)
+    filtered_data = filtfilt(b, a, data)
     return filtered_data
 
 def whiten_signal(data, fs, dt=1.0):
