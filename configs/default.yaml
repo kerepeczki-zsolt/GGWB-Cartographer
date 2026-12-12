@@ -7,7 +7,7 @@ reproducibility:
 
 # 1.1 Elérési utak (Nincs több hard-coded path a kódokban!)
 paths:
-  base_dir: "C:/Users/vivob/Desktop/GGWB_FINAL_V12"
+  base_dir: "."  # a repó gyökeréhez képest értendő, nem gépspecifikus
   raw_data: "data/raw"
   processed_data: "data/processed"
   splits: "data/splits"

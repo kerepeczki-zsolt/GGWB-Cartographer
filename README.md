@@ -1,4 +1,4 @@
-﻿# GGWB-Cartographer V12 - H1: 91.67% Accuracy (Verified: 2026-02-08)
+# GGWB-Cartographer V12 - H1: 91.67% Accuracy (Verified: 2026-02-08)
 
 ##  Projekt Áttekintés
 Ez a verzió a gravitációs hullám csillagászat zajszűrési folyamatait (glitch detection) emeli kutatási szintre. A rendszer megfelel a nemzetközi reviewer elvárásoknak, különös tekintettel a reprodukálhatóságra és az adatkezelés tisztaságára.
@@ -28,6 +28,16 @@ Ez a verzió a gravitációs hullám csillagászat zajszűrési folyamatait (gli
 2. python scripts/baseline_model.py
 3. python scripts/train_v12.py
 4. python scripts/blind_test_v12.py
+
+## Validációs állapot és ütemterv
+
+A fenti 91,67%-os blind-test eredmény bizonyítékcsomagja (osztályeloszlás,
+mintaszám, konfúziós mátrix számokkal, ROC-AUC, PR-AUC, adatszivárgás-
+ellenőrzés) még összeállítás alatt áll; az eredményt addig előzetesnek kell
+tekinteni. A rendszer valóban működőképessé és reprodukálhatóvá tételéhez
+szükséges célokat és lépéseket a [ROADMAP.md](ROADMAP.md) rögzíti, a
+repószerkezet áttekintését pedig a
+[docs/REPO_STRUCTURE_AUDIT.md](docs/REPO_STRUCTURE_AUDIT.md).
 
 ---
 **Status:** Reviewer-Ready / Publication Ready

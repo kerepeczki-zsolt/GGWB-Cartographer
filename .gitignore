@@ -1,4 +1,4 @@
-﻿__pycache__/
+__pycache__/
 *.pyc
 .pytest_cache/
 data/
@@ -6,3 +6,12 @@ results/
 archive/
 *.png
 .vscode/
+
+# Helyi adatok, naplók és modellfájlok (a már követett fájlokat ez nem törli)
+logs/*.log
+models/
+checkpoints/
+*.pth
+*.pt
+*.npy
+.env
