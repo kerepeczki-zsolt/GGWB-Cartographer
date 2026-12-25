@@ -1,5 +1,9 @@
 # GGWB-Cartographer
 
+[![CI](https://github.com/kerepeczki-zsolt/GGWB-Cartographer/actions/workflows/ci.yml/badge.svg)](https://github.com/kerepeczki-zsolt/GGWB-Cartographer/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
+
 [English](README.md) | **Magyar**
 
 ## Gravitációs hullám detektorok zajhibáinak (glitch) osztályozása, alpopulációi és diagnosztikája
@@ -22,6 +26,38 @@ végleges, nem hivatalos LIGO-termék.** Ez a leírás minden számot
 
 A nevező 2026-12-20-án 71-ről 63-ra csökkent definíciós rendezés miatt;
 a pipa 41 maradt. **Ez nem modelljavulás**, csak őszinte könyvelés.
+
+## Telepítés és gyors kezdés
+
+```bash
+git clone https://github.com/kerepeczki-zsolt/GGWB-Cartographer.git
+cd GGWB-Cartographer
+python -m pip install -r requirements.txt
+python -m pytest -q          # 15 automatikus teszt, csak szintetikus adat
+python examples/quickstart.py
+```
+
+Opcionális csomagok: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
+`pip install -e ".[model]"` (PyTorch, Pillow), `pip install -e ".[dev]"`.
+
+## Mi van — és mi nincs — ebben a repóban
+
+| Ebben a repóban van | Nincs ebben a repóban |
+|---|---|
+| Jelfeldolgozó mag (`ggwb/`): spektrogram-paraméterek, diagnosztika, ismeretlen-elutasítási mutatók, technoszignatúra-sablonok, nyilvános adatkapcsolatok | Tanított CNN-súlyok és a teljes tanítási folyamat (kísérleti, közzétételre még nem csomagolt) |
+| 15 automatikus teszt (`tests/test_*.py`), CI Python 3.11/3.12 alatt | A helyi HU/EN webes felület (nincs kész; Frame-olvasás nem igazolt, Q-nézet közelítő) |
+| Teljes állástáblázatok, módszertan, fejlesztési napló kudarcokkal | Az 5,5 GB-os tanítóarchívum (igazolhatóan linkelve: [DATA.hu.md](DATA.hu.md)) |
+| Adatjegyzék SHA-256 ellenőrző számokkal (`data/`) | Élő LIGO-kapcsolódás vagy sztochasztikus háttér keresése |
+
+> **Régi anyag figyelmeztetés.** A fejlesztés első szakaszának kísérleti
+> szkriptjei és szimulált tömbjei megmaradtak a repó gyökerében, valamint
+> a `scripts/`, `audits/`, `pipeline/`, `framework/`,
+> `LIGO_Gold_Standard/` és `LIGO_VALIDATED_DATA/` mappákban. Ezek csak
+> történeti anyagok: részben rögzített helyi útvonalakat, szintetikus
+> adatot és meghaladott állításokat tartalmaznak, **nem** részei a jelenlegi
+> rendszernek, a tesztek nem fedik őket, eredményként nem hivatkozhatók.
+> Lásd [docs/LEGACY.md](docs/LEGACY.md). A karbantartott kód a `ggwb/`,
+> a `tests/test_*.py` tesztekkel.
 
 ## Mit csinál a rendszer?
 
@@ -229,8 +265,31 @@ kori, időben nem találkoznak. Ez forráshiány, nem a módszer cáfolata.
 4. Segédcsatorna- és mérnökinapló-összekapcsolás, kiváltó ok
    összefoglalója.
 5. Sztochasztikus háttér keresése és élő kapcsolódás — csak működő
-   osztályozó után, külön engedéllyel.
+   osztályozó után, külön lépésben.
+
+## Útiterv
+
+Lásd [docs/ROADMAP.md](docs/ROADMAP.md): nyílt halmazú ismeretlen-elutasítás,
+bizonyított szintű bizonyíték nagy friss mintákon, segédcsatorna-összekapcsolás
+O3/O4-korszakú anyagon, a modellfolyamat csomagolása.
+
+## Köszönetnyilvánítás
+
+Ez a munka a Gravity Spy projekt (Zooniverse), a Gravitational Wave Open
+Science Center (GWOSC), a GWpy és a LIGO/Virgo/KAGRA detektorjellemzési
+irodalom nyilvános adataira és eszközeire épül; lásd
+[docs/REFERENCES.md](docs/REFERENCES.md). A tanítóadat CC BY 4.0 alatt,
+hivatkozással használt (lásd [DATA.hu.md](DATA.hu.md)). Ez független
+kísérleti projekt, nem hivatalos LIGO-termék, és a LIGO Scientific
+Collaboration jóváhagyását nem állítjuk.
+
+## Hivatkozás
+
+A szoftver használatakor kérjük, hivatkozzon a [CITATION.cff](CITATION.cff)
+fájlra (GitHub: „Cite this repository").
 
 ## Licenc
 
 MIT, lásd [LICENSE](LICENSE). Közreműködés: [CONTRIBUTING.md](CONTRIBUTING.md).
+Magatartási kódex: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+Biztonság: [SECURITY.md](SECURITY.md). Változásnapló: [CHANGELOG.md](CHANGELOG.md).

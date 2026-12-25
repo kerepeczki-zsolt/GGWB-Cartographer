@@ -26,3 +26,20 @@ welcome under the same honesty rules the project applies to itself.
 - Python 3.11+, standard library first; heavy dependencies (torch, gwpy) are
   optional extras, imported lazily.
 - Public functions carry docstrings stating inputs, outputs and limits.
+
+## Development setup
+
+```bash
+git clone https://github.com/kerepeczki-zsolt/GGWB-Cartographer.git
+cd GGWB-Cartographer
+python -m pip install -r requirements.txt
+python -m pytest -q
+python examples/quickstart.py
+```
+
+Maintained code is `ggwb/` with `tests/test_*.py`. Legacy exploratory
+material (repository root scripts, `scripts/`, `audits/`, `pipeline/`,
+`framework/`, simulated arrays) is historical only; see
+[docs/LEGACY.md](docs/LEGACY.md) before touching it. Please also read
+the [Code of Conduct](CODE_OF_CONDUCT.md) and update
+[CHANGELOG.md](CHANGELOG.md) for notable changes.

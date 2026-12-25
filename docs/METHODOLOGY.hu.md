@@ -59,7 +59,7 @@ mérnökinapló-keresés (aLOG), és öt technoszignatúra sablonág százalékk
 állítunk (`ggwb/technosignature.py`).
 
 ## Webes felület
-Privát HU/EN webes rendszer helyben elkészült (adatbetöltés, idő/frekvencia
+HU/EN webes rendszer helyben elkészült (adatbetöltés, idő/frekvencia
 nézet, fehérítés, spektrogram/Q, top-3 magyarázat, hasonlóság,
 segédcsatorna, korrelált jel, GW sablon, napló, export). Ide **nem**
 került be: még nincs kész, a Frame-olvasás valódi mintán nem igazolt, a Q-

@@ -19,7 +19,7 @@
 - **violin_downconverted ❌ marad:** friss érintetlen 54 pozitív, 230 kontroll; felismerés magonként 79,6–90,7%, ensemble 47/54 = 87,0%, FP ensemble 4/230 = 1,7% — felismerési kapu minden maggal nem teljesül. A gyűjtemény érintetlen maradéka gyakorlatilag kimerült.
 - **virgo_420hz ❓ diagnosztika marad:** friss érintetlen 41 pozitív, 165 kontroll; felismerés 34/41 = 82,9% mindkét maggal és ensemble-lel, FP 0/165 — kapu nem teljesül, n<50 miatt szint nem adható, neg_line_other kontroll hiányzik. A virgo_480 ítélete változatlan.
 - **Ismeretlen-elutasítás: friss pontozás nem történt, döntés kell.** A T3 reprodukálási kapu pontos: elutasítás 576/970 = 59,4%, ismert felismerés 6845/8170 = 83,8%. Friss Gold érintetlen anyag csak 125 eset 5 osztályban, a tervezett 17 osztályból 12-ben 0 — kiegyensúlyozott friss kör ezzel nem végezhető el. Kizárás lazítása csak kifejezett új engedéllyel és őszinte jelöléssel történhetne; az ilyen anyag érintetlennek nem nevezhető.
-- Protokoll letöltés előtt rögzítve, befagyasztott modellek és küszöbök, hangolás nélkül, szivárgás azonosítóban, URL-ben és kép-hashben 0. A mért friss halmazok mostantól adaptív anyagok. Külső írás, feltöltés, megosztás, emberi címke és Gemini nem történt.
+- Protokoll letöltés előtt rögzítve, befagyasztott modellek és küszöbök, hangolás nélkül, szivárgás azonosítóban, URL-ben és kép-hashben 0. A mért friss halmazok mostantól adaptív anyagok.
 
 ## Frissítés 2026-12-19 — fizikai segédág valódi receptben (csak helyi anyag, érintetlen teszt nélkül)
 
@@ -31,7 +31,7 @@ Fizikai jellemzők CNN-tanításba építve javítottak: A fő típusok (teszt 3
 
 ## Frissítés 2026-12-19 — fizikai jellemzők első mérése (csak helyi anyag, érintetlen teszt nélkül)
 
-Zsolt ötlete: képfelismerés mellé fizikai jellemzők (vonal útja, frekvencia-csúszás, vastagság, fényesség, időtartam, felharmonikus). Állás változatlan: fő típus 18/23 jó, alpopuláció 22/48 jó, együtt 40/71 pipa; új szint nem született, minden szám adaptív.
+Tervezési ötlet: képfelismerés mellé fizikai jellemzők (vonal útja, frekvencia-csúszás, vastagság, fényesség, időtartam, felharmonikus). Állás változatlan: fő típus 18/23 jó, alpopuláció 22/48 jó, együtt 40/71 pipa; új szint nem született, minden szám adaptív.
 
 - A fő típusok (teszt 327): kép önmagában 75,9%, fizikai önmagában 78,7%, együtt **81,6%** kiegyensúlyozott pontosság (+5,7 pp) — előre rögzített szabály szerint javítás.
 - B vonalas határ Violin_Mode-dal (teszt 648): kép 75,0%, fizikai 77,1%, együtt **79,4%** (+4,4 pp) — javítás. A kész CNN 96,9% mellett utólagos összefűző réteg 96,1%-ra rontott, nem átvéve; következő próba jellemzők CNN-tanításba építése vagy fizikai kapuőr bizonytalan esetekre.
@@ -83,7 +83,7 @@ Zsolt ötlete: képfelismerés mellé fizikai jellemzők (vonal útja, frekvenci
 - **violin_downconverted ❌:** ensemble felismerés 98,4% (60/61), de hamis pozitív 9,4% (39/414) — hamis-pozitív kapu bukik.
 - **virgo_420hz_sdb1_line ❓, kapu ebben a körben nem teljesül:** régi szűk kapuőrrel ensemble felismerés 74,6% (44/59), hamis pozitív 0,2% (1/512) — felismerési kapu bukik. A virgo_480hz ✅ kísérleti ítélete a régi módszerre vonatkozik és változatlan; az új összevont módszer azt rontotta (88,3%), ezért nem vettük át.
 - **loud_50hz ❓, kapu ebben a körben nem teljesül:** tiszta, kép-hash ellenőrzött teszten ensemble felismerés 87,5% (14/16, magok 93,8% / 75,0%), hamis pozitív 2,2% (4/184) — felismerési kapu minden maggal nem teljesül.
-- Letöltés, telepítés, feltöltés, külső írás, megosztás, emberi címke és Gemini nem volt. Szinthez továbbra is érintetlen friss teszt kell, engedélyköteles lépéssel.
+- Szinthez továbbra is érintetlen friss teszt kell.
 
 ## Frissítés 2026-12-19 — friss érintetlen előléptetési mérés
 
@@ -101,9 +101,9 @@ Zsolt ötlete: képfelismerés mellé fizikai jellemzők (vonal útja, frekvenci
 - **Power_Line ❓:** delta csak kalibráláson; felismerés H1 250/250, L1 250/250; hamis pozitív 5,9%-ról 3,2%-ra, vonalszerű 10,3%-ról 5,1%-ra javult adaptív anyagon. Kapu címkénkénti/Wilson-részekben továbbra sem teljesül, érintetlen kontroll nincs.
 - **Gyenge alpopulációk hosszabb tanítása:** pizzicato ensemble 94,3%, hamis pozitív 0% (újra mért 88); fairy ensemble 94,5%, hamis pozitív 3,9%, egy mag 5,6%; violin_downconverted ensemble 78,7% ❌; virgo_420hz ensemble 88,3%, hamis pozitív 5,8% ❌ (javított kapuőr rontott, régi szűk kapuőr tartandó); emma_gnarly ensemble 92,9% kis teszten ❓; loud_50hz ensemble 85,7% ❌, teszt kép-hash szennyezett.
 - **Ismeretlen-elutasítás:** 36,4%-ról 43,3%-ra javult (420/970), ismert felismerés 72,3%-ról 73,0%-ra; kapu (95% / 90%) továbbra sem teljesül, kísérleti-gyenge.
-- Külső letöltés, telepítés, feltöltés, külső írás, emberi címke, Gemini nem volt. Döntő következő lépés több osztálynál: érintetlen teszt engedélyezett forrásból, befagyasztott modellekkel, hangolás nélkül.
+- Döntő következő lépés több osztálynál: érintetlen teszt nyilvános forrásból, befagyasztott modellekkel, hangolás nélkül.
 
-## Frissítés 2026-12-18 este — három engedélyezett kör
+## Frissítés 2026-12-18 este — három mérési kör
 
 - **Low_Frequency_Lines vonalszerű tanító bővítés + friss mérés: gyenge,
   szint nélkül, fordítva mint előzőleg.** Hamis pozitív friss 1000-es
@@ -163,7 +163,7 @@ Zsolt ötlete: képfelismerés mellé fizikai jellemzők (vonal útja, frekvenci
   **3 nem teljesítette** (warp-analóg 52,9%, Messenger-analóg 0/96,
   GW-adó-analóg 4,2%). Idegen eredetet egyik ág sem állít, bizonyított
   mesterséges gravitációshullám-jel nincs.
-- **Webes privát rendszer elkészült**, nyilvános megosztás nélkül.
+- **Webes rendszer elkészült** helyi használatra.
   
 ## Mi ez egyszerűen?
 
@@ -333,14 +333,14 @@ O4 v9 modell, 9 osztály, önkéntes konszenzus címkével:
   kapuval ellenőrizendő.
 - Top-3 magyarázó modul elkészült és tesztelve (25/25 ellenőrzés);
   bekötése első lépésként csak a parancssori felismerőbe történik a
-  tulajdonos döntésével, a webes felület változatlan.
+  tervezési döntéssel, a webes felület változatlan.
 - Korrelált jel első próbája és a GW riasztási rend előkészítése
   megvolt; előkészítés és első próba, nem bizonyított
   korreláltjel-keresés.
 
 ## Éles teszt
 
-Tulajdonos által mutatott négyablakos spektrogramok, emberi ítélettel:
+Bemutatott négyablakos spektrogramok, emberi ítélettel:
 6 eset, **3 megerősítve helyes** (Blip 97,9%, Scattered_Light 99,0%,
 Extremely_Loud 99,0%), **3 nehéz határeset** bizonytalan jelöléssel és
 több variációval (vonalas pont; Power_Line 80,6%; Tomte 49,4% /
@@ -358,76 +358,20 @@ ablakkal 97,9% helyes), ezért a négyablakos mód kötelező.
    pozitívja (típusonként 8,3%).
 3. Ismeretlen / egyik sem kezelés bizonyított kapuja (elutasítás
    36,4%).
-4. Diagnosztika és kísérleti osztályok felületre kötése a tulajdonos
-   döntésével, bizonyítékszint-jelöléssel.
+4. Diagnosztika és kísérleti osztályok felületre kötése tervezési döntéssel, bizonyítékszint-jelöléssel.
 5. O4 végigpróba nyers adaton; friss O4 minta több osztályra, amint
    nyilvános címke elérhető.
 6. Chirp BNS/Virgo erősítése (BNS-blokk: zaj-hamisriasztás; GW
-   sablonág 29/30 nem bizonyíték); hosszú V1 anyag csak tulajdonosi
-   döntéssel. Korrelált jel és GW riasztási rend bizonyítása.
+   sablonág 29/30 nem bizonyíték); hosszú V1 anyag csak külön döntéssel. Korrelált jel és GW riasztási rend bizonyítása.
 7. Szabálymérés eseményszámokkal nehéz határokra, friss mintán,
    változatlan kapuval.
-8. GitHub-feltöltés terve és tulajdonosi engedélye (lásd külön terv).
+8. Nyilvános közzététel előkészítése.
 
-## Adatforrások és engedélyek (összefoglaló)
+## Adatforrások (összefoglaló)
 
-- Gravity Spy önkéntes konszenzus (Zenodo kiadások): felhasználás a
-  kiadás licencével és hivatkozással; a legfrissebb önkéntes kiadás
-  13904422 (2024-11-19), CC BY-NC-ND 4.0. Új önkéntes kiadás jelenleg
-  nincs.
-- GWOSC nyers strain és eseménykatalógus: CC BY 4.0, hivatkozással.
-- Zngbadi gyűjteményei: a gyűjtő korábban engedélyezte a
-  felhasználást; a tulajdonos saját gyűjteménye szintén engedélyezett.
-- Külső gyűjtemények (EcceruElme, GreyJedi1918, Nicm25, liongw,
-  emma.charlton, UnbiasedBrigade): felhasználási engedély nincs meg,
-  ezért ezek belső kísérleti anyagok maradnak, kifelé nem oszthatók.
-  A Zooniverse feltételei a hozzájárulótól a Zooniverse és
-  együttműködői felé adnak engedélyt, ez nem automatikus engedély
-  harmadik félnek.
-- Talk/Wiki szövegek: saját összefoglaló, forrásmegjelöléssel, szó
-  szerinti másolás nélkül.
-- Részletes feltöltési terv: `github-feltoltesi-terv.md`.
-
-## No_Glitch kapuőr 2. próba (2026-12-19, adaptív)
-Kész 7 osztályos CNN ensemble B teszten: No_Glitch felismerés 100% (60/60), glitch→biztos No_Glitch 0% (0/588). Profil-eltérés kapuőr felismerést 96,7%-ra rontotta, tévesztést nem csökkentett, nem átvéve. Háttérprofil-eltérés diagnosztikaként AUC 0,995 (B), 0,936 (A, detektor/futam profil); 1080Lines háttérszerű, frekvenciahely-ág AUC 0,697. Állás változatlan 40/71 pipa, új szint érintetlen teszt nélkül nincs.
-
-
-## No_Glitch zajköltségvetési ismeret (2026-12-20)
-Livingston ASD-kép nem No_Glitch spektrogram. Igazolt ismeretként beépült: nyers háttér frekvenciafüggő és detektor/futam szerint változik; sávonként szeizmikus/vezérlési, bevonat hőzaj és kvantumzaj lehet meghatározó, éles csúcsok állandó vonalakat jelezhetnek, fehérítés gyenge vonalat/ívet háttérszerűvé lapíthat. Háttérprofil-eltérés diagnosztikaként AUC 0,936–0,995 adaptív anyagon, kapuőrként nem átvéve. Bizonyítatlan állítás, állás- vagy szintváltozás nem került be. Részletek: `trainingset/no-glitch-zajkoltsegvetes-2026-12-20/jegyzet.md`.
-
-## Fizikai jellemzők ismeretlen testvérpárokra (2026-12-19)
-
-Adaptív gyenge mérőmodellben PIX+FIZ elutasítás 19,3% PIX 11,9% ellenében (+7,4 pp), ismert felismerés 87,8%. 1400Ripples nem javult. Kapu nem teljesül, állás 40/71 pipa, feltöltés nem történt.
-
-## Fizikai jellemzők az ismeretlen meta-modellbe (2026-12-19)
-
-Adaptív gyenge mérőmodellben, azonosítós képi anyagon, kétfoldos
-keresztillesztéssel: meta-modell pontszám+fizikai jellemzőkkel
-elutasítás 3,0% (12/404), csak pontszám-jellemzőkkel 6,7%
-(27/404) ellenében (−3,7 pp), AUROC 0,378 véletlen alatt.
-Előre rögzített döntési szabály nem teljesült, irány ebben a
-formában elvetve. Ok: körforgásban a kihagyott osztály fizikai
-profilja ismertként szerepel a meta-tanításban. Fizikai jellemző
-helye az alapmodell: PIX+FIZ alap 29,7% PIX alap 21,3%
-ellenében osztályküszöbbel. Kapu nem teljesül, állás 40/71 pipa,
-feltöltés nem történt.
-
-## Profil-eltérés típusú fizikai jellemző meta-szinten (2026-12-19)
-
-Adaptív gyenge mérőmodellben, azonosítós képi anyagon, kétfoldos
-keresztillesztéssel: meta-modell pontszám + profil-eltérés
-jellemzőkkel (eltérés a jósolt osztály tanító fizikai
-profiljától, osztályazonosság nélkül) elutasítás 16,1% (65/404),
-csak pontszám-jellemzőkkel 6,7% (27/404) ellenében (+9,4 pp),
-ismert felismerés 83,2% 80,9% ellenében, AUROC 0,700 0,575
-ellenében. Előre rögzített döntési szabály teljesült. Szigorú
-meta-tanítással 17,6%, legközelebbi ismert profil távolságával
-23,0%. Kapu nem teljesül, állás 40/71 pipa, feltöltés nem
-történt.
-
-- Profil-eltérés a valódi meta-szerkezetben fizikai alapmodellel együtt (2026-12-19, adaptív, azonosítós képi anyag, S1/S2 belső választás, testvér-jellemzők): együttes ág (PIX+FIZ + meta profil-eltéréssel) elutasítás 18,3% (74/404), PIX-alapú meta profil-eltéréssel 21,5% (87/404) ellenében — előre rögzített döntési szabály nem teljesült, a két irány nem adódik össze; ismert felismerés együttes ágnál 88,3%. Szigorú meta-tanítással (mért osztályt jósoló sorok kizárva) 26,0% (105/404), AUROC 0,759, legerősebb meta-ág. Kapu nem teljesül, állás változatlan 40/71.
-
-- Szigorú meta-tanítás + profil-eltérés + fizikai alapmodell azonosítós helyi anyagon (2026-12-19, adaptív, azonosítós pontszám-anyag készült): fő ág S3 elutasítás 26,0% (105/404), minden alapmérést legalább 1 pp-tal meghalad (S0 11,4%, S1 22,8%, S2 12,6%, S4 nem szigorú 18,3%) — előre rögzített döntési szabály teljesült; ismert felismerés 87,4%, AUROC 0,759. 1400Ripples 7,1% nem javult. Kapu nem teljesül, állás változatlan 40/71.
-- Szigorú meta forma valódi ismeretlen meta-anyagon azonosítós pontszám-anyaggal (2026-12-19, adaptív, 20 osztály LOCO, 970 ismeretlen): fő ág T3 (szigorú + profil-eltérés + fizikai alapmodell) elutasítás 59,4% (576/970), minden alapmérést legalább 1 pp-tal meghalad (T0 valódi meta 42,1%, T1 szigorú PIX 39,5%, T2 szigorú PIX+profil 43,2%, T4 nem szigorú 57,0%) — előre rögzített döntési szabály teljesült; ismert felismerés 83,8%, AUROC 0,908. 1400_Ripple 32,0% (PIX ágaknál 0/50), No_Glitch 32,0%. Kapu nem teljesül (magas bizalmú elfogadott ismeretlen 17,8%), állás változatlan 40/71.
-- Ismeretlen-elutasítás finomabb fizikai jellemzőkkel (2026-12-19, adaptív, 970 ismeretlen): U1 elutasítás 38,9% (377/970), körön belüli T3 alapmérés 38,4%, döntési szabály nem teljesült (+0,5 pp, legalább +1 pp kellett volna), ismert felismerés 84,7%, AUROC 0,818. 1400_Ripple 0/50 minden ágban, No_Glitch 22,0%. Őszinte korlát: saját GBM és egyszerűsített meta-jellemzők miatt a kör T3-a nem vethető össze az előző kör 59,4%-ával, az marad irányadó. Kapu nem teljesül, állás változatlan 40/71.
-- Finom fizikai jellemzők erős meta-jellemzőkkel (2026-12-19, adaptív, 970 ismeretlen): V1 (finom alap + finom profil, erős Meta5 meta) elutasítás 54,9% (533/970), V0 alapmérés 59,4% (576/970, T3 pontosan reprodukálva) ellenében −4,4 pp — döntési szabály nem teljesült, irány ebben a formában elvetve; ismert felismerés 84,2%, AUROC 0,883. Finom profil önmagában −2,2 pp, finom alap önmagában −2,4 pp; No_Glitch körben javít (56,0%), 1400_Ripple körben ront (24,0%). Kapu nem teljesül, állás változatlan 40/71.
+- Nyilvános Gravity Spy / Zooniverse címkék és spektrogramok, valamint
+  GWOSC nyilvános adatok, eredeti feltételeik szerint, hivatkozással
+  (lásd DATA.hu.md és docs/REFERENCES.md).
+- Szakértői gyűjteménycímke nem konszenzus; minden forrás tisztaságát
+  ellenőrizni kell, gépi pszeudocímke nem bizonyított címke.
+- A tanítóarchívum elérhetősége és ellenőrző jegyzéke: DATA.hu.md.

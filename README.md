@@ -1,5 +1,9 @@
 # GGWB-Cartographer
 
+[![CI](https://github.com/kerepeczki-zsolt/GGWB-Cartographer/actions/workflows/ci.yml/badge.svg)](https://github.com/kerepeczki-zsolt/GGWB-Cartographer/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
+
 **English** | [Magyar](README.hu.md)
 
 ## Classification, subpopulations and diagnostics of gravitational-wave detector glitches
@@ -23,6 +27,38 @@ honestly, including failures.
 The denominator fell from 71 to 63 on 2026-12-20 due to definition
 cleanup; ticks stayed at 41. **That is not a model improvement**, only
 honest bookkeeping.
+
+## Installation and quickstart
+
+```bash
+git clone https://github.com/kerepeczki-zsolt/GGWB-Cartographer.git
+cd GGWB-Cartographer
+python -m pip install -r requirements.txt
+python -m pytest -q          # 15 automated tests, synthetic data only
+python examples/quickstart.py
+```
+
+Optional extras: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
+`pip install -e ".[model]"` (PyTorch, Pillow), `pip install -e ".[dev]"`.
+
+## What is — and is not — in this repository
+
+| In this repository | Not in this repository |
+|---|---|
+| Signal-processing core (`ggwb/`): spectrogram parameters, diagnostics, unknown-rejection metrics, technosignature templates, public-data clients | Trained CNN weights and the full training pipeline (experimental, not yet packaged for release) |
+| 15 automated tests (`tests/test_*.py`), CI on Python 3.11/3.12 | The local HU/EN web interface (unfinished; Frame reading unverified, Q view approximate) |
+| Full status tables, methodology, development log with failures | The 5.5 GB training archive (linked verifiably in [DATA.md](DATA.md)) |
+| Data manifest with SHA-256 checksums (`data/`) | Any live LIGO connection or stochastic-background search |
+
+> **Legacy material warning.** Early exploratory scripts and simulated
+> arrays from the first development phase remain in the repository root
+> and in `scripts/`, `audits/`, `pipeline/`, `framework/`,
+> `LIGO_Gold_Standard/` and `LIGO_VALIDATED_DATA/`. They are historical
+> material only: some contain hard-coded local paths, synthetic data and
+> superseded claims, and they are **not** part of the current system,
+> are not covered by the tests, and must not be cited as results.
+> See [docs/LEGACY.md](docs/LEGACY.md). The maintained code is `ggwb/`
+> with `tests/test_*.py`.
 
 ## What the system does
 
@@ -227,8 +263,31 @@ refutation of the method.
 4. Auxiliary-channel and engineering-log linkage, probable-cause
    summaries.
 5. Stochastic-background search and live connection — only after a
-   working classifier, with separate permission.
+   working classifier.
+
+## Roadmap
+
+See [docs/ROADMAP.md](docs/ROADMAP.md): open-set unknown rejection,
+proven-level evidence on large fresh samples, auxiliary-channel
+linkage on O3/O4-era material, and packaging of the model pipeline.
+
+## Acknowledgements
+
+This work builds on public data and tools from the Gravity Spy project
+(Zooniverse), the Gravitational Wave Open Science Center (GWOSC), GWpy
+and the LIGO/Virgo/KAGRA detector-characterisation literature; see
+[docs/REFERENCES.md](docs/REFERENCES.md). Training data are used under
+CC BY 4.0 with attribution (see [DATA.md](DATA.md)). This is an
+independent experimental project, not an official LIGO product, and no
+endorsement by the LIGO Scientific Collaboration is claimed.
+
+## Citation
+
+If you use this software, please cite it via [CITATION.cff](CITATION.cff)
+(GitHub: "Cite this repository").
 
 ## License
 
 MIT, see [LICENSE](LICENSE). Contributing: [CONTRIBUTING.md](CONTRIBUTING.md).
+Code of conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+Security: [SECURITY.md](SECURITY.md). Changelog: [CHANGELOG.md](CHANGELOG.md).

@@ -132,7 +132,7 @@ kori, időben nem találkoznak. Ez forráshiány, nem a módszer cáfolata.
 
 # Történeti részlet (2026-12-17) — 1000-es és O4 friss mérés
 
-Mérés lefutott: 1000-es O1–O3 minta használható 13174/13443 esemény, kizárt 269, letöltési hiba 12 kép. O4 friss minta használható 2641/2794, kizárt 153, letöltési hiba 4 kép, 120 eseményhez nem volt kép-cím. Kapu változatlan: felismerés legalább 90% kísérleti, legalább 95% bizonyított szint, hamis pozitív legfeljebb 5%, legalább 90% bizalmú hamis pozitív legfeljebb 2%, Wilson 95% felső legfeljebb 10%. Gépi címkével nem pótoltunk. Senkinek nem írtunk, semmit nem osztottunk meg kifelé, GitHubra nem töltöttünk fel, emberi címkét nem kértünk, Geminit nem használtunk, a space nem módosult.
+Mérés lefutott: 1000-es O1–O3 minta használható 13174/13443 esemény, kizárt 269, letöltési hiba 12 kép. O4 friss minta használható 2641/2794, kizárt 153, letöltési hiba 4 kép, 120 eseményhez nem volt kép-cím. Kapu változatlan: felismerés legalább 90% kísérleti, legalább 95% bizonyított szint, hamis pozitív legfeljebb 5%, legalább 90% bizalmú hamis pozitív legfeljebb 2%, Wilson 95% felső legfeljebb 10%. Gépi címkével nem pótoltunk.
 
 ## O4 friss mérés, elsődleges O4 v9 modell
 

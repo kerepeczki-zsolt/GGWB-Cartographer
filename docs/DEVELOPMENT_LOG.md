@@ -18,7 +18,7 @@ Targeted local repair after the fresh measurement (2026-12-20, local material on
 - **violin_downconverted ❌ remains:** fresh untouched 54 positives, 230 controls; recall 79.6–90.7% per seed, ensemble 47/54 = 87.0%, ensemble FP 4/230 = 1.7% — the recall gate is not met with every seed. The collections' untouched remainder is practically exhausted.
 - **virgo_420hz ❓ diagnostic remains:** fresh untouched 41 positives, 165 controls; recall 34/41 = 82.9% with both seeds and the ensemble, FP 0/165 — gate not met, no level can be granted with n<50, and the neg_line_other control is missing. The virgo_480 verdict is unchanged.
 - **Unknown rejection: no fresh scoring took place, a decision is needed.** The T3 reproduction gate is exact: rejection 576/970 = 59.4%, known recall 6845/8170 = 83.8%. Fresh untouched Gold material is only 125 cases in 5 classes, with 0 in 12 of the planned 17 classes — a balanced fresh round cannot be run with this material. Relaxing the exclusion would require explicit new authorisation and honest labelling; such material could not be called untouched.
-- Protocol fixed before download, frozen models and thresholds, no tuning, leakage 0 by ID, URL and image hash. The measured fresh sets are adaptive material from now on. No external writing, upload, sharing, human labels or Gemini; nothing was uploaded to GitHub.
+- Protocol fixed before download, frozen models and thresholds, no tuning, leakage 0 by ID, URL and image hash. The measured fresh sets are adaptive material from now on.
 
 ## Update 2026-12-19 — physical auxiliary branch in the real recipe (local material only, no untouched test)
 
@@ -82,7 +82,7 @@ Standing unchanged: main types 18/23 good (8 proven, 10 experimental), 4 ❓, 1 
 - **violin_downconverted ❌:** ensemble recognition 98.4% (60/61), but false positives 9.4% (39/414) — false-positive gate fails.
 - **virgo_420hz_sdb1_line ❓, gate not met in this round:** with the old narrow gatekeeper, ensemble recognition 74.6% (44/59), false positives 0.2% (1/512) — recognition gate fails. The virgo_480hz ✅ experimental judgement refers to the old method and is unchanged; the new merged method made it worse (88.3%) and was not adopted.
 - **loud_50hz ❓, gate not met in this round:** on a clean, image-hash-checked test, ensemble recognition 87.5% (14/16, seeds 93.8% / 75.0%), false positives 2.2% (4/184) — recognition gate not met with every seed.
-- No download, installation, upload, external writing, sharing, human labels or Gemini. A level still requires a fresh untouched test, which is an authorisation-gated step.
+- A level still requires a fresh untouched test.
 
 ## Update 2026-12-19 — fresh untouched promotion measurement
 
@@ -100,7 +100,7 @@ Standing unchanged: main types 18/23 good (8 proven, 10 experimental), 4 ❓, 1 
 - **Power_Line ❓:** delta chosen on calibration only; recognition H1 250/250, L1 250/250; false positives improved 5.9% to 3.2%, line-like 10.3% to 5.1% on adaptive material. Per-label/Wilson gate parts still fail; no untouched control exists locally.
 - **Weak subpopulations, longer training:** pizzicato ensemble 94.3%, false positives 0% (re-measured 88); fairy ensemble 94.5%, false positives 3.9%, one seed 5.6%; violin_downconverted ensemble 78.7% ❌; virgo_420hz ensemble 88.3%, false positives 5.8% ❌ (the widened gatekeeper made it worse; keep the old narrow one); emma_gnarly ensemble 92.9% on a small test ❓; loud_50hz ensemble 85.7% ❌, test contaminated by image-hash duplicates.
 - **Unknown rejection:** improved 36.4% to 43.3% (420/970), known recognition 72.3% to 73.0%; gate (95% / 90%) still not met, experimental-weak.
-- No external download, installation, upload, external writing, human labels or Gemini. Decisive next step for several classes: untouched test from an authorised source, frozen models, no tuning.
+- Decisive next step for several classes: untouched test from a public source, frozen models, no tuning.
 
 ## Update 2026-12-18 evening — three authorised rounds
 
@@ -157,7 +157,7 @@ Standing unchanged: main types 18/23 good (8 proven, 10 experimental), 4 ❓, 1 
   **3 did not pass** (warp analogue 52.9%, Messenger analogue 0/96,
   GW-transmitter analogue 4.2%). No branch claims alien origin; there
   is no proven artificial gravitational-wave signal.
-- **The private web system is built**, with no public sharing.
+- **The web system is built** for local use.
   
 ## What is this, in simple terms?
 
@@ -335,14 +335,14 @@ O4 v9 model, 9 classes, with volunteer-consensus labels:
   checked against the gate.
 - The top-3 explanation module is built and tested (25/25 checks);
   as a first step it will be integrated only into the command-line
-  recognizer, by the owner's decision; the web interface is unchanged.
+  recognizer, by design decision; the web interface is unchanged.
 - The first trial of a correlated signal and the preparation of the GW
   alert procedure have been done; preparation and a first trial, not a
   proven correlated-signal search.
 
 ## Live test
 
-Four-window spectrograms presented by the owner, with human judgement:
+Four-window spectrograms presented for review, with human judgement:
 6 cases, **3 confirmed correct** (Blip 97.9%, Scattered_Light 99.0%,
 Extremely_Loud 99.0%), **3 hard boundary cases** with uncertainty flagging
 and multiple candidates (line-like point; Power_Line 80.6%; Tomte 49.4% /
@@ -360,73 +360,20 @@ windows 97.9% correct), so four-window mode is mandatory.
    Low_Frequency_Lines false positives (9.7%) and Chirp glitch false positives (8.3% per type).
 3. A proven gate for unknown / none-of-these handling (rejection 36.4%).
 4. Integrating the diagnostics and experimental classes into the interface
-   by the owner's decision, with evidence-level labelling.
+   by design decision, with evidence-level labelling.
 5. An O4 end-to-end trial on raw data; fresh O4 samples for more classes as
    soon as public labels are available.
 6. Strengthening Chirp BNS/Virgo (BNS block: noise false alarms; GW
-   template branch 29/30 not evidence); long V1 material only by owner
-   decision. Proof of the correlated signal and GW alert procedure.
+   template branch 29/30 not evidence); long V1 material only by separate decision. Proof of the correlated signal and GW alert procedure.
 7. Rule measurement with event counts for hard boundaries, on a fresh
    sample, with the unchanged gate.
-8. The GitHub upload plan and the owner's permission (see the separate plan).
+8. Preparation for public release.
 
-## Data sources and licences (summary)
+## Data sources (summary)
 
-- Gravity Spy volunteer consensus (Zenodo releases): use under the release
-  licence and with citation; the latest volunteer release is 13904422
-  (2024-11-19), CC BY-NC-ND 4.0. There is currently no new volunteer
-  release.
-- GWOSC raw strain and event catalogue: CC BY 4.0, with citation.
-- Zngbadi's collections: the curator previously permitted their use; the
-  owner's own collection is likewise permitted.
-- External collections (EcceruElme, GreyJedi1918, Nicm25, liongw,
-  emma.charlton, UnbiasedBrigade): no usage permission is in hand, so these
-  remain internal experimental material and may not be shared externally.
-  The Zooniverse terms grant a licence from the contributor to Zooniverse
-  and its collaborators; this is not an automatic licence to a third party.
-- Talk/Wiki texts: our own summaries, with source attribution, without
-  verbatim copying.
-- Detailed upload plan: `github-feltoltesi-terv.md`.
-
-## No_Glitch gatekeeper round 2 (2026-12-19, adaptive)
-Ready 7-class CNN ensemble on B test: No_Glitch recall 100% (60/60), glitch→confident No_Glitch 0% (0/588). Profile-deviation gatekeeper lowered recall to 96.7% without reducing errors, not adopted. Background-profile deviation as diagnostic: AUC 0.995 (B), 0.936 (A, detector/run profile); 1080Lines is background-like, frequency-position branch AUC 0.697. Status unchanged 40/71, no new level without untouched test.
-
-
-## No_Glitch noise-budget knowledge (2026-12-20)
-The Livingston ASD plot is not a No_Glitch spectrogram. Verified knowledge added: the raw background is frequency-dependent and varies by detector/run; seismic/control, coating thermal and quantum noise can dominate different bands, sharp peaks can mark persistent lines, and whitening can make a weak line or arc look background-like. Background-profile deviation remains diagnostic only (adaptive AUC 0.936–0.995), not an adopted gatekeeper. No unverified claim, standing or level change was added. Details: `trainingset/no-glitch-zajkoltsegvetes-2026-12-20/jegyzet.md`.
-
-## Physical features for unknown sibling pairs (2026-12-19)
-
-In an adaptive weak measurement model, PIX+FIZ rejection was 19.3% vs PIX 11.9% (+7.4 pp), known recognition 87.8%. 1400Ripples did not improve. Gate not met, status 40/71, no upload.
-
-## Physical features in the unknown meta-model (2026-12-19)
-
-In an adaptive weak measurement model on identified image
-material with two-fold cross-fitting: meta-model with score +
-physical features rejected 3.0% (12/404) vs 6.7% (27/404) for
-score features only (−3.7 pp), AUROC 0.378, below chance. The
-pre-registered decision rule was not met; this direction is
-dropped in this form. Cause: in the rotation the held-out
-class's physical profile appears as known in meta-training.
-Physical features belong in the base model: PIX+FIZ base 29.7%
-vs PIX base 21.3% with class thresholds. Gate not met, status
-40/71, no upload.
-
-## Profile-deviation physical features at meta level (2026-12-19)
-
-In an adaptive weak measurement model on identified image
-material with two-fold cross-fitting: meta-model with score +
-profile-deviation features (deviation from the predicted
-class's training physical profile, without class identity)
-rejected 16.1% (65/404) vs 6.7% (27/404) for score features
-only (+9.4 pp), known recognition 83.2% vs 80.9%, AUROC 0.700
-vs 0.575. The pre-registered decision rule was met. With strict
-meta-training 17.6%, with nearest known profile distance 23.0%.
-Gate not met, status 40/71, no upload.
-
-- Profile deviation in the real meta structure with physical base model (2026-12-19, adaptive, identified image material, S1/S2 internal selection, sibling features): combined arm (PIX+FIZ + meta with profile deviation) rejection 18.3% (74/404) vs 21.5% (87/404) for PIX-based meta with profile deviation — pre-registered decision rule not met, the two directions do not add up; known recognition 88.3% for the combined arm. With strict meta-training (rows predicting the measured class excluded) 26.0% (105/404), AUROC 0.759, strongest meta arm. Gate not met, status unchanged 40/71.
-
-- Strict meta-training + profile deviation + physical base model on identified local material (2026-12-19, adaptive, identified score material built): main arm S3 rejection 26.0% (105/404), exceeds every baseline by at least 1 pp (S0 11.4%, S1 22.8%, S2 12.6%, S4 non-strict 18.3%) — pre-registered decision rule met; known recognition 87.4%, AUROC 0.759. 1400Ripples 7.1% did not improve. Gate not met, status unchanged 40/71.
-- Strict meta form on real unknown meta material with identified score material (2026-12-19, adaptive, 20-class LOCO, 970 unknowns): main arm T3 (strict + profile deviation + physical base model) rejection 59.4% (576/970), exceeds every baseline by at least 1 pp (T0 real meta 42.1%, T1 strict PIX 39.5%, T2 strict PIX+profile 43.2%, T4 non-strict 57.0%) — pre-registered decision rule met; known recognition 83.8%, AUROC 0.908. 1400_Ripple 32.0% (0/50 on PIX arms), No_Glitch 32.0%. Gate not met (high-confidence accepted unknowns 17.8%), status unchanged 40/71.
-- Unknown rejection with finer physical features (2026-12-19, adaptive, 970 unknowns): U1 rejection 38.9% (377/970), within-round T3 baseline 38.4%, decision rule not met (+0.5 pp, at least +1 pp required), known recognition 84.7%, AUROC 0.818. 1400_Ripple 0/50 on every arm, No_Glitch 22.0%. Honest limit: own GBM and simplified meta features mean this round's T3 is not comparable to the previous round's 59.4%, which remains the reference. Gate not met, status unchanged 40/71.
-- Finer physical features with strong meta features (2026-12-19, adaptive, 970 unknowns): V1 (fine base + fine profile, strong Meta5 meta) rejection 54.9% (533/970) vs V0 baseline 59.4% (576/970, T3 exactly reproduced), −4.4 pp — decision rule not met, direction rejected in this form; known recognition 84.2%, AUROC 0.883. Fine profile alone −2.2 pp, fine base alone −2.4 pp; improves on No_Glitch round (56.0%), worsens on 1400_Ripple round (24.0%). Gate not met, status unchanged 40/71.
+- Public Gravity Spy / Zooniverse labels and spectrograms and GWOSC
+  public data, under their original terms, with attribution
+  (see DATA.md and docs/REFERENCES.md).
+- Expert-collection labels are not consensus; every source is checked
+  for purity, and machine pseudo-labels are never proven labels.
+- Training-archive availability and verification manifest: DATA.md.

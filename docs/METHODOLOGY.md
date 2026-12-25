@@ -57,7 +57,7 @@ reporting percentage + uncertainty with human check; alien origin is never
 asserted (`ggwb/technosignature.py`).
 
 ## Web interface
-A private HU/EN web system exists locally (data loading, time/frequency
+A HU/EN web system exists locally (data loading, time/frequency
 view, whitening, spectrogram/Q, top-3 explanation, similarity, auxiliary
 channels, correlated signal, GW template, log, export). It is **not**
 included here: it is unfinished, Frame reading is unverified on real

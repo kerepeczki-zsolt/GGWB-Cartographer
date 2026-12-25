@@ -5,9 +5,11 @@ type: software
 authors:
   - family-names: "Kerepeczki"
     given-names: "Zsolt"
-version: "0.2.0-experimental"
+version: "0.3.0-experimental"
 date-released: "2026-12-25"
 license: MIT
+repository-code: "https://github.com/kerepeczki-zsolt/GGWB-Cartographer"
+url: "https://github.com/kerepeczki-zsolt/GGWB-Cartographer"
 abstract: >-
   Experimental per-detector, per-run classification of gravitational-wave
   detector glitches with subpopulations and diagnostics. Current honest
