@@ -1,35 +1,55 @@
-﻿# GGWB-Cartographer V12 - H1: 91.67% Accuracy (Verified: 2026-02-08)
+# GGWB-Cartographer
 
-##  Projekt Áttekintés
-Ez a verzió a gravitációs hullám csillagászat zajszűrési folyamatait (glitch detection) emeli kutatási szintre. A rendszer megfelel a nemzetközi reviewer elvárásoknak, különös tekintettel a reprodukálhatóságra és az adatkezelés tisztaságára.
+**Experimental research system — not a finished or validated production system.**
 
-##  Reviewer-Ready Bizonyítékok (Checklist)
+GGWB-Cartographer classifies gravitational-wave detector glitches (instrumental noise artefacts) by detector and observing run, with subpopulation diagnostics. It is built from public labels and public data sources. Its long-term goal is a transparent, reproducible noise-cartography layer that can support later searches for correlated unknown signals. It does **not** currently perform a stochastic gravitational-wave background (SGWB) search and has **no live LIGO connection**.
 
-### 1. Reprodukálhatóság (1.1 & 1.2)
-- **Determinisztikus futtatás:** Rögzített seed (42) minden modulban.
-- **Konfiguráció:** Központi configs/default.yaml fájl vezérli a rendszert.
-- **Szigorú struktúra:** Elkülönített mappaszerkezet az adatok, logok és modellek számára.
+Magyar leírás: [README.hu.md](README.hu.md) · Status and evidence: [docs/STATUS.md](docs/STATUS.md) · Reproducibility: [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md)
 
-### 2. Adatkezelés (2.1 & 2.2)
-- **Time-Series Split:** Nincs adatszivárgás (leakage). Szigorú időalapú Train (70%), Val (15%), Blind Test (15%) felosztás.
-- **Detektor-specifikáció:** H1 és L1 adatok külön kezelése a környezeti zajkülönbségek miatt.
+## Honest status (2026-12-25)
 
-### 3. Tudományos Eredmények (3.1 - 4.2)
-- **Baseline:** Random Forest viszonyítási alap rögzítve (ROC-AUC: 0.5532).
-- **V12 Pontosság:** A Blind Test során elért pontosság: 91.67%.
-- **Overfitting Kontroll:** A tanulási görbék alapján a generalizációs rés minimális (0.0681).
+| Measure | Result | Gate | Status |
+|---|---:|---:|---|
+| Active classes passing | 41/63 | — | experimental |
+| Main classes | 19/23 (8 proven, 11 experimental) | — | partial |
+| Active subpopulations | 22/40 (all experimental, 0 proven) | — | partial |
+| Known-class recognition (adaptive local set) | 83.1% | 90% | gate not met |
+| Unknown-signal rejection (adaptive local set) | 63.0% | 95% | gate not met |
+| High-confidence accepted unknowns | 16.2% | ≤2% | gate not met |
 
-##  Mellékelt Grafikonok (Bizonyítékok a logs/ mappában)
-1. **Tanulási Görbék:** learning_curves_v12.png
-2. **Konfúziós Mátrix:** blind_test_matrix_v12.png
+Eight additional rows are closed as "insufficient material" and are **not** counted as passes. Denominator changes from class-definition work are not model improvements. No class level is granted without a fresh, untouched test sample; adaptive-set numbers are development diagnostics, not final proof.
 
-##  Futtatási Sorrend
-1. python scripts/data_manager.py
-2. python scripts/baseline_model.py
-3. python scripts/train_v12.py
-4. python scripts/blind_test_v12.py
+## What is in this repository
 
----
-**Status:** Reviewer-Ready / Publication Ready
-**Author:** Kerepeczki Zsolt (GGWB Lead)
-**Date:** 2026-02-08
+- `ggwb/core_functions.py` — signal-processing core: zero-phase Butterworth band-pass filtering, spectral whitening (Welch PSD), and H1/L1 cross-correlation.
+- `tests/test_core_functions.py` — unit tests on synthetic signals (no detector data required).
+- `docs/STATUS.md` — measured status, evidence levels, and explicit non-claims.
+- `docs/REPRODUCIBILITY.md` — how to run the code and tests, data policy, and evaluation protocol.
+
+Training data are **not** included in this repository. Public source data remain under their original licences and terms (e.g. Gravity Spy / Zooniverse, GWOSC).
+
+## Quick start
+
+```bash
+python -m pip install -r requirements.txt
+python -m pytest tests/ -q
+```
+
+## Method in brief
+
+1. Detector- and run-specific classification of glitch main classes and subpopulations.
+2. Only certain labels are used for training; expert-collection labels are checked, machine pseudo-labels are never treated as proven labels.
+3. Every class carries an evidence level: proven (fresh untouched sample, all seeds pass the gate), experimental, insufficient material, or failing.
+4. Unknown-signal rejection is measured separately from known-class recognition, including the high-confidence error rate.
+5. Technosignature templates are reported with percentages and uncertainty; no extraterrestrial origin is claimed.
+
+## Known limitations
+
+- Unknown rejection (63.0%) is far below the 95% gate; the model was trained in a closed-set representation, so morphologically similar unknowns are often confidently absorbed into known classes.
+- Rare subpopulations lack enough certain material for untouched proof.
+- Auxiliary-channel data publicly available (O3/O4 subsets) do not overlap in time with the older local labelled material, so they could not yet be integrated.
+- Frame/Q handling in the private web interface is approximate and not validated on real samples.
+
+## Author
+
+Kerepeczki Zsolt. Volunteer contributor to Gravity Spy (Zooniverse user `soltere11`, ~47,000 classifications, level 3). No official new glitch-class discovery or co-authorship is claimed.
