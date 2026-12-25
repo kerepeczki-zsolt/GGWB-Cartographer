@@ -26,7 +26,7 @@ Eight additional rows are closed as "insufficient material" and are **not** coun
 - `docs/STATUS.md` — measured status, evidence levels, and explicit non-claims.
 - `docs/REPRODUCIBILITY.md` — how to run the code and tests, data policy, and evaluation protocol.
 
-Training data are **not** included in this repository. Public source data remain under their original licences and terms (e.g. Gravity Spy / Zooniverse, GWOSC).
+Training spectrograms (31,868 PNGs, 22 classes) are too large for Git, so the compressed, class-organised archive is linked verifiably in [DATA.md](DATA.md) (magyarul: [DATA.hu.md](DATA.hu.md)): author's copy on Google Drive (anyone-with-link, read-only), canonical public source on Zenodo (DOI 10.5281/zenodo.1476551, CC BY 4.0), and a SHA-256 manifest of every spectrogram in [`data/spectrogram-manifest.csv`](data/spectrogram-manifest.csv).
 
 ## Quick start
 
