@@ -1,55 +1,236 @@
 # GGWB-Cartographer
 
-**Kísérleti kutatási rendszer — nem kész, nem véglegesen bizonyított rendszer.**
+[English](README.md) | **Magyar**
 
-A GGWB-Cartographer gravitációs hullám detektorok zajhibáit (glitch) osztályozza detektoronként és futamonként, alpopuláció-diagnosztikával. Nyilvános címkékből és nyilvános adatforrásokból épül. Hosszú távú célja átlátható, reprodukálható zajtérkép, amely később korrelált ismeretlen jelek keresését támogathatja. Jelenleg **nem** végez sztochasztikus háttérkeresést (SGWB), és **nincs élő LIGO-kapcsolódása**.
+## Gravitációs hullám detektorok zajhibáinak (glitch) osztályozása, alpopulációi és diagnosztikája
 
-English: [README.md](README.md) · Állás és bizonyítékok: [docs/STATUS.md](docs/STATUS.md) · Reprodukálhatóság: [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md)
+**Állapot: 2026-12-25. Kísérleti kutatási rendszer — nem kész, nem
+végleges, nem hivatalos LIGO-termék.** Ez a leírás minden számot
+őszintén közöl, a kudarcokat is.
 
-## Őszinte állás (2026-12-25)
+## Összefoglaló számokban
 
-| Mutató | Eredmény | Kapu | Állapot |
-|---|---:|---:|---|
-| Aktív pipás sor | 41/63 | — | kísérleti |
-| Fő típus | 19/23 (8 bizonyított, 11 kísérleti) | — | részleges |
-| Aktív alpopuláció | 22/40 (mind kísérleti, bizonyított 0) | — | részleges |
-| Ismert felismerés (adaptív helyi anyag) | 83,1% | 90% | kapu nem teljesül |
-| Ismeretlen-elutasítás (adaptív helyi anyag) | 63,0% | 95% | kapu nem teljesül |
-| Magas bizalmú elfogadott ismeretlen | 16,2% | legfeljebb 2% | kapu nem teljesül |
+| Mutató | Érték |
+|---|---|
+| Aktív állás | **41/63 pipa** |
+| Fő típusok | **19/23 jó** (8 bizonyított, 11 kísérleti), 3 ❓, 1 ❌ |
+| Aktív alpopulációk | **22/40 jó**, mind kísérleti; bizonyított alpopuláció **0** |
+| Ismert felismerés (adaptív anyag) | **83,1%** |
+| Ismeretlen-elutasítás (adaptív anyag) | **63,0%** (kapu: 95% — nem teljesül) |
+| Magas bizalmú tévedés | **16,2%** (kapu: legfeljebb 2% — nem teljesül) |
+| Lezárt, kevés anyagú sor (✓*, nem pipa) | 8 |
 
-További 8 sor „lezárt, kevés anyag” jelölésű, ezek **nem** pipák. A nevező definíciós változása nem modelljavulás. Szint csak friss, érintetlen mintán, minden maggal teljesített kapu után adható; az adaptív számok fejlesztési diagnosztikák, nem végső bizonyítékok.
+A nevező 2026-12-20-án 71-ről 63-ra csökkent definíciós rendezés miatt;
+a pipa 41 maradt. **Ez nem modelljavulás**, csak őszinte könyvelés.
 
-## Mi van ebben a repóban
+## Mit csinál a rendszer?
 
-- `ggwb/core_functions.py` — jelfeldolgozó mag: fáziseltolás-mentes Butterworth sáváteresztő szűrés, spektrális fehérítés (Welch PSD), H1/L1 keresztkorreláció.
-- `tests/test_core_functions.py` — egységtesztek szintetikus jeleken (detektoradat nem kell hozzá).
-- `docs/STATUS.md` — mért állás, bizonyítékszintek, kifejezett nem-állítások.
-- `docs/REPRODUCIBILITY.md` — futtatás, adatpolitika, mérési protokoll.
+1. **Bemenet:** Gravity Spy spektrogramok négy időablakban
+   (0,5 / 1 / 2 / 4 másodperc), detektor- és futamjelöléssel.
+2. **Osztályozás:** konvolúciós neurális háló (CNN) típusonként és
+   alpopulációnként, százalékos bizalommal, top-3 jelölttel.
+3. **Diagnosztika:** fizikai jellemzők (vonal útja, frekvencia-csúszás,
+   vastagság, fényesség, időtartam, felharmonikus), háttérprofil-
+   eltérés, hasonlóság-keresés.
+4. **Ismeretlen-elutasítás:** testvér-őr és meta-modell próbálja
+   kiszűrni az ismeretlen jelet emberi ellenőrzésre (jelenleg gyenge,
+   lásd lent).
+5. **Technoszignatúra-sablonok:** 5 sablonág százalékkal és
+   bizonytalansággal; idegen eredetet a rendszer soha nem állít.
+   RAMAcraft és ismeretlen korrelált kitörés kísérleti kapun;
+   warp, Messenger és GW-adó bizonytalan.
+6. **Kimenet:** típus + bizalom százalék + diagnosztikai magyarázat +
+   bizonytalanság-jelölés.
 
-Tanítóadat **nincs** ebben a repóban. A nyilvános forrásadatok az eredeti licencük és feltételeik alatt maradnak (pl. Gravity Spy / Zooniverse, GWOSC).
+## Mérési rend (lépésről lépésre)
 
-## Gyors indítás
+1. Csak **biztos címkére** tanítunk; szakértői gyűjteménycímke nem
+   konszenzus, gépi pszeudocímke nem bizonyított címke.
+2. Tisztaság-ellenőrzés, deduplikálás (azonosító, URL, kép-hash),
+   negatív kontroll minden mérésnél; szivárgás 0 kell legyen.
+3. **Kísérleti kapu:** felismerés legalább 90%, hamis pozitív
+   legfeljebb 5%, legalább 90% bizalmú hamis pozitív legfeljebb 2%,
+   Wilson 95% felső korlát legfeljebb 10% — minden maggal és
+   ensemble-lel (több modell együttes döntésével).
+4. **Bizonyított kapu:** felismerés legalább 95% friss, érintetlen
+   mintán, minden maggal. Cél osztályonként legalább 500, lehetőleg
+   1000 friss teszt; 100–382 mintát végleges bizonyítéknak nem
+   fogadunk el.
+5. Protokoll a mérés előtt rögzítve, modellek és küszöbök
+   befagyasztva, hangolás a teszten tilos. A mért friss halmaz
+   utána adaptív anyagnak számít.
+6. Ismeretlen-elutasítási kapu: 95% elutasítás, 90% ismert
+   felismerés, legfeljebb 2% magas bizalmú tévedés.
 
-```bash
-python -m pip install -r requirements.txt
-python -m pytest tests/ -q
-```
+## Minden fő típus és alpopuláció
 
-## Módszer röviden
+A teljes táblázat darabszámokkal, tesztmintával, felismeréssel,
+hamis pozitívval és kapuítélettel:
+**[docs/STATUS_TABLE.hu.md](docs/STATUS_TABLE.hu.md)**
+(angolul: [docs/STATUS_TABLE.md](docs/STATUS_TABLE.md)).
 
-1. Detektor- és futamspecifikus osztályozás fő típusokra és alpopulációkra.
-2. Csak biztos címkére tanítunk; a szakértői gyűjteménycímkét is ellenőrizzük, gépi pszeudocímke soha nem bizonyított címke.
-3. Minden sor bizonyítékszintet kap: bizonyított (friss érintetlen minta, minden mag kapun), kísérleti, kevés anyag, vagy bukó.
-4. Az ismeretlen-elutasítást külön mérjük az ismert felismeréstől, a magas bizalmú tévedéssel együtt.
-5. Technoszignatúra-sablonok százalékkal és bizonytalansággal szerepelnek; idegen eredetet nem állítunk.
+## Fő típusok: tanító darabszám, teszt, felismerés, hamis pozitív, kapu
 
-## Ismert korlátok
+Tanító darabszám az adott osztály legerősebb modelljéből. Ahol több modell van, a táblázat a bizonyított vagy kísérleti szintet adó modellt mutatja. Ahol adat hiányzik: nincs adat.
 
-- Az ismeretlen-elutasítás (63,0%) messze van a 95%-os kaputól; a modell zárt halmazra tanult, ezért a hasonló ismeretlen jeleket gyakran magabiztosan ismert osztályba sorolja.
-- Ritka alpopulációknál nincs elég biztos anyag érintetlen bizonyításhoz.
-- A nyilvánosan elérhető segédcsatorna-adat (O3/O4 részhalmaz) időben nem találkozik a régebbi helyi címkézett anyaggal, ezért még nem építhető be.
-- A privát webes felület Frame/Q kezelése közelítő, valódi mintán nem igazolt.
+**2026-12-18 esti körök:** Low_Frequency_Lines friss felismerés 91,2% / 84,8%, ensemble 89,2%, hamis pozitív friss kontrollon ensemble 0,8% — gyenge, szint nélkül. Power_Line friss felismerés H1 250/250, L1 250/250, hamis pozitív friss nem-Power_Line 5,9% — kísérleti-gyenge, kapu nem. Chirp két detektoros próba kapu teljesült kísérleti szinten kis mintán (BBH 100%, BNS 97,5% rho=12-nél, glitch hamis pozitív 1,25%), szigorú fő típus számba nem számítva. Összesítés változatlan: 18/23 és 21/48.
 
-## Szerző
+| Név | Fő típus vagy alpopuláció | Tanító darabszám | Teszt minta | Felismerés | Hamis pozitív | Kapu |
+|---|---|---:|---:|---:|---:|---|
+| Extremely_Loud | fő típus | 222 | 47, friss O4 8, 1000-es 934 | 100%, O4 friss 100%, 1000-es 94,1% | 0%, O4 friss 0,91% | igen |
+| Low_Frequency_Burst | fő típus | 185 | 39, 1000-es 998 | 100%, 1000-es 91,5% | O4 tesztben nincs adat, 1000-es 2,21% | igen |
+| Blip | fő típus | 280 | 60, friss O4 993, 1000-es 992 | 98,3%, O4 friss 96,2%, 1000-es 86,2% | O4 friss 0,24%, 1000-es 3,45% | igen |
+| No_Glitch | fő típus | 280 | 58, friss O4 3, 1000-es 949 | 98,3%, 1000-es 99,9% | 1000-es 26,09% nem tanított osztályok miatt | igen O4 tesztben, nem korszakátvitelben |
+| Scattered_Light | fő típus | 280 | 60, friss O4 469, 1000-es 996 | 98,3%, O4 friss 99,6%, 1000-es 99,3% | O4 friss 0,74%, 1000-es 3,54% | igen |
+| Koi_Fish | fő típus | 280 | 60, friss O4 984, 1000-es 963 | 96,7%, O4 friss 95,3%, 1000-es 89,1% | O4 friss 1,69%, 1000-es 0,67% | igen |
+| Repeating_Blips | fő típus | 205 | 44, friss O3 194, 1000-es 945 | 93,2%, friss 97,4%, 1000-es 90,2% | 1000-es 6,21% | igen friss O3, nem 1000-es |
+| Power_Line | fő típus | 58 | friss érintetlen pozitív 0, kontroll 2300 | nem mérhető (pozitív minta 0) | ensemble 0,8% (18/2300), None_of_the_Above 5,3% (16/300) | ❓ nem, szint nincs, címkénkénti FP-kapu egy maggal és ensemble-lel bukik; új forrás/futam anyaga kell |
+| Blip_Low_Frequency | fő típus | 335 gépi pszeudocímke (emberi erős csak 27, kép nélkül) | 220 gépi pszeudocímke | ensemble 99,1% | 1,3% | ✓* lezárt, kevés anyag — kísérleti-gyenge, csak gépi egyezés, emberi címkés teszt nincs |
+| 1080Lines | fő típus | 21 | 34, 1000-es 996 nem tanított modellben | 34/34 kísérleti | nincs adat | igen kísérleti, kicsi minta |
+| Scratchy | fő típus | 36 | 18, 1000-es 841 nem tanított modellben | 18/18 kísérleti | nincs adat | igen kísérleti, kicsi minta |
+| Air_Compressor | fő típus | 54 | 11, friss pool 15 | 11/11 kísérleti | nincs adat | igen kísérleti, kicsi minta |
+| Wandering_Line | fő típus | 24 emberi/szakértői | 23 emberi/szakértői, nem friss (adaptív) | ensemble 78,3% (18/23, 2026-12-19) | 1/600 | ✓* lezárt, kevés anyag — nem, felismerési kapu bukik |
+| Violin_Mode | fő típus | 6, javítva gyűjteményanyaggal | 8, friss 90, 1000-es 515 nem tanított modellben | 62,5%, friss javítva 94,4–95,6% | friss 0% | igen kísérleti gyűjteménycímkével, nem konszenzus |
+| Paired_Doves | fő típus | 81 | 40 | 95,0% | 0% | igen kísérleti, O1/O2 anyag |
+| 1400Ripples | fő típus | 400 | 100 | 100% | 0% | igen kísérleti, O1 L1-ferde |
+| Whistle | fő típus | 400 | 145, 1000-es 976 nem tanított modellben | 95,9–99,3% | 0,3–1,7% | igen kísérleti |
+| Fast_Scattering | fő típus | 400 | 99, friss pool 70 | 97,0–98,0% | 0,7–3,2% | igen kísérleti, O3 L1-ferde |
+| Helix | fő típus | nincs adat (szigorú anyag 234) | 50 | 100% mindkét maggal (50/50) | kontroll 0,49% / 1,97% | igen kísérleti, nem O4 bizonyíték, korszak/detektor-átvitel nem bizonyított |
+| Light_Modulation | fő típus | nincs adat (szigorú anyag 223) | 40 | 97,5% mindkét maggal (39/40) | kontroll 0,33% / 1,15% | igen kísérleti, nem O4 bizonyíték, korszak/detektor-átvitel nem bizonyított |
+| Tomte | fő típus | fő típusként eredetileg 2, altípusként neoTomte 804 | friss O1–O3 500 | 99,4% / 99,6%, ensemble 99,4% | kapu teljesül | ✅ igen bizonyított friss O1–O3 mintán, nem O4 bizonyíték |
+| Low_Frequency_Lines | fő típus | 7, altípusként lfl_sans_cap 554 | friss érintetlen 500, kontroll 1800 | magonként 91,0–94,2%, ensemble 92,8% (464/500) | ensemble 1,2% (22/1800), Scattered_Light 3,0% (9/300) | ✅ igen kísérleti, kapu minden maggal teljesül; bizonyított nem (95% felismerés nincs) |
+| Chirp | fő típus, valódi jel | 291 detektor-minta, 116 esemény | beültetett BBH és BNS valódi zajban | BBH 97,2%, BNS 100% rho=12-nél | glitch hamis pozitív típusonként 8,3% | ❓ nem, kapu bukik, két detektoros egyidejűségi próba kell |
 
-Kerepeczki Zsolt. Gravity Spy önkéntes közreműködő (Zooniverse-név: `soltere11`, kb. 47 000 besorolás, 3. szint). Hivatalos új glitchosztály-felfedezést vagy társszerzőséget nem állítunk.
+## Alpopulációk: tanító darabszám, teszt, felismerés, hamis pozitív, kapu
+
+| Név | Fő típus vagy alpopuláció | Tanító darabszám | Teszt minta | Felismerés | Hamis pozitív | Kapu |
+|---|---|---:|---:|---:|---:|---|
+| beam_jitter | alpopuláció | 179 | 35 | 100% | friss kontroll 0–0,9% | igen kísérleti |
+| hz589 / 589 Hz | alpopuláció | 192 | 41 | 95,1–100% | friss kontroll 0% | igen kísérleti |
+| fairy / Fairy tall fireball | alpopuláció | 72 (2026-12-18-i futás) | friss 55 | ensemble 76,4% | 0,5–1,0% | ❌ nem, címke vegyes, szétválasztás kell |
+| neotomte / neoTomte | alpopuláció | 300 (2026-12-18-i futás) | friss 0 | nincs friss mérés | 0% | ❓ gyűjtemény kimerült, új epizód/friss teszt kell |
+| virgo_cone / Virgo Cone | alpopuláció | 300 (2026-12-18-i futás) | friss 100, nem validált maradék | 0,0% | 0% | ❌ nem, címkezaj + alultanítás |
+| fireball_flock | alpopuláció | 168 | 36, friss 50 | 44,4–58,3%, friss javítva 92–96% | friss 0% | igen kísérleti javítva |
+| damped_crown | alpopuláció | 66 | 14 | 100% | 0,09–0,26% | igen kísérleti |
+| steam_whistle | alpopuláció | 50 | 11 | 100% | 0,77–1,54% | igen kísérleti |
+| mf_ripple_comb | alpopuláció | 54 | 12 | 100% | 1,03–1,28% | igen kísérleti |
+| bird_call | alpopuláció | 158 | 34 | 97,1% | 1,28–2,57% | igen kísérleti |
+| lfl_sans_cap | alpopuláció | 300 (2026-12-18-i futás) | friss 0 | nincs friss mérés | 0% | ❓ friss teszt nincs, sapka-arány jellemző folytatandó |
+| pizzicato | alpopuláció | 124 (2026-12-18-i futás, +44 új) | friss 88 | ensemble 1,1% (küszöb nélkül 54,5%) | 0% | ❌ nem, alultanított futás, hosszabb tanítás kell |
+| violin_downconverted | alpopuláció | 104 + helyi kontroll | friss érintetlen 54, kontroll 230 | magonként 79,6–90,7%, ensemble 87,0% (47/54) | ensemble 1,7% (4/230) | ❌ nem, felismerési kapu minden maggal nem teljesül; gyűjtemény-maradék kimerült |
+| virgo_33hz_line | alpopuláció | 62 | 13 | 100% | 2,57–2,83% | igen kísérleti |
+| virgo_willow | alpopuláció | 65 | 14 | 100% | 0,77–0,86% | igen kísérleti |
+| virgo_knotted_rope_50hz | alpopuláció | 67 | 14 | 100% | 0,43–0,68% | igen kísérleti |
+| virgo_72hz_ripple | alpopuláció | 62 | 13 | 100% | 0,94–1,11% | igen kísérleti |
+| virgo_angel | alpopuláció | 52 | 11 | 100% | 0,34% | igen kísérleti |
+| virgo_braid_19hz | alpopuláció | 71 | 15 | 100% | 0,51–0,60% | igen kísérleti |
+| virgo_mushroom | alpopuláció | 58 | 12 | 100% | 0,09–0,17% | igen kísérleti |
+| cairn_l1 | alpopuláció | 60 | 13 | 92,3% | 1,37–3,51% | igen kísérleti |
+| l1_045hz_scattering | alpopuláció | 73 | 15 | 100% | 0–0,09% | igen kísérleti |
+| ecc_crown_h | alpopuláció | 114 | 24 | 95,8% | 0,43–0,68% | igen kísérleti |
+| ub_fountains | alpopuláció | 51 | 11 | 100% | 1,54–4,45% | igen kísérleti |
+| virgo_left_slanting_blip | alpopuláció | 32, friss bővítéssel | friss 60 | friss 91,7–96,7% | friss 2,26–3,85% | igen kísérleti javítva |
+| trumpetfish_blip | alpopuláció | 55, friss bővítéssel | friss 60 | friss 91,7–96,7% | friss 2,38–2,60% | igen kísérleti javítva |
+| ecc_sparrows | alpopuláció | 166 | friss 0 | nincs friss mérés | 0% | ❓ friss teszt nincs, definíciótisztítás + új anyag kell |
+| virgo_420hz_sdb1_line | alpopuláció | 212 (+14 validáció) | friss érintetlen 41, kontroll 165 | 82,9% (34/41) minden változattal | 0/165 | ❓ diagnosztika, kapu nem teljesül, n<50, neg_line_other kontroll hiányzik |
+| virgo_480hz_ssfs_line | alpopuláció | 166 (2026-12-18-i futás, +49 új) | érintetlen 60 | kombinált CNN-kapuőr + mért frekvencia 93,3% minden maggal | 0,2% | ✅ igen kísérleti, csak kombinált módszerrel |
+| virgo_bird_chorus | alpopuláció | 32 | érintetlen 0 (régi 6/7, 7/7) | nincs érintetlen mérés | CNN 7,8% | ▣ B alkalmazva: komplexum/alfajjelölés, archivált bizonyítéksor |
+| virgo_meadow | alpopuláció | 72 (2026-12-18-i futás) | 6 | 5/6, régi 26/53 | 0,6% | ▣ B alkalmazva: bizonytalan komplexum, archivált bizonyítéksor |
+| virgo_west_end_roll | alpopuláció | 111 (2026-12-18-i futás) | érintetlen 0 | régi CNN 0/70 | 0% | ✓* lezárt, kevés anyag — nem, nincs teszt |
+| agriculture_fast_scattering | alpopuláció | 29 (2026-12-18-i futás) | 9 | 0% | 1,3% | ◐ A alkalmazva: Fast_Scattering epizódjelölés, nem aktív sor |
+| scratchy_to_drenched | alpopuláció | 46 (2026-12-18-i futás) | 14 | ensemble 79% | 7,3% | ▣ B alkalmazva: átmeneti/diagnosztikai jelölés, archivált bizonyítéksor |
+| loud_50hz | alpopuláció | 50 H1 (2026-12-18-i futás; +126 kép nehéz negatív/kontroll) | 14 | ensemble 79% | 8,0%, új vonalakon 0/72 | ❓ közel, CNN nehéz negatívokkal folytatandó |
+| ecc_1sec512 | alpopuláció | 47 | 4 | ensemble 75% | 4,5% | ❌ nem, kevés teszt, keverék |
+| lion_line_100hz | alpopuláció | 39 (2026-12-18-i futás) | 11 | ensemble 91% | 12,2% | ❌ nem, vonal/pontozott nem válik szét |
+| ub_o3_longship | alpopuláció | nem tanítva | 0 | nincs mérés | — | ▣ B alkalmazva: definícióig archivált bizonyítéksor |
+| fireball_kulso | alpopuláció | 45 (2026-12-18-i futás, definíció-szűrt 70/154) | 14 | ensemble 7% | 2,9% | ❌ nem, két populáció |
+| emma_gnarly_whistles | alpopuláció | 47 (2026-12-18-i futás) | 14, nem érintetlen | ensemble 100% | 3,3% (Wilson-felső 8,2%) | ❓ legígéretesebb, definíció + érintetlen teszt kell |
+| lion_virgo_peanuts | alpopuláció | 44 (2026-12-18-i futás) | 13 | ensemble 54% | 4,7% | ✓* lezárt, kevés anyag — elvetés javasolt |
+| lion_line_256hz | alpopuláció | 35 (2026-12-18-i futás) | 12 + friss 4 | ensemble 83,3% / friss 4/4 | kontroll 5,6%, nehéz negatív 45,1% | ✓* lezárt, kevés anyag — nem, bike_chain gyakorlatilag azonos |
+| ecc_tuningforks | alpopuláció | 24 (2026-12-18-i futás) | 12 + friss 4 | ensemble 83,3% / friss 2/4 | 3,4% | ✓* lezárt, kevés anyag — nem, kevés anyag |
+| hz589_kulso | alpopuláció | 192 (2026-12-18-i futás) | 41 + külső 6 | 100% / 6/6 | 3,1%, nehéz negatív 53% | ◐ A alkalmazva: hz589 ellenőrző halmaz, nem aktív sor |
+| ub_lowfreq_wanderers | alpopuláció | 32 (2026-12-18-i futás) | 16 + friss 1 | 100% | 29,4% | ▣ B alkalmazva: átmeneti/diagnosztikai jelölés, archivált bizonyítéksor |
+| coil_driver | alpopuláció | nem tanítva külön | — | nincs külön mérés | — | ◐ A alkalmazva: violin_downconverted aljelölés, nem aktív sor |
+| line_1075_1120hz | alpopuláció | 6 összesen | — | LOO prototípus 3/6 | — | ✓* lezárt, kevés anyag — anyaghiány |
+| wandering_harmonics | alpopuláció | 14 (2026-12-18-i futás) | 7 | 71,4% | 1,9% | ✓* lezárt, kevés anyag — kapu nem, alfajként diagnosztika |
+
+## Kudarcok és nyitott problémák (őszintén)
+
+### Ismeretlen-elutasítás — a rendszer leggyengébb pontja
+A zárt halmazra tanított osztályozó ismeretlen jelet is ismert típusnak
+mondhat. Irányadó legjobb eredmény helyi adaptív anyagon: **elutasítás
+63,0%, ismert felismerés 83,1%, magas bizalmú tévedés 16,2%**. A kapu
+(95% / 90% / legfeljebb 2%) **messze nem teljesül**, szint nincs.
+
+2026-12-25-én négy célzott kör futott, **egyik sem lett átvéve**:
+| Kör | Elutasítás | Ismert felismerés | Magas bizalmú tévedés |
+|---|---:|---:|---:|
+| Szűkebb testvér-őr | 59,8% | 83,5% | 18,0% |
+| Szomszéd-egyezés | 60,3% | 83,5% | 18,3% |
+| Kettős vétó (fizikai távolság + energia) | 64,0% | 82,5% | 16,1% |
+| Tanításoldali kihagyott-családos ellenpéldák | 55,3% | 82,8% | 17,6% |
+| **Irányadó legjobb (változatlan)** | **63,0%** | **83,1%** | **16,2%** |
+
+Segédcsatornás kör (2026-12-25): 0 közös használható minta — a helyi
+anyag O1/O2 kori (2015–2017), a nyilvános segédcsatorna-adat O3/O4
+kori, időben nem találkoznak. Ez forráshiány, nem a módszer cáfolata.
+
+### További őszinte korlátok
+- **Power_Line:** érintetlen pozitív minta 0; csak hamispozitív-oldal
+  mérhető (2300 kontroll, ensemble 0,8%, de None_of_the_Above 5,3%).
+- **violin_downconverted:** friss 54 pozitívon 87,0%; detektorátviteli
+  hiba (L1 92,2%, H1 0/3), érintetlen H1 pozitív helyben 0.
+- **virgo_420hz:** friss 41 pozitívon 82,9%, hamis pozitív 0/165;
+  n<50, szint nem adható.
+- **Chirp:** kis mintás kísérleti kapu (BBH 100%, BNS 97,5%, glitch
+  hamis pozitív 1,25%), bizonyított szint nincs, Virgo nem mérve.
+- **Fairy, emma_gnarly:** érintetlen helyi pozitív 0/0.
+- **Loud_50hz:** maghatár (46–50 Hz) definíciós döntésre vár.
+- 8 sor ✓* „lezárt, kevés anyag” (nem pipa): Blip_Low_Frequency,
+  Wandering_Line, virgo_west_end_roll, lion_virgo_peanuts,
+  lion_line_256hz, ecc_tuningforks, line_1075_1120hz,
+  wandering_harmonics.
+- Nincs sztochasztikus-háttér (SGWB) keresés és nincs élő
+  LIGO-kapcsolódás. A webes felület Frame-olvasása valódi mintán nem
+  igazolt, Q-nézete közelítő, ezért kódja nincs ebben a repóban.
+
+
+## Adat
+
+- Tanító spektrogramok: [DATA.hu.md](DATA.hu.md) — 31 868 spektrogram,
+  22 osztály, Drive-link és SHA-256 jegyzék
+  (`data/spectrogram-manifest.csv`).
+- Hivatalos nyilvános forrás: Zenodo, DOI 10.5281/zenodo.1476551,
+  CC BY 4.0.
+- Nyilvános adatkapcsolatok: GWOSC, Zooniverse/Gravity Spy,
+  aLOG (csak olvasás).
+
+## Kód és tesztek
+
+- `ggwb/` — spektrogram, diagnosztika, ismeretlen-elutasítás,
+  technoszignatúra, nyilvános adatkapcsolatok moduljai.
+- `tests/test_*.py` — 15 automatikus teszt. Futtatás:
+  `pip install -r requirements.txt && python -m pytest -q`
+  (a `pyproject.toml` csak a valódi tesztfájlokat futtatja; a régi
+  kísérleti fájlok — `tests/blind_test.py`, `audits/`, `scripts/` —
+  történeti anyagok, nem tesztek, a teszt útjából ki vannak véve).
+- Részletes módszertan: [docs/METHODOLOGY.hu.md](docs/METHODOLOGY.hu.md),
+  hivatkozások: [docs/REFERENCES.md](docs/REFERENCES.md),
+  reprodukálhatóság: [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md),
+  fejlesztési napló kudarcokkal:
+  [docs/DEVELOPMENT_LOG.hu.md](docs/DEVELOPMENT_LOG.hu.md).
+
+## Mi hiányzik a kész rendszerhez?
+
+1. Ismeretlen-elutasítás 63,0% → 95% kapu (új, nyílt halmazra tervezett
+   architektúra vagy új O3/O4 kori, segédcsatornás anyag kell).
+2. Fő típusok kísérletiből bizonyított szintre, nagy friss mintán.
+3. Bizonyított alpopuláció jelenleg 0.
+4. Segédcsatorna- és mérnökinapló-összekapcsolás, kiváltó ok
+   összefoglalója.
+5. Sztochasztikus háttér keresése és élő kapcsolódás — csak működő
+   osztályozó után, külön engedéllyel.
+
+## Licenc
+
+MIT, lásd [LICENSE](LICENSE). Közreműködés: [CONTRIBUTING.md](CONTRIBUTING.md).

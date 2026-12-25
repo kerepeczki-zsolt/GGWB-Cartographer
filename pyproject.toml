@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ggwb-cartographer"
-version = "0.2.0"
+version = "0.3.0"
 description = "Experimental glitch classification and diagnostics for gravitational-wave detectors"
 readme = "README.md"
 license = { text = "MIT" }
@@ -20,4 +20,14 @@ dev = ["pytest>=7.4"]
 include = ["ggwb*"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+# Only the real automated tests run. Legacy experimental scripts
+# (tests/blind_test.py, tests/injection_test.py, tests/total_blind_test.py,
+# audits/, scripts/) are historical material, not tests.
+testpaths = [
+    "tests/test_clients.py",
+    "tests/test_core_functions.py",
+    "tests/test_diagnostics.py",
+    "tests/test_spectrogram.py",
+    "tests/test_technosignature.py",
+    "tests/test_unknown_rejection.py",
+]
