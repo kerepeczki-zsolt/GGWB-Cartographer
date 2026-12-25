@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this experimental software, please cite it as below."
+title: "GGWB-Cartographer: experimental glitch classification and diagnostics"
+type: software
+authors:
+  - family-names: "Kerepeczki"
+    given-names: "Zsolt"
+version: "0.2.0-experimental"
+date-released: "2026-12-25"
+license: MIT
+abstract: >-
+  Experimental per-detector, per-run classification of gravitational-wave
+  detector glitches with subpopulations and diagnostics. Current honest
+  status: 41/63 classes passing (19/23 main, 22/40 subpopulations), known
+  recognition 83.1%, unknown rejection 63.0% against a 95% gate (not met).
+  Not a finished system; no stochastic-background search, no live LIGO link.
