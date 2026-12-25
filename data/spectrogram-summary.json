@@ -1,0 +1,28 @@
+{
+  "total_spectrograms": 31868,
+  "total_bytes_extracted": 5567285479,
+  "classes": {
+    "1080Lines": 1312,
+    "1400Ripples": 324,
+    "Air_Compressor": 232,
+    "Blip": 7288,
+    "Chirp": 240,
+    "Extremely_Loud": 1788,
+    "Helix": 1116,
+    "Koi_Fish": 2824,
+    "Light_Modulation": 2048,
+    "Low_Frequency_Burst": 2484,
+    "Low_Frequency_Lines": 1788,
+    "No_Glitch": 600,
+    "None_of_the_Above": 324,
+    "Paired_Doves": 108,
+    "Power_Line": 1796,
+    "Repeating_Blips": 1052,
+    "Scattered_Light": 1772,
+    "Scratchy": 1348,
+    "Tomte": 412,
+    "Violin_Mode": 1648,
+    "Wandering_Line": 168,
+    "Whistle": 1196
+  }
+}
