@@ -1,0 +1,85 @@
+{
+  "model": "o4-v9",
+  "seed": 20261218,
+  "events": [
+    "89076666-YXymJH8H2i",
+    "89076667-QOKOV5PpOi",
+    "89076671-6aXoSDnlQf",
+    "89076673-ToHzdrPrXO",
+    "89084075-Pwa1DkaD5T"
+  ],
+  "comparisons": [
+    {
+      "event": "89076666-YXymJH8H2i",
+      "torch_class": "Blip",
+      "torch_conf": 0.9828282594680786,
+      "js_class": "Blip",
+      "js_conf": 0.9828283039844794,
+      "class_match": true,
+      "top3_match": true,
+      "conf_diff_pp": 4.45164007878418e-06,
+      "max_prob_diff_pp": 4.9494474747835415e-06,
+      "js_ms": 49.599711
+    },
+    {
+      "event": "89076667-QOKOV5PpOi",
+      "torch_class": "Scattered_Light",
+      "torch_conf": 0.9839221239089966,
+      "js_class": "Scattered_Light",
+      "js_conf": 0.9839221940908582,
+      "class_match": true,
+      "top3_match": true,
+      "conf_diff_pp": 7.01818616555272e-06,
+      "max_prob_diff_pp": 7.01818616555272e-06,
+      "js_ms": 26.464831
+    },
+    {
+      "event": "89076671-6aXoSDnlQf",
+      "torch_class": "Extremely_Loud",
+      "torch_conf": 0.9654917120933533,
+      "js_class": "Extremely_Loud",
+      "js_conf": 0.9654917263884542,
+      "class_match": true,
+      "top3_match": true,
+      "conf_diff_pp": 1.4295100880801215e-06,
+      "max_prob_diff_pp": 3.6109483006127596e-06,
+      "js_ms": 28.012556
+    },
+    {
+      "event": "89076673-ToHzdrPrXO",
+      "torch_class": "Koi_Fish",
+      "torch_conf": 0.8676559329032898,
+      "js_class": "Koi_Fish",
+      "js_conf": 0.8676558252290766,
+      "class_match": true,
+      "top3_match": true,
+      "conf_diff_pp": 1.076742132122277e-05,
+      "max_prob_diff_pp": 1.076742132122277e-05,
+      "js_ms": 43.798127
+    },
+    {
+      "event": "89084075-Pwa1DkaD5T",
+      "torch_class": "Repeating_Blips",
+      "torch_conf": 0.4464603066444397,
+      "js_class": "Repeating_Blips",
+      "js_conf": 0.4464610123631952,
+      "class_match": true,
+      "top3_match": true,
+      "conf_diff_pp": 7.057187554893041e-05,
+      "max_prob_diff_pp": 7.487576137998886e-05,
+      "js_ms": 32.721659
+    }
+  ],
+  "summary": {
+    "n_comparisons": 5,
+    "class_matches": 5,
+    "top3_matches": 5,
+    "max_conf_diff_percentage_points": 7.057187554893041e-05,
+    "max_prob_diff_percentage_points": 7.487576137998886e-05,
+    "panel_max_pixel_diff": 0,
+    "panel_diff_values": 0,
+    "panel_total_values": 161280,
+    "js_ms_min": 26.464831,
+    "js_ms_max": 49.599711
+  }
+}

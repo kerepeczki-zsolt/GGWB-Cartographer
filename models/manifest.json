@@ -1,0 +1,50 @@
+[
+  {
+    "file": "model-A_kozos_O3.pt",
+    "description": "O3 common model",
+    "bytes": 996765,
+    "sha256": "4242f4b46a42935f55164f3a159e0d2c2198a50318db6a822104bb1981b001c1",
+    "encoded": "models/model-A_kozos_O3.pt.b64",
+    "source_stage": "o3-v5"
+  },
+  {
+    "file": "model-B_O3a.pt",
+    "description": "O3a model",
+    "bytes": 996625,
+    "sha256": "136edc8d898bb73dd79e68c87410b9cccaa8a519d8cc3adff063ca5c903a328d",
+    "encoded": "models/model-B_O3a.pt.b64",
+    "source_stage": "o3-v5"
+  },
+  {
+    "file": "model-B_O3b.pt",
+    "description": "O3b model",
+    "bytes": 996625,
+    "sha256": "19bd36290271ce4ca8ad6a0112c922ca859cbf722e376c1c40d15ea99d2acc4c",
+    "encoded": "models/model-B_O3b.pt.b64",
+    "source_stage": "o3-v5"
+  },
+  {
+    "file": "model-O4.pt",
+    "description": "O4 model (v8)",
+    "bytes": 996605,
+    "sha256": "05a9aaf171a4d4ab569a1988b6f944936a76663266c9dd15e19feb3f9b9737d7",
+    "encoded": "models/model-O4.pt.b64",
+    "source_stage": "o4-v8"
+  },
+  {
+    "file": "model-O4-v9.pt",
+    "description": "O4 model v9",
+    "bytes": 997181,
+    "sha256": "9f42c1dea3e2a3c39239900874ea24a5f7e29435833a20b78e56d5362c6d57f3",
+    "encoded": "models/model-O4-v9.pt.b64",
+    "source_stage": "o4-v9"
+  },
+  {
+    "file": "model-masodlagos.pt",
+    "description": "O4 secondary model",
+    "bytes": 997321,
+    "sha256": "a37f443ff8bc5bc22d4976cf19b31c0ba04cd318dcc5820cb613a422bb0555f5",
+    "encoded": "models/model-masodlagos.pt.b64",
+    "source_stage": "o4-masodlagos"
+  }
+]

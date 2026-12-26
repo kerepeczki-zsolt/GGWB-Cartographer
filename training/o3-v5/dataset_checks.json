@@ -1,0 +1,184 @@
+{
+ "selected_total": 7070,
+ "reserve_total": 1392,
+ "split_counts": {
+  "train": 4948,
+  "validation": 1061,
+  "test": 1061
+ },
+ "id_overlap_train_val": 0,
+ "id_overlap_train_test": 0,
+ "id_overlap_val_test": 0,
+ "id_overlap_selected_stage4": 0,
+ "id_overlap_selected_v3": 0,
+ "id_overlap_selected_quarantine": 0,
+ "id_overlap_reserve_selected": 0,
+ "pool_counts": {
+  "1080Lines": 172,
+  "1400Ripples": 363,
+  "Air_Compressor": 435,
+  "Blip": 11977,
+  "Blip_Low_Frequency": 13947,
+  "Chirp": 1,
+  "Extremely_Loud": 5468,
+  "Fast_Scattering": 48712,
+  "Helix": 10,
+  "Koi_Fish": 12925,
+  "Light_Modulation": 80,
+  "Low_Frequency_Burst": 6143,
+  "Low_Frequency_Lines": 5861,
+  "No_Glitch": 3497,
+  "Paired_Doves": 33,
+  "Power_Line": 885,
+  "Repeating_Blips": 838,
+  "Scattered_Light": 72815,
+  "Scratchy": 441,
+  "Tomte": 7174,
+  "Violin_Mode": 416,
+  "Wandering_Line": 11,
+  "Whistle": 11622
+ },
+ "selected_counts": {
+  "1080Lines": 172,
+  "1400Ripples": 363,
+  "Air_Compressor": 400,
+  "Blip": 400,
+  "Blip_Low_Frequency": 400,
+  "Chirp": 1,
+  "Extremely_Loud": 400,
+  "Fast_Scattering": 400,
+  "Helix": 10,
+  "Koi_Fish": 400,
+  "Light_Modulation": 80,
+  "Low_Frequency_Burst": 400,
+  "Low_Frequency_Lines": 400,
+  "No_Glitch": 400,
+  "Paired_Doves": 33,
+  "Power_Line": 400,
+  "Repeating_Blips": 400,
+  "Scattered_Light": 400,
+  "Scratchy": 400,
+  "Tomte": 400,
+  "Violin_Mode": 400,
+  "Wandering_Line": 11,
+  "Whistle": 400
+ },
+ "split_class_counts": {
+  "train": {
+   "1080Lines": 120,
+   "1400Ripples": 255,
+   "Air_Compressor": 280,
+   "Blip": 280,
+   "Blip_Low_Frequency": 280,
+   "Chirp": 1,
+   "Extremely_Loud": 280,
+   "Fast_Scattering": 280,
+   "Helix": 6,
+   "Koi_Fish": 280,
+   "Light_Modulation": 56,
+   "Low_Frequency_Burst": 280,
+   "Low_Frequency_Lines": 280,
+   "No_Glitch": 280,
+   "Paired_Doves": 23,
+   "Power_Line": 280,
+   "Repeating_Blips": 280,
+   "Scattered_Light": 280,
+   "Scratchy": 280,
+   "Tomte": 280,
+   "Violin_Mode": 280,
+   "Wandering_Line": 7,
+   "Whistle": 280
+  },
+  "validation": {
+   "1080Lines": 26,
+   "1400Ripples": 54,
+   "Air_Compressor": 60,
+   "Blip": 60,
+   "Blip_Low_Frequency": 60,
+   "Extremely_Loud": 60,
+   "Fast_Scattering": 60,
+   "Helix": 2,
+   "Koi_Fish": 60,
+   "Light_Modulation": 12,
+   "Low_Frequency_Burst": 60,
+   "Low_Frequency_Lines": 60,
+   "No_Glitch": 60,
+   "Paired_Doves": 5,
+   "Power_Line": 60,
+   "Repeating_Blips": 60,
+   "Scattered_Light": 60,
+   "Scratchy": 60,
+   "Tomte": 60,
+   "Violin_Mode": 60,
+   "Wandering_Line": 2,
+   "Whistle": 60
+  },
+  "test": {
+   "1080Lines": 26,
+   "1400Ripples": 54,
+   "Air_Compressor": 60,
+   "Blip": 60,
+   "Blip_Low_Frequency": 60,
+   "Extremely_Loud": 60,
+   "Fast_Scattering": 60,
+   "Helix": 2,
+   "Koi_Fish": 60,
+   "Light_Modulation": 12,
+   "Low_Frequency_Burst": 60,
+   "Low_Frequency_Lines": 60,
+   "No_Glitch": 60,
+   "Paired_Doves": 5,
+   "Power_Line": 60,
+   "Repeating_Blips": 60,
+   "Scattered_Light": 60,
+   "Scratchy": 60,
+   "Tomte": 60,
+   "Violin_Mode": 60,
+   "Wandering_Line": 2,
+   "Whistle": 60
+  }
+ },
+ "split_era_counts": {
+  "train": {
+   "O3b": 2518,
+   "O3a": 2430
+  },
+  "validation": {
+   "O3b": 558,
+   "O3a": 503
+  },
+  "test": {
+   "O3b": 550,
+   "O3a": 511
+  }
+ },
+ "split_ifo_counts": {
+  "train": {
+   "L1": 2811,
+   "H1": 2137
+  },
+  "validation": {
+   "L1": 583,
+   "H1": 478
+  },
+  "test": {
+   "H1": 446,
+   "L1": 615
+  }
+ },
+ "provenance_counts": {
+  "ml_pseudo_0.99": 2270,
+  "volunteer_final": 4800
+ },
+ "build_stats": {
+  "vol_excluded_id": 1108,
+  "vol_contamination_filtered": 4048,
+  "pseudo_excluded_id": 78
+ },
+ "ml_rows": 500524,
+ "ml_unique_ids": 500523,
+ "ml_duplicate_rows": 1,
+ "excluded_stage4": 1108,
+ "excluded_v3": 7827,
+ "excluded_quarantine": 139
+}

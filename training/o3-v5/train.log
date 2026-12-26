@@ -1,0 +1,106 @@
+esemenyek 7070 letoltesi hiba 1
+hash checks {'download_failures': 1, 'hash_overlap_v3': 0, 'hash_overlap_stage4': 160, 'hash_overlap_train_val': 324, 'hash_overlap_train_test': 276, 'hash_overlap_val_test': 104, 'duplicate_hashes_within_dataset': 1676}
+kizart esemenyek {'train': 496, 'test': 104, 'validation': 117}
+[A_kozos_O3] epoch 1 val_acc 0.8337 val_macroF1 0.7559 (11s)
+[A_kozos_O3] epoch 2 val_acc 0.7532 val_macroF1 0.6706 (9s)
+[A_kozos_O3] epoch 3 val_acc 0.8083 val_macroF1 0.7355 (11s)
+[A_kozos_O3] epoch 4 val_acc 0.8559 val_macroF1 0.7703 (9s)
+[A_kozos_O3] epoch 5 val_acc 0.9333 val_macroF1 0.8745 (9s)
+[A_kozos_O3] epoch 6 val_acc 0.8803 val_macroF1 0.8086 (10s)
+[A_kozos_O3] epoch 7 val_acc 0.8803 val_macroF1 0.8161 (9s)
+[A_kozos_O3] epoch 8 val_acc 0.9301 val_macroF1 0.8550 (9s)
+[A_kozos_O3] epoch 9 val_acc 0.9206 val_macroF1 0.8603 (10s)
+[A_kozos_O3] epoch 10 val_acc 0.9375 val_macroF1 0.8772 (11s)
+[A_kozos_O3] epoch 11 val_acc 0.9502 val_macroF1 0.8880 (10s)
+[A_kozos_O3] epoch 12 val_acc 0.9025 val_macroF1 0.8308 (9s)
+[A_kozos_O3] epoch 13 val_acc 0.9386 val_macroF1 0.8643 (9s)
+[A_kozos_O3] epoch 14 val_acc 0.9460 val_macroF1 0.8848 (9s)
+[A_kozos_O3] epoch 15 val_acc 0.9492 val_macroF1 0.8873 (10s)
+[A_kozos_O3] epoch 16 val_acc 0.9407 val_macroF1 0.8661 (10s)
+[A_kozos_O3] epoch 17 val_acc 0.9555 val_macroF1 0.9071 (9s)
+[A_kozos_O3] epoch 18 val_acc 0.9534 val_macroF1 0.8915 (9s)
+[A_kozos_O3] epoch 19 val_acc 0.9492 val_macroF1 0.8854 (9s)
+[A_kozos_O3] epoch 20 val_acc 0.9354 val_macroF1 0.8573 (8s)
+[A_kozos_O3] epoch 21 val_acc 0.9502 val_macroF1 0.8729 (9s)
+[A_kozos_O3] epoch 22 val_acc 0.9142 val_macroF1 0.8394 (9s)
+[A_kozos_O3] epoch 23 val_acc 0.9449 val_macroF1 0.8834 (11s)
+[A_kozos_O3] epoch 24 val_acc 0.9174 val_macroF1 0.8448 (10s)
+[A_kozos_O3] epoch 25 val_acc 0.9439 val_macroF1 0.8808 (10s)
+[A_kozos_O3] early stop epoch 25
+[B_O3a] epoch 1 val_acc 0.7213 val_macroF1 0.6140 (4s)
+[B_O3a] epoch 2 val_acc 0.8045 val_macroF1 0.6973 (4s)
+[B_O3a] epoch 3 val_acc 0.8876 val_macroF1 0.7624 (4s)
+[B_O3a] epoch 4 val_acc 0.8404 val_macroF1 0.7387 (4s)
+[B_O3a] epoch 5 val_acc 0.8742 val_macroF1 0.7703 (4s)
+[B_O3a] epoch 6 val_acc 0.7888 val_macroF1 0.6856 (4s)
+[B_O3a] epoch 7 val_acc 0.8899 val_macroF1 0.7885 (4s)
+[B_O3a] epoch 8 val_acc 0.8899 val_macroF1 0.7868 (4s)
+[B_O3a] epoch 9 val_acc 0.8449 val_macroF1 0.7439 (5s)
+[B_O3a] epoch 10 val_acc 0.9146 val_macroF1 0.8100 (4s)
+[B_O3a] epoch 11 val_acc 0.9371 val_macroF1 0.8278 (4s)
+[B_O3a] epoch 12 val_acc 0.8449 val_macroF1 0.7162 (5s)
+[B_O3a] epoch 13 val_acc 0.9146 val_macroF1 0.8080 (4s)
+[B_O3a] epoch 14 val_acc 0.9326 val_macroF1 0.8217 (3s)
+[B_O3a] epoch 15 val_acc 0.9146 val_macroF1 0.8135 (5s)
+[B_O3a] epoch 16 val_acc 0.9303 val_macroF1 0.8197 (3s)
+[B_O3a] epoch 17 val_acc 0.9056 val_macroF1 0.7997 (4s)
+[B_O3a] epoch 18 val_acc 0.8854 val_macroF1 0.7533 (5s)
+[B_O3a] epoch 19 val_acc 0.8404 val_macroF1 0.7547 (5s)
+[B_O3a] early stop epoch 19
+[B_O3b] epoch 1 val_acc 0.7455 val_macroF1 0.6422 (5s)
+[B_O3b] epoch 2 val_acc 0.8577 val_macroF1 0.7943 (6s)
+[B_O3b] epoch 3 val_acc 0.9279 val_macroF1 0.8652 (5s)
+[B_O3b] epoch 4 val_acc 0.9198 val_macroF1 0.8595 (5s)
+[B_O3b] epoch 5 val_acc 0.9198 val_macroF1 0.9172 (5s)
+[B_O3b] epoch 6 val_acc 0.9238 val_macroF1 0.9139 (5s)
+[B_O3b] epoch 7 val_acc 0.8858 val_macroF1 0.8627 (4s)
+[B_O3b] epoch 8 val_acc 0.8196 val_macroF1 0.7156 (5s)
+[B_O3b] epoch 9 val_acc 0.9459 val_macroF1 0.8842 (5s)
+[B_O3b] epoch 10 val_acc 0.9218 val_macroF1 0.9102 (4s)
+[B_O3b] epoch 11 val_acc 0.9479 val_macroF1 0.9161 (5s)
+[B_O3b] epoch 12 val_acc 0.9599 val_macroF1 0.9157 (5s)
+[B_O3b] epoch 13 val_acc 0.9459 val_macroF1 0.9328 (4s)
+[B_O3b] epoch 14 val_acc 0.9058 val_macroF1 0.8877 (5s)
+[B_O3b] epoch 15 val_acc 0.9158 val_macroF1 0.8881 (5s)
+[B_O3b] epoch 16 val_acc 0.9619 val_macroF1 0.8997 (4s)
+[B_O3b] epoch 17 val_acc 0.9619 val_macroF1 0.9488 (4s)
+[B_O3b] epoch 18 val_acc 0.9619 val_macroF1 0.9323 (4s)
+[B_O3b] epoch 19 val_acc 0.9559 val_macroF1 0.8937 (5s)
+[B_O3b] epoch 20 val_acc 0.9739 val_macroF1 0.9597 (5s)
+[B_O3b] epoch 21 val_acc 0.9419 val_macroF1 0.9253 (5s)
+[B_O3b] epoch 22 val_acc 0.9639 val_macroF1 0.9003 (4s)
+[B_O3b] epoch 23 val_acc 0.9579 val_macroF1 0.9453 (4s)
+[B_O3b] epoch 24 val_acc 0.9218 val_macroF1 0.8945 (5s)
+[B_O3b] epoch 25 val_acc 0.9599 val_macroF1 0.8942 (6s)
+[B_O3b] epoch 26 val_acc 0.9359 val_macroF1 0.9123 (5s)
+[B_O3b] epoch 27 val_acc 0.9559 val_macroF1 0.9424 (5s)
+[B_O3b] epoch 28 val_acc 0.9659 val_macroF1 0.9512 (5s)
+[B_O3b] early stop epoch 28
+VAL A 0.9555084745762712 0.9070831233955652 VAL B 0.9565677966101694 0.8791589457434521
+KIVALASZTVA validacio alapjan: A_kozos_O3
+TESZT A_kozos_O3 {'n': 957, 'accuracy': 0.9634273772204807, 'balanced_accuracy': 0.9053952205879013, 'macro_f1_present': 0.9007141662383468, 'weighted_f1': 0.9621944508447142, 'classes_present': 22}
+1080Lines {'support': 2, 'tp': 0, 'fp': 0, 'fn': 2, 'precision': 0.0, 'recall': 0.0, 'f1': 0.0}
+1400Ripples {'support': 42, 'tp': 42, 'fp': 2, 'fn': 0, 'precision': 0.9545454545454546, 'recall': 1.0, 'f1': 0.9767441860465117}
+Air_Compressor {'support': 51, 'tp': 51, 'fp': 3, 'fn': 0, 'precision': 0.9444444444444444, 'recall': 1.0, 'f1': 0.9714285714285714}
+Blip {'support': 58, 'tp': 57, 'fp': 1, 'fn': 1, 'precision': 0.9827586206896551, 'recall': 0.9827586206896551, 'f1': 0.9827586206896551}
+Blip_Low_Frequency {'support': 57, 'tp': 56, 'fp': 1, 'fn': 1, 'precision': 0.9824561403508771, 'recall': 0.9824561403508771, 'f1': 0.9824561403508771}
+Extremely_Loud {'support': 52, 'tp': 52, 'fp': 4, 'fn': 0, 'precision': 0.9285714285714286, 'recall': 1.0, 'f1': 0.962962962962963}
+Fast_Scattering {'support': 56, 'tp': 53, 'fp': 1, 'fn': 3, 'precision': 0.9814814814814815, 'recall': 0.9464285714285714, 'f1': 0.9636363636363636}
+Helix {'support': 1, 'tp': 1, 'fp': 0, 'fn': 0, 'precision': 1.0, 'recall': 1.0, 'f1': 1.0}
+Koi_Fish {'support': 59, 'tp': 55, 'fp': 2, 'fn': 4, 'precision': 0.9649122807017544, 'recall': 0.9322033898305084, 'f1': 0.9482758620689654}
+Light_Modulation {'support': 11, 'tp': 9, 'fp': 0, 'fn': 2, 'precision': 1.0, 'recall': 0.8181818181818182, 'f1': 0.9}
+Low_Frequency_Burst {'support': 58, 'tp': 54, 'fp': 2, 'fn': 4, 'precision': 0.9642857142857143, 'recall': 0.9310344827586207, 'f1': 0.9473684210526316}
+Low_Frequency_Lines {'support': 56, 'tp': 56, 'fp': 5, 'fn': 0, 'precision': 0.9180327868852459, 'recall': 1.0, 'f1': 0.9572649572649572}
+No_Glitch {'support': 55, 'tp': 55, 'fp': 4, 'fn': 0, 'precision': 0.9322033898305084, 'recall': 1.0, 'f1': 0.9649122807017544}
+Paired_Doves {'support': 5, 'tp': 3, 'fp': 1, 'fn': 2, 'precision': 0.75, 'recall': 0.6, 'f1': 0.6666666666666665}
+Power_Line {'support': 58, 'tp': 56, 'fp': 0, 'fn': 2, 'precision': 1.0, 'recall': 0.9655172413793104, 'f1': 0.9824561403508771}
+Repeating_Blips {'support': 55, 'tp': 52, 'fp': 0, 'fn': 3, 'precision': 1.0, 'recall': 0.9454545454545454, 'f1': 0.9719626168224299}
+Scattered_Light {'support': 59, 'tp': 59, 'fp': 0, 'fn': 0, 'precision': 1.0, 'recall': 1.0, 'f1': 1.0}
+Scratchy {'support': 43, 'tp': 43, 'fp': 0, 'fn': 0, 'precision': 1.0, 'recall': 1.0, 'f1': 1.0}
+Tomte {'support': 59, 'tp': 58, 'fp': 2, 'fn': 1, 'precision': 0.9666666666666667, 'recall': 0.9830508474576272, 'f1': 0.9747899159663865}
+Violin_Mode {'support': 58, 'tp': 55, 'fp': 5, 'fn': 3, 'precision': 0.9166666666666666, 'recall': 0.9482758620689655, 'f1': 0.9322033898305084}
+Wandering_Line {'support': 2, 'tp': 2, 'fp': 1, 'fn': 0, 'precision': 0.6666666666666666, 'recall': 1.0, 'f1': 0.8}
+Whistle {'support': 60, 'tp': 53, 'fp': 1, 'fn': 7, 'precision': 0.9814814814814815, 'recall': 0.8833333333333333, 'f1': 0.9298245614035088}
+era {'O3a': {'n': 456, 'accuracy': 0.9627192982456141, 'macro_f1_present': 0.9488756326982614}, 'O3b': {'n': 501, 'accuracy': 0.9640718562874252, 'macro_f1_present': 0.8840701982802093}}
+ifo {'H1': {'n': 400, 'accuracy': 0.965, 'macro_f1_present': 0.902791199959257}, 'L1': {'n': 557, 'accuracy': 0.9622980251346499, 'macro_f1_present': 0.911720223559088}}
+prov {'ml_pseudo_0.99': {'n': 270, 'accuracy': 0.9629629629629629, 'macro_f1_present': 0.858505607812663, 'classes_present': 10}, 'volunteer_final': {'n': 687, 'accuracy': 0.9636098981077147, 'macro_f1_present': 0.9677232093575601, 'classes_present': 12}}

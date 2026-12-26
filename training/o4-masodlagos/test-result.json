@@ -1,0 +1,1932 @@
+{
+ "chosen_seed": 20261216,
+ "seeds": {
+  "20261216": {
+   "best_epoch": 10,
+   "history": [
+    {
+     "epoch": 1,
+     "val_accuracy": 0.8149038461538461,
+     "val_macro_f1": 0.3858332882811702
+    },
+    {
+     "epoch": 2,
+     "val_accuracy": 0.8100961538461539,
+     "val_macro_f1": 0.44250636891503425
+    },
+    {
+     "epoch": 3,
+     "val_accuracy": 0.9254807692307693,
+     "val_macro_f1": 0.6665405900498577
+    },
+    {
+     "epoch": 4,
+     "val_accuracy": 0.9326923076923077,
+     "val_macro_f1": 0.718048424988418
+    },
+    {
+     "epoch": 5,
+     "val_accuracy": 0.8966346153846154,
+     "val_macro_f1": 0.786571782164416
+    },
+    {
+     "epoch": 6,
+     "val_accuracy": 0.9350961538461539,
+     "val_macro_f1": 0.8081572659124054
+    },
+    {
+     "epoch": 7,
+     "val_accuracy": 0.9326923076923077,
+     "val_macro_f1": 0.7963716250390849
+    },
+    {
+     "epoch": 8,
+     "val_accuracy": 0.9254807692307693,
+     "val_macro_f1": 0.8016032314392444
+    },
+    {
+     "epoch": 9,
+     "val_accuracy": 0.9302884615384616,
+     "val_macro_f1": 0.8053234406265499
+    },
+    {
+     "epoch": 10,
+     "val_accuracy": 0.9543269230769231,
+     "val_macro_f1": 0.8451973770086483
+    },
+    {
+     "epoch": 11,
+     "val_accuracy": 0.9519230769230769,
+     "val_macro_f1": 0.8256410460115954
+    },
+    {
+     "epoch": 12,
+     "val_accuracy": 0.9375,
+     "val_macro_f1": 0.8073453245764064
+    },
+    {
+     "epoch": 13,
+     "val_accuracy": 0.9615384615384616,
+     "val_macro_f1": 0.832606554155189
+    },
+    {
+     "epoch": 14,
+     "val_accuracy": 0.9495192307692307,
+     "val_macro_f1": 0.8301334920899114
+    },
+    {
+     "epoch": 15,
+     "val_accuracy": 0.9519230769230769,
+     "val_macro_f1": 0.8081279898774321
+    },
+    {
+     "epoch": 16,
+     "val_accuracy": 0.9543269230769231,
+     "val_macro_f1": 0.8231871988398757
+    },
+    {
+     "epoch": 17,
+     "val_accuracy": 0.9399038461538461,
+     "val_macro_f1": 0.805749151602133
+    },
+    {
+     "epoch": 18,
+     "val_accuracy": 0.9615384615384616,
+     "val_macro_f1": 0.842054356046344
+    }
+   ],
+   "validation": {
+    "n": 416,
+    "accuracy": 0.9543269230769231,
+    "balanced_accuracy": 0.839795008912656,
+    "macro_f1_present": 0.8451973770086483,
+    "classes_present": 17
+   },
+   "validation_per_class": {
+    "1080Lines": {
+     "support": 4,
+     "tp": 2,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.5,
+     "recall": 0.5,
+     "f1": 0.5
+    },
+    "1400Ripples": {
+     "support": 3,
+     "tp": 2,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.6666666666666666,
+     "recall": 0.6666666666666666,
+     "f1": 0.6666666666666666
+    },
+    "Air_Compressor": {
+     "support": 12,
+     "tp": 12,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.9230769230769231,
+     "recall": 1.0,
+     "f1": 0.9600000000000001
+    },
+    "Blip": {
+     "support": 60,
+     "tp": 59,
+     "fp": 8,
+     "fn": 1,
+     "precision": 0.8805970149253731,
+     "recall": 0.9833333333333333,
+     "f1": 0.9291338582677166
+    },
+    "Blip_Low_Frequency": {
+     "support": 2,
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Extremely_Loud": {
+     "support": 46,
+     "tp": 46,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Helix": {
+     "support": 1,
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "Koi_Fish": {
+     "support": 60,
+     "tp": 58,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.9666666666666667,
+     "recall": 0.9666666666666667,
+     "f1": 0.9666666666666667
+    },
+    "Light_Modulation": {
+     "support": 1,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Low_Frequency_Burst": {
+     "support": 40,
+     "tp": 40,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "No_Glitch": {
+     "support": 60,
+     "tp": 59,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.9672131147540983,
+     "recall": 0.9833333333333333,
+     "f1": 0.9752066115702478
+    },
+    "Power_Line": {
+     "support": 12,
+     "tp": 12,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Repeating_Blips": {
+     "support": 44,
+     "tp": 36,
+     "fp": 1,
+     "fn": 8,
+     "precision": 0.972972972972973,
+     "recall": 0.8181818181818182,
+     "f1": 0.8888888888888891
+    },
+    "Scattered_Light": {
+     "support": 60,
+     "tp": 59,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.9833333333333333,
+     "f1": 0.9915966386554621
+    },
+    "Scratchy": {
+     "support": 8,
+     "tp": 7,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.7777777777777778,
+     "recall": 0.875,
+     "f1": 0.823529411764706
+    },
+    "Violin_Mode": {
+     "support": 2,
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5,
+     "f1": 0.6666666666666666
+    },
+    "Wandering_Line": {
+     "support": 1,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "test_summary": {
+    "n": 415,
+    "accuracy": 0.9686746987951808,
+    "balanced_accuracy": 0.8479329494035377,
+    "macro_f1_present": 0.838090091305508,
+    "classes_present": 17
+   },
+   "test_primary9": {
+    "n": 382,
+    "accuracy": 0.981675392670157,
+    "balanced_accuracy": 0.9766511266511265,
+    "macro_f1_present": 0.9828976112088067,
+    "classes_present": 9
+   },
+   "measurement": {
+    "Air_Compressor": {
+     "n": 11,
+     "correct": 11,
+     "recall": 1.0,
+     "wilson95": [
+      0.7411599827511859,
+      1.0
+     ],
+     "predicted_as": {
+      "Air_Compressor": 11
+     },
+     "mean_confidence": 0.9749755859375
+    },
+    "Scratchy": {
+     "n": 18,
+     "correct": 18,
+     "recall": 1.0,
+     "wilson95": [
+      0.8241154494176252,
+      1.0
+     ],
+     "predicted_as": {
+      "Scratchy": 18
+     },
+     "mean_confidence": 0.9804214835166931
+    },
+    "1080Lines": {
+     "n": 34,
+     "correct": 34,
+     "recall": 1.0,
+     "wilson95": [
+      0.8984820937803899,
+      1.0
+     ],
+     "predicted_as": {
+      "1080Lines": 34
+     },
+     "mean_confidence": 0.747352123260498
+    },
+    "1400Ripples": {
+     "n": 1,
+     "correct": 0,
+     "recall": 0.0,
+     "wilson95": [
+      0.0,
+      0.7934567085261071
+     ],
+     "predicted_as": {
+      "1080Lines": 1
+     },
+     "mean_confidence": 0.610785722732544
+    },
+    "Violin_Mode": {
+     "n": 8,
+     "correct": 5,
+     "recall": 0.625,
+     "wilson95": [
+      0.30573785458380187,
+      0.863158240538479
+     ],
+     "predicted_as": {
+      "Violin_Mode": 5,
+      "1080Lines": 1,
+      "No_Glitch": 1,
+      "Extremely_Loud": 1
+     },
+     "mean_confidence": 0.8125343322753906
+    },
+    "Wandering_Line": {
+     "n": 2,
+     "correct": 2,
+     "recall": 1.0,
+     "wilson95": [
+      0.34237195288961925,
+      1.0
+     ],
+     "predicted_as": {
+      "Wandering_Line": 2
+     },
+     "mean_confidence": 0.6814095973968506
+    },
+    "Light_Modulation": {
+     "n": 1,
+     "correct": 0,
+     "recall": 0.0,
+     "wilson95": [
+      0.0,
+      0.7934567085261071
+     ],
+     "predicted_as": {
+      "Blip": 1
+     },
+     "mean_confidence": 0.6728942394256592
+    },
+    "Helix": {
+     "n": 0
+    },
+    "_osszes": {
+     "n": 75,
+     "correct": 70,
+     "accuracy": 0.9333333333333333,
+     "wilson95": [
+      0.8532474983062438,
+      0.9711903619096828
+     ]
+    }
+   }
+  },
+  "20261217": {
+   "best_epoch": 11,
+   "history": [
+    {
+     "epoch": 1,
+     "val_accuracy": 0.7908653846153846,
+     "val_macro_f1": 0.38902264980049334
+    },
+    {
+     "epoch": 2,
+     "val_accuracy": 0.8317307692307693,
+     "val_macro_f1": 0.5151242650396854
+    },
+    {
+     "epoch": 3,
+     "val_accuracy": 0.9086538461538461,
+     "val_macro_f1": 0.6836105937780692
+    },
+    {
+     "epoch": 4,
+     "val_accuracy": 0.875,
+     "val_macro_f1": 0.6482188765716672
+    },
+    {
+     "epoch": 5,
+     "val_accuracy": 0.8701923076923077,
+     "val_macro_f1": 0.7075230826002379
+    },
+    {
+     "epoch": 6,
+     "val_accuracy": 0.90625,
+     "val_macro_f1": 0.7807802663887068
+    },
+    {
+     "epoch": 7,
+     "val_accuracy": 0.8221153846153846,
+     "val_macro_f1": 0.6879015458533866
+    },
+    {
+     "epoch": 8,
+     "val_accuracy": 0.9086538461538461,
+     "val_macro_f1": 0.7736712997273756
+    },
+    {
+     "epoch": 9,
+     "val_accuracy": 0.9230769230769231,
+     "val_macro_f1": 0.8139895433954111
+    },
+    {
+     "epoch": 10,
+     "val_accuracy": 0.9423076923076923,
+     "val_macro_f1": 0.8137416762181884
+    },
+    {
+     "epoch": 11,
+     "val_accuracy": 0.9567307692307693,
+     "val_macro_f1": 0.8363941997629685
+    },
+    {
+     "epoch": 12,
+     "val_accuracy": 0.9495192307692307,
+     "val_macro_f1": 0.8211431437712904
+    },
+    {
+     "epoch": 13,
+     "val_accuracy": 0.9110576923076923,
+     "val_macro_f1": 0.7561507795685535
+    },
+    {
+     "epoch": 14,
+     "val_accuracy": 0.9350961538461539,
+     "val_macro_f1": 0.7870855431815367
+    },
+    {
+     "epoch": 15,
+     "val_accuracy": 0.9254807692307693,
+     "val_macro_f1": 0.7928027663873374
+    },
+    {
+     "epoch": 16,
+     "val_accuracy": 0.8701923076923077,
+     "val_macro_f1": 0.6773295529928308
+    },
+    {
+     "epoch": 17,
+     "val_accuracy": 0.8966346153846154,
+     "val_macro_f1": 0.7776527197598481
+    },
+    {
+     "epoch": 18,
+     "val_accuracy": 0.9254807692307693,
+     "val_macro_f1": 0.7908945055895624
+    },
+    {
+     "epoch": 19,
+     "val_accuracy": 0.8870192307692307,
+     "val_macro_f1": 0.785110670975033
+    }
+   ],
+   "validation": {
+    "n": 416,
+    "accuracy": 0.9567307692307693,
+    "balanced_accuracy": 0.8464795008912657,
+    "macro_f1_present": 0.8363941997629685,
+    "classes_present": 17
+   },
+   "validation_per_class": {
+    "1080Lines": {
+     "support": 4,
+     "tp": 1,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.25,
+     "f1": 0.4
+    },
+    "1400Ripples": {
+     "support": 3,
+     "tp": 3,
+     "fp": 5,
+     "fn": 0,
+     "precision": 0.375,
+     "recall": 1.0,
+     "f1": 0.5454545454545454
+    },
+    "Air_Compressor": {
+     "support": 12,
+     "tp": 12,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.9230769230769231,
+     "recall": 1.0,
+     "f1": 0.9600000000000001
+    },
+    "Blip": {
+     "support": 60,
+     "tp": 58,
+     "fp": 4,
+     "fn": 2,
+     "precision": 0.9354838709677419,
+     "recall": 0.9666666666666667,
+     "f1": 0.9508196721311476
+    },
+    "Blip_Low_Frequency": {
+     "support": 2,
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Extremely_Loud": {
+     "support": 46,
+     "tp": 46,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Helix": {
+     "support": 1,
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "Koi_Fish": {
+     "support": 60,
+     "tp": 59,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.9833333333333333,
+     "recall": 0.9833333333333333,
+     "f1": 0.9833333333333333
+    },
+    "Light_Modulation": {
+     "support": 1,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Low_Frequency_Burst": {
+     "support": 40,
+     "tp": 38,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "recall": 0.95,
+     "f1": 0.9743589743589743
+    },
+    "No_Glitch": {
+     "support": 60,
+     "tp": 58,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.9830508474576272,
+     "recall": 0.9666666666666667,
+     "f1": 0.9747899159663865
+    },
+    "Power_Line": {
+     "support": 12,
+     "tp": 12,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.9230769230769231,
+     "recall": 1.0,
+     "f1": 0.9600000000000001
+    },
+    "Repeating_Blips": {
+     "support": 44,
+     "tp": 41,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.9761904761904762,
+     "recall": 0.9318181818181818,
+     "f1": 0.9534883720930233
+    },
+    "Scattered_Light": {
+     "support": 60,
+     "tp": 58,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.9830508474576272,
+     "recall": 0.9666666666666667,
+     "f1": 0.9747899159663865
+    },
+    "Scratchy": {
+     "support": 8,
+     "tp": 7,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.875,
+     "recall": 0.875,
+     "f1": 0.875
+    },
+    "Violin_Mode": {
+     "support": 2,
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5,
+     "f1": 0.6666666666666666
+    },
+    "Wandering_Line": {
+     "support": 1,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "test_summary": {
+    "n": 415,
+    "accuracy": 0.9542168674698795,
+    "balanced_accuracy": 0.8414888863671826,
+    "macro_f1_present": 0.8249082007814225,
+    "classes_present": 17
+   },
+   "test_primary9": {
+    "n": 382,
+    "accuracy": 0.9659685863874345,
+    "balanced_accuracy": 0.9644790075824559,
+    "macro_f1_present": 0.9718471434317567,
+    "classes_present": 9
+   },
+   "measurement": {
+    "Air_Compressor": {
+     "n": 11,
+     "correct": 11,
+     "recall": 1.0,
+     "wilson95": [
+      0.7411599827511859,
+      1.0
+     ],
+     "predicted_as": {
+      "Air_Compressor": 11
+     },
+     "mean_confidence": 0.9839462637901306
+    },
+    "Scratchy": {
+     "n": 18,
+     "correct": 18,
+     "recall": 1.0,
+     "wilson95": [
+      0.8241154494176252,
+      1.0
+     ],
+     "predicted_as": {
+      "Scratchy": 18
+     },
+     "mean_confidence": 0.9822201132774353
+    },
+    "1080Lines": {
+     "n": 34,
+     "correct": 28,
+     "recall": 0.8235294117647058,
+     "wilson95": [
+      0.6648593225994784,
+      0.9165114439643031
+     ],
+     "predicted_as": {
+      "1400Ripples": 6,
+      "1080Lines": 28
+     },
+     "mean_confidence": 0.7219770550727844
+    },
+    "1400Ripples": {
+     "n": 1,
+     "correct": 1,
+     "recall": 1.0,
+     "wilson95": [
+      0.20654329147389294,
+      1.0
+     ],
+     "predicted_as": {
+      "1400Ripples": 1
+     },
+     "mean_confidence": 0.5365607142448425
+    },
+    "Violin_Mode": {
+     "n": 8,
+     "correct": 6,
+     "recall": 0.75,
+     "wilson95": [
+      0.40926987910258916,
+      0.9285223111419724
+     ],
+     "predicted_as": {
+      "Violin_Mode": 6,
+      "No_Glitch": 2
+     },
+     "mean_confidence": 0.8258715867996216
+    },
+    "Wandering_Line": {
+     "n": 2,
+     "correct": 2,
+     "recall": 1.0,
+     "wilson95": [
+      0.34237195288961925,
+      1.0
+     ],
+     "predicted_as": {
+      "Wandering_Line": 2
+     },
+     "mean_confidence": 0.7534724473953247
+    },
+    "Light_Modulation": {
+     "n": 1,
+     "correct": 0,
+     "recall": 0.0,
+     "wilson95": [
+      0.0,
+      0.7934567085261071
+     ],
+     "predicted_as": {
+      "Repeating_Blips": 1
+     },
+     "mean_confidence": 0.8340715765953064
+    },
+    "Helix": {
+     "n": 0
+    },
+    "_osszes": {
+     "n": 75,
+     "correct": 66,
+     "accuracy": 0.88,
+     "wilson95": [
+      0.7874015748031495,
+      0.9355670103092784
+     ]
+    }
+   }
+  },
+  "20261218": {
+   "best_epoch": 11,
+   "history": [
+    {
+     "epoch": 1,
+     "val_accuracy": 0.7668269230769231,
+     "val_macro_f1": 0.35686764633156054
+    },
+    {
+     "epoch": 2,
+     "val_accuracy": 0.8653846153846154,
+     "val_macro_f1": 0.5313286659840425
+    },
+    {
+     "epoch": 3,
+     "val_accuracy": 0.9302884615384616,
+     "val_macro_f1": 0.7455225589481644
+    },
+    {
+     "epoch": 4,
+     "val_accuracy": 0.8990384615384616,
+     "val_macro_f1": 0.6569161424303026
+    },
+    {
+     "epoch": 5,
+     "val_accuracy": 0.9447115384615384,
+     "val_macro_f1": 0.7963588017565663
+    },
+    {
+     "epoch": 6,
+     "val_accuracy": 0.9158653846153846,
+     "val_macro_f1": 0.7840725549312856
+    },
+    {
+     "epoch": 7,
+     "val_accuracy": 0.9182692307692307,
+     "val_macro_f1": 0.7394330465381347
+    },
+    {
+     "epoch": 8,
+     "val_accuracy": 0.9278846153846154,
+     "val_macro_f1": 0.8085953554842757
+    },
+    {
+     "epoch": 9,
+     "val_accuracy": 0.9447115384615384,
+     "val_macro_f1": 0.789359192935233
+    },
+    {
+     "epoch": 10,
+     "val_accuracy": 0.9302884615384616,
+     "val_macro_f1": 0.7933881750517009
+    },
+    {
+     "epoch": 11,
+     "val_accuracy": 0.9615384615384616,
+     "val_macro_f1": 0.8351529016032733
+    },
+    {
+     "epoch": 12,
+     "val_accuracy": 0.90625,
+     "val_macro_f1": 0.7910995671370894
+    },
+    {
+     "epoch": 13,
+     "val_accuracy": 0.9254807692307693,
+     "val_macro_f1": 0.7536777481524276
+    },
+    {
+     "epoch": 14,
+     "val_accuracy": 0.7932692307692307,
+     "val_macro_f1": 0.6872010989329363
+    },
+    {
+     "epoch": 15,
+     "val_accuracy": 0.9471153846153846,
+     "val_macro_f1": 0.8069578481854062
+    },
+    {
+     "epoch": 16,
+     "val_accuracy": 0.90625,
+     "val_macro_f1": 0.7757849854436959
+    },
+    {
+     "epoch": 17,
+     "val_accuracy": 0.9375,
+     "val_macro_f1": 0.804198523506482
+    },
+    {
+     "epoch": 18,
+     "val_accuracy": 0.9591346153846154,
+     "val_macro_f1": 0.8131103571944314
+    },
+    {
+     "epoch": 19,
+     "val_accuracy": 0.8870192307692307,
+     "val_macro_f1": 0.7479873507635143
+    }
+   ],
+   "validation": {
+    "n": 416,
+    "accuracy": 0.9615384615384616,
+    "balanced_accuracy": 0.8297818336820894,
+    "macro_f1_present": 0.8351529016032733,
+    "classes_present": 17
+   },
+   "validation_per_class": {
+    "1080Lines": {
+     "support": 4,
+     "tp": 1,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.25,
+     "f1": 0.4
+    },
+    "1400Ripples": {
+     "support": 3,
+     "tp": 2,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.3333333333333333,
+     "recall": 0.6666666666666666,
+     "f1": 0.4444444444444444
+    },
+    "Air_Compressor": {
+     "support": 12,
+     "tp": 12,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Blip": {
+     "support": 60,
+     "tp": 59,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.9365079365079365,
+     "recall": 0.9833333333333333,
+     "f1": 0.9593495934959351
+    },
+    "Blip_Low_Frequency": {
+     "support": 2,
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Extremely_Loud": {
+     "support": 46,
+     "tp": 45,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.9782608695652174,
+     "f1": 0.989010989010989
+    },
+    "Helix": {
+     "support": 1,
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "Koi_Fish": {
+     "support": 60,
+     "tp": 59,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.9365079365079365,
+     "recall": 0.9833333333333333,
+     "f1": 0.9593495934959351
+    },
+    "Light_Modulation": {
+     "support": 1,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Low_Frequency_Burst": {
+     "support": 40,
+     "tp": 40,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "No_Glitch": {
+     "support": 60,
+     "tp": 59,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.9672131147540983,
+     "recall": 0.9833333333333333,
+     "f1": 0.9752066115702478
+    },
+    "Power_Line": {
+     "support": 12,
+     "tp": 12,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Repeating_Blips": {
+     "support": 44,
+     "tp": 39,
+     "fp": 1,
+     "fn": 5,
+     "precision": 0.975,
+     "recall": 0.8863636363636364,
+     "f1": 0.9285714285714285
+    },
+    "Scattered_Light": {
+     "support": 60,
+     "tp": 60,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Scratchy": {
+     "support": 8,
+     "tp": 7,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.875,
+     "recall": 0.875,
+     "f1": 0.875
+    },
+    "Violin_Mode": {
+     "support": 2,
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5,
+     "f1": 0.6666666666666666
+    },
+    "Wandering_Line": {
+     "support": 1,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "test_summary": {
+    "n": 415,
+    "accuracy": 0.9590361445783132,
+    "balanced_accuracy": 0.8723751400729088,
+    "macro_f1_present": 0.8691726877680988,
+    "classes_present": 17
+   },
+   "test_primary9": {
+    "n": 382,
+    "accuracy": 0.9685863874345549,
+    "balanced_accuracy": 0.9672641534710499,
+    "macro_f1_present": 0.970518816222141,
+    "classes_present": 9
+   },
+   "measurement": {
+    "Air_Compressor": {
+     "n": 11,
+     "correct": 11,
+     "recall": 1.0,
+     "wilson95": [
+      0.7411599827511859,
+      1.0
+     ],
+     "predicted_as": {
+      "Air_Compressor": 11
+     },
+     "mean_confidence": 0.9585641622543335
+    },
+    "Scratchy": {
+     "n": 18,
+     "correct": 18,
+     "recall": 1.0,
+     "wilson95": [
+      0.8241154494176252,
+      1.0
+     ],
+     "predicted_as": {
+      "Scratchy": 18
+     },
+     "mean_confidence": 0.9568827152252197
+    },
+    "1080Lines": {
+     "n": 34,
+     "correct": 23,
+     "recall": 0.6764705882352942,
+     "wilson95": [
+      0.5084258404811939,
+      0.8086854867354143
+     ],
+     "predicted_as": {
+      "1400Ripples": 11,
+      "1080Lines": 23
+     },
+     "mean_confidence": 0.6570833921432495
+    },
+    "1400Ripples": {
+     "n": 1,
+     "correct": 1,
+     "recall": 1.0,
+     "wilson95": [
+      0.20654329147389294,
+      1.0
+     ],
+     "predicted_as": {
+      "1400Ripples": 1
+     },
+     "mean_confidence": 0.5538142323493958
+    },
+    "Violin_Mode": {
+     "n": 8,
+     "correct": 7,
+     "recall": 0.875,
+     "wilson95": [
+      0.5291051942301386,
+      0.9775830911367038
+     ],
+     "predicted_as": {
+      "Violin_Mode": 7,
+      "No_Glitch": 1
+     },
+     "mean_confidence": 0.9394906163215637
+    },
+    "Wandering_Line": {
+     "n": 2,
+     "correct": 2,
+     "recall": 1.0,
+     "wilson95": [
+      0.34237195288961925,
+      1.0
+     ],
+     "predicted_as": {
+      "Wandering_Line": 2
+     },
+     "mean_confidence": 0.6450290083885193
+    },
+    "Light_Modulation": {
+     "n": 1,
+     "correct": 0,
+     "recall": 0.0,
+     "wilson95": [
+      0.0,
+      0.7934567085261071
+     ],
+     "predicted_as": {
+      "Blip": 1
+     },
+     "mean_confidence": 0.42553240060806274
+    },
+    "Helix": {
+     "n": 0
+    },
+    "_osszes": {
+     "n": 75,
+     "correct": 62,
+     "accuracy": 0.8266666666666667,
+     "wilson95": [
+      0.7256897902417947,
+      0.8958095197671345
+     ]
+    }
+   }
+  }
+ },
+ "train_n": 1947,
+ "val_n": 416,
+ "test_n": 415,
+ "measurement_n": 75,
+ "validation": {
+  "n": 416,
+  "accuracy": 0.9543269230769231,
+  "balanced_accuracy": 0.839795008912656,
+  "macro_f1_present": 0.8451973770086483,
+  "classes_present": 17
+ },
+ "validation_per_class": {
+  "1080Lines": {
+   "support": 4,
+   "tp": 2,
+   "fp": 2,
+   "fn": 2,
+   "precision": 0.5,
+   "recall": 0.5,
+   "f1": 0.5
+  },
+  "1400Ripples": {
+   "support": 3,
+   "tp": 2,
+   "fp": 1,
+   "fn": 1,
+   "precision": 0.6666666666666666,
+   "recall": 0.6666666666666666,
+   "f1": 0.6666666666666666
+  },
+  "Air_Compressor": {
+   "support": 12,
+   "tp": 12,
+   "fp": 1,
+   "fn": 0,
+   "precision": 0.9230769230769231,
+   "recall": 1.0,
+   "f1": 0.9600000000000001
+  },
+  "Blip": {
+   "support": 60,
+   "tp": 59,
+   "fp": 8,
+   "fn": 1,
+   "precision": 0.8805970149253731,
+   "recall": 0.9833333333333333,
+   "f1": 0.9291338582677166
+  },
+  "Blip_Low_Frequency": {
+   "support": 2,
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "Extremely_Loud": {
+   "support": 46,
+   "tp": 46,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "Helix": {
+   "support": 1,
+   "tp": 0,
+   "fp": 0,
+   "fn": 1,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "Koi_Fish": {
+   "support": 60,
+   "tp": 58,
+   "fp": 2,
+   "fn": 2,
+   "precision": 0.9666666666666667,
+   "recall": 0.9666666666666667,
+   "f1": 0.9666666666666667
+  },
+  "Light_Modulation": {
+   "support": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "Low_Frequency_Burst": {
+   "support": 40,
+   "tp": 40,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "No_Glitch": {
+   "support": 60,
+   "tp": 59,
+   "fp": 2,
+   "fn": 1,
+   "precision": 0.9672131147540983,
+   "recall": 0.9833333333333333,
+   "f1": 0.9752066115702478
+  },
+  "Power_Line": {
+   "support": 12,
+   "tp": 12,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "Repeating_Blips": {
+   "support": 44,
+   "tp": 36,
+   "fp": 1,
+   "fn": 8,
+   "precision": 0.972972972972973,
+   "recall": 0.8181818181818182,
+   "f1": 0.8888888888888891
+  },
+  "Scattered_Light": {
+   "support": 60,
+   "tp": 59,
+   "fp": 0,
+   "fn": 1,
+   "precision": 1.0,
+   "recall": 0.9833333333333333,
+   "f1": 0.9915966386554621
+  },
+  "Scratchy": {
+   "support": 8,
+   "tp": 7,
+   "fp": 2,
+   "fn": 1,
+   "precision": 0.7777777777777778,
+   "recall": 0.875,
+   "f1": 0.823529411764706
+  },
+  "Violin_Mode": {
+   "support": 2,
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "precision": 1.0,
+   "recall": 0.5,
+   "f1": 0.6666666666666666
+  },
+  "Wandering_Line": {
+   "support": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "test_all": {
+  "n": 415,
+  "accuracy": 0.9686746987951808,
+  "balanced_accuracy": 0.8479329494035377,
+  "macro_f1_present": 0.838090091305508,
+  "classes_present": 17,
+  "per_class": {
+   "1080Lines": {
+    "support": 4,
+    "tp": 4,
+    "fp": 2,
+    "fn": 0,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "f1": 0.8
+   },
+   "1400Ripples": {
+    "support": 4,
+    "tp": 1,
+    "fp": 0,
+    "fn": 3,
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4
+   },
+   "Air_Compressor": {
+    "support": 12,
+    "tp": 12,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.9230769230769231,
+    "recall": 1.0,
+    "f1": 0.9600000000000001
+   },
+   "Blip": {
+    "support": 60,
+    "tp": 60,
+    "fp": 4,
+    "fn": 0,
+    "precision": 0.9375,
+    "recall": 1.0,
+    "f1": 0.967741935483871
+   },
+   "Blip_Low_Frequency": {
+    "support": 1,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Extremely_Loud": {
+    "support": 47,
+    "tp": 47,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Helix": {
+    "support": 1,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Koi_Fish": {
+    "support": 60,
+    "tp": 60,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.9836065573770492,
+    "recall": 1.0,
+    "f1": 0.9917355371900827
+   },
+   "Light_Modulation": {
+    "support": 1,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "Low_Frequency_Burst": {
+    "support": 39,
+    "tp": 38,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9743589743589743,
+    "recall": 0.9743589743589743,
+    "f1": 0.9743589743589743
+   },
+   "No_Glitch": {
+    "support": 58,
+    "tp": 58,
+    "fp": 2,
+    "fn": 0,
+    "precision": 0.9666666666666667,
+    "recall": 1.0,
+    "f1": 0.983050847457627
+   },
+   "Power_Line": {
+    "support": 13,
+    "tp": 12,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9230769230769231,
+    "f1": 0.9600000000000001
+   },
+   "Repeating_Blips": {
+    "support": 44,
+    "tp": 40,
+    "fp": 0,
+    "fn": 4,
+    "precision": 1.0,
+    "recall": 0.9090909090909091,
+    "f1": 0.9523809523809523
+   },
+   "Scattered_Light": {
+    "support": 60,
+    "tp": 59,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9833333333333333,
+    "f1": 0.9915966386554621
+   },
+   "Scratchy": {
+    "support": 8,
+    "tp": 7,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1": 0.9333333333333333
+   },
+   "Violin_Mode": {
+    "support": 2,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+   },
+   "Wandering_Line": {
+    "support": 1,
+    "tp": 1,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666
+   }
+  }
+ },
+ "test_primary9": {
+  "n": 382,
+  "accuracy": 0.981675392670157,
+  "balanced_accuracy": 0.9766511266511265,
+  "macro_f1_present": 0.9828976112088067,
+  "classes_present": 9
+ },
+ "test_primary9_per_class": {
+  "Blip": {
+   "support": 60,
+   "tp": 60,
+   "fp": 4,
+   "fn": 0,
+   "precision": 0.9375,
+   "recall": 1.0,
+   "f1": 0.967741935483871
+  },
+  "Blip_Low_Frequency": {
+   "support": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "Extremely_Loud": {
+   "support": 47,
+   "tp": 47,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "Koi_Fish": {
+   "support": 60,
+   "tp": 60,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "Low_Frequency_Burst": {
+   "support": 39,
+   "tp": 38,
+   "fp": 1,
+   "fn": 1,
+   "precision": 0.9743589743589743,
+   "recall": 0.9743589743589743,
+   "f1": 0.9743589743589743
+  },
+  "No_Glitch": {
+   "support": 58,
+   "tp": 58,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "Power_Line": {
+   "support": 13,
+   "tp": 12,
+   "fp": 0,
+   "fn": 1,
+   "precision": 1.0,
+   "recall": 0.9230769230769231,
+   "f1": 0.9600000000000001
+  },
+  "Repeating_Blips": {
+   "support": 44,
+   "tp": 40,
+   "fp": 0,
+   "fn": 4,
+   "precision": 1.0,
+   "recall": 0.9090909090909091,
+   "f1": 0.9523809523809523
+  },
+  "Scattered_Light": {
+   "support": 60,
+   "tp": 59,
+   "fp": 0,
+   "fn": 1,
+   "precision": 1.0,
+   "recall": 0.9833333333333333,
+   "f1": 0.9915966386554621
+  }
+ },
+ "test_weak": {
+  "Air_Compressor": {
+   "n": 12,
+   "correct": 12,
+   "recall": 1.0,
+   "wilson95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "predicted_as": {
+    "Air_Compressor": 12
+   },
+   "mean_confidence": 0.9710319638252258
+  },
+  "Scratchy": {
+   "n": 8,
+   "correct": 7,
+   "recall": 0.875,
+   "wilson95": [
+    0.5291051942301386,
+    0.9775830911367038
+   ],
+   "predicted_as": {
+    "Scratchy": 7,
+    "No_Glitch": 1
+   },
+   "mean_confidence": 0.9752883911132812
+  },
+  "1080Lines": {
+   "n": 4,
+   "correct": 4,
+   "recall": 1.0,
+   "wilson95": [
+    0.5100999795960008,
+    1.0
+   ],
+   "predicted_as": {
+    "1080Lines": 4
+   },
+   "mean_confidence": 0.5601919889450073
+  },
+  "1400Ripples": {
+   "n": 4,
+   "correct": 1,
+   "recall": 0.25,
+   "wilson95": [
+    0.045586062644636216,
+    0.6993639475573634
+   ],
+   "predicted_as": {
+    "No_Glitch": 1,
+    "1400Ripples": 1,
+    "1080Lines": 2
+   },
+   "mean_confidence": 0.42651069164276123
+  },
+  "Violin_Mode": {
+   "n": 2,
+   "correct": 1,
+   "recall": 0.5,
+   "wilson95": [
+    0.09452865480086614,
+    0.9054713451991339
+   ],
+   "predicted_as": {
+    "Violin_Mode": 1,
+    "Wandering_Line": 1
+   },
+   "mean_confidence": 0.8129853010177612
+  },
+  "Wandering_Line": {
+   "n": 1,
+   "correct": 1,
+   "recall": 1.0,
+   "wilson95": [
+    0.20654329147389294,
+    1.0
+   ],
+   "predicted_as": {
+    "Wandering_Line": 1
+   },
+   "mean_confidence": 0.871209979057312
+  },
+  "Light_Modulation": {
+   "n": 1,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.7934567085261071
+   ],
+   "predicted_as": {
+    "Koi_Fish": 1
+   },
+   "mean_confidence": 0.396638959646225
+  },
+  "Helix": {
+   "n": 1,
+   "correct": 1,
+   "recall": 1.0,
+   "wilson95": [
+    0.20654329147389294,
+    1.0
+   ],
+   "predicted_as": {
+    "Helix": 1
+   },
+   "mean_confidence": 0.5361031889915466
+  },
+  "_osszes": {
+   "n": 33,
+   "correct": 27,
+   "accuracy": 0.8181818181818182,
+   "wilson95": [
+    0.656114329507048,
+    0.9138934877430174
+   ]
+  }
+ },
+ "measurement": {
+  "Air_Compressor": {
+   "n": 11,
+   "correct": 11,
+   "recall": 1.0,
+   "wilson95": [
+    0.7411599827511859,
+    1.0
+   ],
+   "predicted_as": {
+    "Air_Compressor": 11
+   },
+   "mean_confidence": 0.9749755859375
+  },
+  "Scratchy": {
+   "n": 18,
+   "correct": 18,
+   "recall": 1.0,
+   "wilson95": [
+    0.8241154494176252,
+    1.0
+   ],
+   "predicted_as": {
+    "Scratchy": 18
+   },
+   "mean_confidence": 0.9804214835166931
+  },
+  "1080Lines": {
+   "n": 34,
+   "correct": 34,
+   "recall": 1.0,
+   "wilson95": [
+    0.8984820937803899,
+    1.0
+   ],
+   "predicted_as": {
+    "1080Lines": 34
+   },
+   "mean_confidence": 0.747352123260498
+  },
+  "1400Ripples": {
+   "n": 1,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.7934567085261071
+   ],
+   "predicted_as": {
+    "1080Lines": 1
+   },
+   "mean_confidence": 0.610785722732544
+  },
+  "Violin_Mode": {
+   "n": 8,
+   "correct": 5,
+   "recall": 0.625,
+   "wilson95": [
+    0.30573785458380187,
+    0.863158240538479
+   ],
+   "predicted_as": {
+    "Violin_Mode": 5,
+    "1080Lines": 1,
+    "No_Glitch": 1,
+    "Extremely_Loud": 1
+   },
+   "mean_confidence": 0.8125343322753906
+  },
+  "Wandering_Line": {
+   "n": 2,
+   "correct": 2,
+   "recall": 1.0,
+   "wilson95": [
+    0.34237195288961925,
+    1.0
+   ],
+   "predicted_as": {
+    "Wandering_Line": 2
+   },
+   "mean_confidence": 0.6814095973968506
+  },
+  "Light_Modulation": {
+   "n": 1,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.7934567085261071
+   ],
+   "predicted_as": {
+    "Blip": 1
+   },
+   "mean_confidence": 0.6728942394256592
+  },
+  "Helix": {
+   "n": 0
+  },
+  "_osszes": {
+   "n": 75,
+   "correct": 70,
+   "accuracy": 0.9333333333333333,
+   "wilson95": [
+    0.8532474983062438,
+    0.9711903619096828
+   ]
+  }
+ },
+ "measurement_v9_primary": {
+  "Air_Compressor": {
+   "n": 11,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    2.7755575615628914e-17,
+    0.2588400172488141
+   ],
+   "predicted_as": {
+    "Scattered_Light": 10,
+    "No_Glitch": 1
+   },
+   "mean_confidence": 0.7676638960838318
+  },
+  "Scratchy": {
+   "n": 18,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.1758845505823749
+   ],
+   "predicted_as": {
+    "Power_Line": 3,
+    "Repeating_Blips": 12,
+    "No_Glitch": 1,
+    "Koi_Fish": 2
+   },
+   "mean_confidence": 0.7158347368240356
+  },
+  "1080Lines": {
+   "n": 34,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.10151790621961015
+   ],
+   "predicted_as": {
+    "No_Glitch": 31,
+    "Scattered_Light": 3
+   },
+   "mean_confidence": 0.8781547546386719
+  },
+  "1400Ripples": {
+   "n": 1,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.7934567085261071
+   ],
+   "predicted_as": {
+    "No_Glitch": 1
+   },
+   "mean_confidence": 0.9568853378295898
+  },
+  "Violin_Mode": {
+   "n": 8,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.3244156195108769
+   ],
+   "predicted_as": {
+    "Extremely_Loud": 6,
+    "No_Glitch": 2
+   },
+   "mean_confidence": 0.9691637754440308
+  },
+  "Wandering_Line": {
+   "n": 2,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576280471103807
+   ],
+   "predicted_as": {
+    "No_Glitch": 2
+   },
+   "mean_confidence": 0.6630324721336365
+  },
+  "Light_Modulation": {
+   "n": 1,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.7934567085261071
+   ],
+   "predicted_as": {
+    "Repeating_Blips": 1
+   },
+   "mean_confidence": 0.845483660697937
+  },
+  "Helix": {
+   "n": 0
+  },
+  "_osszes": {
+   "n": 75,
+   "correct": 0,
+   "accuracy": 0.0,
+   "wilson95": [
+    0.0,
+    0.04872554590470005
+   ]
+  }
+ },
+ "leakage_checks": {
+  "inherited_excluded": [
+   428,
+   522,
+   548,
+   552,
+   578,
+   608,
+   668,
+   677,
+   1423,
+   1741,
+   1768
+  ],
+  "download_failures": [],
+  "usable_events": 2778,
+  "kept_hash_overlap_measurement": 0,
+  "kept_hash_overlap_stage5": 0,
+  "kept_hash_overlap_v3": 0,
+  "kept_hash_overlap_stage4": 0,
+  "kept_duplicate_hashes": 0,
+  "kept_split_hash_overlap": 0,
+  "id_overlap_stage7_used": 0,
+  "id_overlap_stage5_used": 0,
+  "id_overlap_stage4_used": 0
+ }
+}

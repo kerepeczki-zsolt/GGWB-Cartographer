@@ -1,0 +1,24 @@
+class,support,precision,recall,f1,provenance_test
+1080Lines,2,0.000000,0.000000,0.000000,{'ml_pseudo_0.99': 2}
+1400Ripples,42,0.954545,1.000000,0.976744,{'ml_pseudo_0.99': 42}
+Air_Compressor,51,0.944444,1.000000,0.971429,{'ml_pseudo_0.99': 51}
+Blip,58,0.982759,0.982759,0.982759,{'volunteer_final': 58}
+Blip_Low_Frequency,57,0.982456,0.982456,0.982456,{'ml_pseudo_0.99': 57}
+Chirp,0,0.000000,0.000000,0.000000,{}
+Extremely_Loud,52,0.928571,1.000000,0.962963,{'volunteer_final': 52}
+Fast_Scattering,56,0.981481,0.946429,0.963636,{'ml_pseudo_0.99': 56}
+Helix,1,1.000000,1.000000,1.000000,{'ml_pseudo_0.99': 1}
+Koi_Fish,59,0.964912,0.932203,0.948276,{'volunteer_final': 59}
+Light_Modulation,11,1.000000,0.818182,0.900000,{'ml_pseudo_0.99': 11}
+Low_Frequency_Burst,58,0.964286,0.931034,0.947368,{'volunteer_final': 58}
+Low_Frequency_Lines,56,0.918033,1.000000,0.957265,{'volunteer_final': 56}
+No_Glitch,55,0.932203,1.000000,0.964912,{'volunteer_final': 55}
+Paired_Doves,5,0.750000,0.600000,0.666667,{'ml_pseudo_0.99': 5}
+Power_Line,58,1.000000,0.965517,0.982456,{'volunteer_final': 58}
+Repeating_Blips,55,1.000000,0.945455,0.971963,{'volunteer_final': 55}
+Scattered_Light,59,1.000000,1.000000,1.000000,{'volunteer_final': 59}
+Scratchy,43,1.000000,1.000000,1.000000,{'ml_pseudo_0.99': 43}
+Tomte,59,0.966667,0.983051,0.974790,{'volunteer_final': 59}
+Violin_Mode,58,0.916667,0.948276,0.932203,{'volunteer_final': 58}
+Wandering_Line,2,0.666667,1.000000,0.800000,{'ml_pseudo_0.99': 2}
+Whistle,60,0.981481,0.883333,0.929825,{'volunteer_final': 60}

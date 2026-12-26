@@ -1,0 +1,41 @@
+{
+ "excluded_indices": [
+  428,
+  522,
+  548,
+  552,
+  578,
+  608,
+  668,
+  677,
+  1423,
+  1741,
+  1768,
+  2784,
+  2798
+ ],
+ "inherited_excluded": [
+  428,
+  522,
+  548,
+  552,
+  578,
+  608,
+  668,
+  677,
+  1423,
+  1741,
+  1768
+ ],
+ "download_failures": [],
+ "usable_events": 2778,
+ "kept_hash_overlap_measurement": 0,
+ "kept_hash_overlap_stage5": 0,
+ "kept_hash_overlap_v3": 0,
+ "kept_hash_overlap_stage4": 0,
+ "kept_duplicate_hashes": 0,
+ "kept_split_hash_overlap": 0,
+ "id_overlap_stage7_used": 0,
+ "id_overlap_stage5_used": 0,
+ "id_overlap_stage4_used": 0
+}

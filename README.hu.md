@@ -44,8 +44,9 @@ Opcionális csomagok: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
 
 | Ebben a repóban van | Nincs ebben a repóban |
 |---|---|
-| Jelfeldolgozó mag (`ggwb/`): spektrogram-paraméterek, diagnosztika, ismeretlen-elutasítási mutatók, technoszignatúra-sablonok, nyilvános adatkapcsolatok | Tanított CNN-súlyok és a teljes tanítási folyamat (kísérleti, közzétételre még nem csomagolt) |
-| 15 automatikus teszt (`tests/test_*.py`), CI Python 3.11/3.12 alatt | A helyi HU/EN webes felület (nincs kész; Frame-olvasás nem igazolt, Q-nézet közelítő) |
+| Jelfeldolgozó mag (`ggwb/`): spektrogram-paraméterek, diagnosztika, ismeretlen-elutasítási mutatók, technoszignatúra-sablonok, nyilvános adatkapcsolatok | A helyi HU/EN webes felület (nincs kész; Frame-olvasás nem igazolt, Q-nézet közelítő) |
+| Tanított fő CNN-súlyok (`models/`, base64 szöveg SHA-256 jegyzékkel és visszaállító szkripttel) és a tanítási folyamat (`training/`: építők, protokollok, szivárgás-ellenőrzések, tanító/kiértékelő kód, naplók, teszteredmények) — lásd [docs/MODEL.hu.md](docs/MODEL.hu.md) | A hat fő súlyon túli specialista/kísérleti magmodellek |
+| 15 automatikus teszt (`tests/test_*.py`), CI Python 3.11/3.12 alatt | Élő LIGO-kapcsolódás vagy sztochasztikus háttér keresése |
 | Teljes állástáblázatok, módszertan, fejlesztési napló kudarcokkal | Az 5,5 GB-os tanítóarchívum (igazolhatóan linkelve: [DATA.hu.md](DATA.hu.md)) |
 | Adatjegyzék SHA-256 ellenőrző számokkal (`data/`) | Élő LIGO-kapcsolódás vagy sztochasztikus háttér keresése |
 

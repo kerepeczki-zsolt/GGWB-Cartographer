@@ -1,0 +1,427 @@
+esemenyek 2909 kizart 13 hasznalhato 2778
+train/val/test/secondary/measurement 1947 416 415 43 75
+seed 20261216 epoch 1 val_acc 0.8149 val_macroF1 0.3858 (7s)
+seed 20261216 epoch 2 val_acc 0.8101 val_macroF1 0.4425 (10s)
+seed 20261216 epoch 3 val_acc 0.9255 val_macroF1 0.6665 (16s)
+seed 20261216 epoch 4 val_acc 0.9327 val_macroF1 0.7180 (35s)
+seed 20261216 epoch 5 val_acc 0.8966 val_macroF1 0.7866 (22s)
+seed 20261216 epoch 6 val_acc 0.9351 val_macroF1 0.8082 (17s)
+seed 20261216 epoch 7 val_acc 0.9327 val_macroF1 0.7964 (19s)
+seed 20261216 epoch 8 val_acc 0.9255 val_macroF1 0.8016 (9s)
+seed 20261216 epoch 9 val_acc 0.9303 val_macroF1 0.8053 (28s)
+seed 20261216 epoch 10 val_acc 0.9543 val_macroF1 0.8452 (22s)
+seed 20261216 epoch 11 val_acc 0.9519 val_macroF1 0.8256 (11s)
+seed 20261216 epoch 12 val_acc 0.9375 val_macroF1 0.8073 (6s)
+seed 20261216 epoch 13 val_acc 0.9615 val_macroF1 0.8326 (6s)
+seed 20261216 epoch 14 val_acc 0.9495 val_macroF1 0.8301 (11s)
+seed 20261216 epoch 15 val_acc 0.9519 val_macroF1 0.8081 (11s)
+seed 20261216 epoch 16 val_acc 0.9543 val_macroF1 0.8232 (19s)
+seed 20261216 epoch 17 val_acc 0.9399 val_macroF1 0.8057 (27s)
+seed 20261216 epoch 18 val_acc 0.9615 val_macroF1 0.8421 (8s)
+early stop 20261216 18
+SEED 20261216 VAL 0.9543269230769231 0.8451973770086483 best epoch 10
+seed 20261217 epoch 1 val_acc 0.7909 val_macroF1 0.3890 (20s)
+seed 20261217 epoch 2 val_acc 0.8317 val_macroF1 0.5151 (15s)
+seed 20261217 epoch 3 val_acc 0.9087 val_macroF1 0.6836 (15s)
+seed 20261217 epoch 4 val_acc 0.8750 val_macroF1 0.6482 (9s)
+seed 20261217 epoch 5 val_acc 0.8702 val_macroF1 0.7075 (6s)
+seed 20261217 epoch 6 val_acc 0.9062 val_macroF1 0.7808 (5s)
+seed 20261217 epoch 7 val_acc 0.8221 val_macroF1 0.6879 (8s)
+seed 20261217 epoch 8 val_acc 0.9087 val_macroF1 0.7737 (6s)
+seed 20261217 epoch 9 val_acc 0.9231 val_macroF1 0.8140 (7s)
+seed 20261217 epoch 10 val_acc 0.9423 val_macroF1 0.8137 (38s)
+seed 20261217 epoch 11 val_acc 0.9567 val_macroF1 0.8364 (16s)
+seed 20261217 epoch 12 val_acc 0.9495 val_macroF1 0.8211 (7s)
+seed 20261217 epoch 13 val_acc 0.9111 val_macroF1 0.7562 (16s)
+seed 20261217 epoch 14 val_acc 0.9351 val_macroF1 0.7871 (43s)
+seed 20261217 epoch 15 val_acc 0.9255 val_macroF1 0.7928 (18s)
+seed 20261217 epoch 16 val_acc 0.8702 val_macroF1 0.6773 (4s)
+seed 20261217 epoch 17 val_acc 0.8966 val_macroF1 0.7777 (4s)
+seed 20261217 epoch 18 val_acc 0.9255 val_macroF1 0.7909 (3s)
+seed 20261217 epoch 19 val_acc 0.8870 val_macroF1 0.7851 (4s)
+early stop 20261217 19
+SEED 20261217 VAL 0.9567307692307693 0.8363941997629685 best epoch 11
+seed 20261218 epoch 1 val_acc 0.7668 val_macroF1 0.3569 (4s)
+seed 20261218 epoch 2 val_acc 0.8654 val_macroF1 0.5313 (4s)
+seed 20261218 epoch 3 val_acc 0.9303 val_macroF1 0.7455 (4s)
+seed 20261218 epoch 4 val_acc 0.8990 val_macroF1 0.6569 (4s)
+seed 20261218 epoch 5 val_acc 0.9447 val_macroF1 0.7964 (4s)
+seed 20261218 epoch 6 val_acc 0.9159 val_macroF1 0.7841 (6s)
+seed 20261218 epoch 7 val_acc 0.9183 val_macroF1 0.7394 (7s)
+seed 20261218 epoch 8 val_acc 0.9279 val_macroF1 0.8086 (6s)
+seed 20261218 epoch 9 val_acc 0.9447 val_macroF1 0.7894 (12s)
+seed 20261218 epoch 10 val_acc 0.9303 val_macroF1 0.7934 (23s)
+seed 20261218 epoch 11 val_acc 0.9615 val_macroF1 0.8352 (38s)
+seed 20261218 epoch 12 val_acc 0.9062 val_macroF1 0.7911 (7s)
+seed 20261218 epoch 13 val_acc 0.9255 val_macroF1 0.7537 (28s)
+seed 20261218 epoch 14 val_acc 0.7933 val_macroF1 0.6872 (30s)
+seed 20261218 epoch 15 val_acc 0.9471 val_macroF1 0.8070 (25s)
+seed 20261218 epoch 16 val_acc 0.9062 val_macroF1 0.7758 (14s)
+seed 20261218 epoch 17 val_acc 0.9375 val_macroF1 0.8042 (7s)
+seed 20261218 epoch 18 val_acc 0.9591 val_macroF1 0.8131 (7s)
+seed 20261218 epoch 19 val_acc 0.8870 val_macroF1 0.7480 (7s)
+early stop 20261218 19
+SEED 20261218 VAL 0.9615384615384616 0.8351529016032733 best epoch 11
+KIVALASZTOTT SEED (csak validacio): 20261216
+{
+ "chosen_seed": 20261216,
+ "validation": {
+  "n": 416,
+  "accuracy": 0.9543269230769231,
+  "balanced_accuracy": 0.839795008912656,
+  "macro_f1_present": 0.8451973770086483,
+  "classes_present": 17
+ },
+ "test_all": {
+  "n": 415,
+  "accuracy": 0.9686746987951808,
+  "balanced_accuracy": 0.8479329494035377,
+  "macro_f1_present": 0.838090091305508,
+  "classes_present": 17
+ },
+ "test_primary9": {
+  "n": 382,
+  "accuracy": 0.981675392670157,
+  "balanced_accuracy": 0.9766511266511265,
+  "macro_f1_present": 0.9828976112088067,
+  "classes_present": 9
+ },
+ "test_weak": {
+  "Air_Compressor": {
+   "n": 12,
+   "correct": 12,
+   "recall": 1.0,
+   "wilson95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "predicted_as": {
+    "Air_Compressor": 12
+   },
+   "mean_confidence": 0.9710319638252258
+  },
+  "Scratchy": {
+   "n": 8,
+   "correct": 7,
+   "recall": 0.875,
+   "wilson95": [
+    0.5291051942301386,
+    0.9775830911367038
+   ],
+   "predicted_as": {
+    "Scratchy": 7,
+    "No_Glitch": 1
+   },
+   "mean_confidence": 0.9752883911132812
+  },
+  "1080Lines": {
+   "n": 4,
+   "correct": 4,
+   "recall": 1.0,
+   "wilson95": [
+    0.5100999795960008,
+    1.0
+   ],
+   "predicted_as": {
+    "1080Lines": 4
+   },
+   "mean_confidence": 0.5601919889450073
+  },
+  "1400Ripples": {
+   "n": 4,
+   "correct": 1,
+   "recall": 0.25,
+   "wilson95": [
+    0.045586062644636216,
+    0.6993639475573634
+   ],
+   "predicted_as": {
+    "No_Glitch": 1,
+    "1400Ripples": 1,
+    "1080Lines": 2
+   },
+   "mean_confidence": 0.42651069164276123
+  },
+  "Violin_Mode": {
+   "n": 2,
+   "correct": 1,
+   "recall": 0.5,
+   "wilson95": [
+    0.09452865480086614,
+    0.9054713451991339
+   ],
+   "predicted_as": {
+    "Violin_Mode": 1,
+    "Wandering_Line": 1
+   },
+   "mean_confidence": 0.8129853010177612
+  },
+  "Wandering_Line": {
+   "n": 1,
+   "correct": 1,
+   "recall": 1.0,
+   "wilson95": [
+    0.20654329147389294,
+    1.0
+   ],
+   "predicted_as": {
+    "Wandering_Line": 1
+   },
+   "mean_confidence": 0.871209979057312
+  },
+  "Light_Modulation": {
+   "n": 1,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.7934567085261071
+   ],
+   "predicted_as": {
+    "Koi_Fish": 1
+   },
+   "mean_confidence": 0.396638959646225
+  },
+  "Helix": {
+   "n": 1,
+   "correct": 1,
+   "recall": 1.0,
+   "wilson95": [
+    0.20654329147389294,
+    1.0
+   ],
+   "predicted_as": {
+    "Helix": 1
+   },
+   "mean_confidence": 0.5361031889915466
+  },
+  "_osszes": {
+   "n": 33,
+   "correct": 27,
+   "accuracy": 0.8181818181818182,
+   "wilson95": [
+    0.656114329507048,
+    0.9138934877430174
+   ]
+  }
+ },
+ "measurement": {
+  "Air_Compressor": {
+   "n": 11,
+   "correct": 11,
+   "recall": 1.0,
+   "wilson95": [
+    0.7411599827511859,
+    1.0
+   ],
+   "predicted_as": {
+    "Air_Compressor": 11
+   },
+   "mean_confidence": 0.9749755859375
+  },
+  "Scratchy": {
+   "n": 18,
+   "correct": 18,
+   "recall": 1.0,
+   "wilson95": [
+    0.8241154494176252,
+    1.0
+   ],
+   "predicted_as": {
+    "Scratchy": 18
+   },
+   "mean_confidence": 0.9804214835166931
+  },
+  "1080Lines": {
+   "n": 34,
+   "correct": 34,
+   "recall": 1.0,
+   "wilson95": [
+    0.8984820937803899,
+    1.0
+   ],
+   "predicted_as": {
+    "1080Lines": 34
+   },
+   "mean_confidence": 0.747352123260498
+  },
+  "1400Ripples": {
+   "n": 1,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.7934567085261071
+   ],
+   "predicted_as": {
+    "1080Lines": 1
+   },
+   "mean_confidence": 0.610785722732544
+  },
+  "Violin_Mode": {
+   "n": 8,
+   "correct": 5,
+   "recall": 0.625,
+   "wilson95": [
+    0.30573785458380187,
+    0.863158240538479
+   ],
+   "predicted_as": {
+    "Violin_Mode": 5,
+    "1080Lines": 1,
+    "No_Glitch": 1,
+    "Extremely_Loud": 1
+   },
+   "mean_confidence": 0.8125343322753906
+  },
+  "Wandering_Line": {
+   "n": 2,
+   "correct": 2,
+   "recall": 1.0,
+   "wilson95": [
+    0.34237195288961925,
+    1.0
+   ],
+   "predicted_as": {
+    "Wandering_Line": 2
+   },
+   "mean_confidence": 0.6814095973968506
+  },
+  "Light_Modulation": {
+   "n": 1,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.7934567085261071
+   ],
+   "predicted_as": {
+    "Blip": 1
+   },
+   "mean_confidence": 0.6728942394256592
+  },
+  "Helix": {
+   "n": 0
+  },
+  "_osszes": {
+   "n": 75,
+   "correct": 70,
+   "accuracy": 0.9333333333333333,
+   "wilson95": [
+    0.8532474983062438,
+    0.9711903619096828
+   ]
+  }
+ },
+ "measurement_v9_primary": {
+  "Air_Compressor": {
+   "n": 11,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    2.7755575615628914e-17,
+    0.2588400172488141
+   ],
+   "predicted_as": {
+    "Scattered_Light": 10,
+    "No_Glitch": 1
+   },
+   "mean_confidence": 0.7676638960838318
+  },
+  "Scratchy": {
+   "n": 18,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.1758845505823749
+   ],
+   "predicted_as": {
+    "Power_Line": 3,
+    "Repeating_Blips": 12,
+    "No_Glitch": 1,
+    "Koi_Fish": 2
+   },
+   "mean_confidence": 0.7158347368240356
+  },
+  "1080Lines": {
+   "n": 34,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.10151790621961015
+   ],
+   "predicted_as": {
+    "No_Glitch": 31,
+    "Scattered_Light": 3
+   },
+   "mean_confidence": 0.8781547546386719
+  },
+  "1400Ripples": {
+   "n": 1,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.7934567085261071
+   ],
+   "predicted_as": {
+    "No_Glitch": 1
+   },
+   "mean_confidence": 0.9568853378295898
+  },
+  "Violin_Mode": {
+   "n": 8,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.3244156195108769
+   ],
+   "predicted_as": {
+    "Extremely_Loud": 6,
+    "No_Glitch": 2
+   },
+   "mean_confidence": 0.9691637754440308
+  },
+  "Wandering_Line": {
+   "n": 2,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576280471103807
+   ],
+   "predicted_as": {
+    "No_Glitch": 2
+   },
+   "mean_confidence": 0.6630324721336365
+  },
+  "Light_Modulation": {
+   "n": 1,
+   "correct": 0,
+   "recall": 0.0,
+   "wilson95": [
+    0.0,
+    0.7934567085261071
+   ],
+   "predicted_as": {
+    "Repeating_Blips": 1
+   },
+   "mean_confidence": 0.845483660697937
+  },
+  "Helix": {
+   "n": 0
+  },
+  "_osszes": {
+   "n": 75,
+   "correct": 0,
+   "accuracy": 0.0,
+   "wilson95": [
+    0.0,
+    0.04872554590470005
+   ]
+  }
+ }
+}

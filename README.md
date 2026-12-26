@@ -45,8 +45,9 @@ Optional extras: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
 
 | In this repository | Not in this repository |
 |---|---|
-| Signal-processing core (`ggwb/`): spectrogram parameters, diagnostics, unknown-rejection metrics, technosignature templates, public-data clients | Trained CNN weights and the full training pipeline (experimental, not yet packaged for release) |
-| 15 automated tests (`tests/test_*.py`), CI on Python 3.11/3.12 | The local HU/EN web interface (unfinished; Frame reading unverified, Q view approximate) |
+| Signal-processing core (`ggwb/`): spectrogram parameters, diagnostics, unknown-rejection metrics, technosignature templates, public-data clients | The local HU/EN web interface (unfinished; Frame reading unverified, Q view approximate) |
+| Trained main CNN weights (`models/`, base64 text with SHA-256 manifest and restore script) and the training pipeline (`training/`: builders, protocols, leakage checks, train/evaluate code, logs, test results) — see [docs/MODEL.md](docs/MODEL.md) | Specialist/experimental seed models beyond the six main weights |
+| 15 automated tests (`tests/test_*.py`), CI on Python 3.11/3.12 | Live LIGO connection or stochastic-background search |
 | Full status tables, methodology, development log with failures | The 5.5 GB training archive (linked verifiably in [DATA.md](DATA.md)) |
 | Data manifest with SHA-256 checksums (`data/`) | Any live LIGO connection or stochastic-background search |
 

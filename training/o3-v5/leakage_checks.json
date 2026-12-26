@@ -1,0 +1,15 @@
+{
+ "download_failures": 1,
+ "hash_overlap_v3": 0,
+ "hash_overlap_stage4": 160,
+ "hash_overlap_train_val": 324,
+ "hash_overlap_train_test": 276,
+ "hash_overlap_val_test": 104,
+ "duplicate_hashes_within_dataset": 1676,
+ "excluded_events_total": 717,
+ "excluded_by_split": {
+  "train": 496,
+  "test": 104,
+  "validation": 117
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "events_total": 2620,
+ "events_used_pool": 2577,
+ "secondary_events": 43,
+ "new_powerline_events": 83,
+ "download_failures_new": 0,
+ "id_overlap_stage7": 0,
+ "id_overlap_stage5": 0,
+ "id_overlap_stage4": 0,
+ "hash_overlap_stage5_before_exclusion": 0,
+ "hash_overlap_v3_before_exclusion": 0,
+ "hash_overlap_stage4_before_exclusion": 0,
+ "hash_overlap_stage7_before_exclusion": 20,
+ "duplicate_hashes_within_before_exclusion": 12,
+ "excluded_events_total": 11,
+ "excluded_indices": [
+  428,
+  522,
+  548,
+  552,
+  578,
+  608,
+  668,
+  677,
+  1423,
+  1741,
+  1768
+ ],
+ "excluded_by_label_split": {
+  "Extremely_Loud|train": 6,
+  "Extremely_Loud|validation": 2,
+  "No_Glitch|test": 2,
+  "No_Glitch|train": 1
+ },
+ "usable_events": 2566,
+ "usable_by_split": {
+  "train": 1800,
+  "validation": 384,
+  "test": 382
+ },
+ "usable_powerline_by_split": {
+  "train": 58,
+  "validation": 12,
+  "test": 13
+ },
+ "kept_hash_overlap_stage5": 0,
+ "kept_hash_overlap_v3": 0,
+ "kept_hash_overlap_stage4": 0,
+ "kept_hash_overlap_stage7": 0,
+ "kept_duplicate_hashes": 0,
+ "kept_hash_overlap_train_val": 0,
+ "kept_hash_overlap_train_test": 0,
+ "kept_hash_overlap_val_test": 0
+}

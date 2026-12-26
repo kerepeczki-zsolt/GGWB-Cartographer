@@ -1,0 +1,30 @@
+{
+ "events": 2494,
+ "download_failures": 2,
+ "id_overlap_stage5": 0,
+ "id_overlap_stage4": 0,
+ "hash_overlap_stage5": 0,
+ "hash_overlap_v3": 0,
+ "hash_overlap_stage4": 0,
+ "hash_overlap_stage7": 20,
+ "id_overlap_stage7": 0,
+ "duplicate_hashes_within_o4": 12,
+ "excluded_events_total": 11,
+ "excluded_indices": [
+  428,
+  522,
+  548,
+  552,
+  578,
+  608,
+  668,
+  677,
+  1423,
+  1741,
+  1768
+ ],
+ "usable_events": 2483,
+ "hash_overlap_train_val": 4,
+ "hash_overlap_train_test": 4,
+ "hash_overlap_val_test": 0
+}

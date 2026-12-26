@@ -1,0 +1,1553 @@
+{
+ "selected": "A_kozos_O3",
+ "classes23": [
+  "1080Lines",
+  "1400Ripples",
+  "Air_Compressor",
+  "Blip",
+  "Blip_Low_Frequency",
+  "Chirp",
+  "Extremely_Loud",
+  "Fast_Scattering",
+  "Helix",
+  "Koi_Fish",
+  "Light_Modulation",
+  "Low_Frequency_Burst",
+  "Low_Frequency_Lines",
+  "No_Glitch",
+  "Paired_Doves",
+  "Power_Line",
+  "Repeating_Blips",
+  "Scattered_Light",
+  "Scratchy",
+  "Tomte",
+  "Violin_Mode",
+  "Wandering_Line",
+  "Whistle"
+ ],
+ "leakage_checks": {
+  "download_failures": 1,
+  "hash_overlap_v3": 0,
+  "hash_overlap_stage4": 160,
+  "hash_overlap_train_val": 324,
+  "hash_overlap_train_test": 276,
+  "hash_overlap_val_test": 104,
+  "duplicate_hashes_within_dataset": 1676,
+  "excluded_events_total": 717,
+  "excluded_by_split": {
+   "train": 496,
+   "test": 104,
+   "validation": 117
+  }
+ },
+ "val_A": {
+  "n": 944,
+  "accuracy": 0.9555084745762712,
+  "balanced_accuracy": 0.9014208864485491,
+  "macro_f1_present": 0.9070831233955652,
+  "weighted_f1": 0.9547552735276915,
+  "classes_present": 21
+ },
+ "val_B": {
+  "n": 944,
+  "accuracy": 0.9565677966101694,
+  "balanced_accuracy": 0.8648478990553494,
+  "macro_f1_present": 0.8791589457434521,
+  "weighted_f1": 0.9553386586328626,
+  "classes_present": 21
+ },
+ "test_overall_mixed_labels": {
+  "n": 957,
+  "accuracy": 0.9634273772204807,
+  "balanced_accuracy": 0.9053952205879013,
+  "macro_f1_present": 0.9007141662383468,
+  "weighted_f1": 0.9621944508447142,
+  "classes_present": 22,
+  "per_class": {
+   "1080Lines": {
+    "support": 2,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "1400Ripples": {
+    "support": 42,
+    "tp": 42,
+    "fp": 2,
+    "fn": 0,
+    "precision": 0.9545454545454546,
+    "recall": 1.0,
+    "f1": 0.9767441860465117
+   },
+   "Air_Compressor": {
+    "support": 51,
+    "tp": 51,
+    "fp": 3,
+    "fn": 0,
+    "precision": 0.9444444444444444,
+    "recall": 1.0,
+    "f1": 0.9714285714285714
+   },
+   "Blip": {
+    "support": 58,
+    "tp": 57,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9827586206896551,
+    "recall": 0.9827586206896551,
+    "f1": 0.9827586206896551
+   },
+   "Blip_Low_Frequency": {
+    "support": 57,
+    "tp": 56,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9824561403508771,
+    "recall": 0.9824561403508771,
+    "f1": 0.9824561403508771
+   },
+   "Extremely_Loud": {
+    "support": 52,
+    "tp": 52,
+    "fp": 4,
+    "fn": 0,
+    "precision": 0.9285714285714286,
+    "recall": 1.0,
+    "f1": 0.962962962962963
+   },
+   "Fast_Scattering": {
+    "support": 56,
+    "tp": 53,
+    "fp": 1,
+    "fn": 3,
+    "precision": 0.9814814814814815,
+    "recall": 0.9464285714285714,
+    "f1": 0.9636363636363636
+   },
+   "Helix": {
+    "support": 1,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Koi_Fish": {
+    "support": 59,
+    "tp": 55,
+    "fp": 2,
+    "fn": 4,
+    "precision": 0.9649122807017544,
+    "recall": 0.9322033898305084,
+    "f1": 0.9482758620689654
+   },
+   "Light_Modulation": {
+    "support": 11,
+    "tp": 9,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.8181818181818182,
+    "f1": 0.9
+   },
+   "Low_Frequency_Burst": {
+    "support": 58,
+    "tp": 54,
+    "fp": 2,
+    "fn": 4,
+    "precision": 0.9642857142857143,
+    "recall": 0.9310344827586207,
+    "f1": 0.9473684210526316
+   },
+   "Low_Frequency_Lines": {
+    "support": 56,
+    "tp": 56,
+    "fp": 5,
+    "fn": 0,
+    "precision": 0.9180327868852459,
+    "recall": 1.0,
+    "f1": 0.9572649572649572
+   },
+   "No_Glitch": {
+    "support": 55,
+    "tp": 55,
+    "fp": 4,
+    "fn": 0,
+    "precision": 0.9322033898305084,
+    "recall": 1.0,
+    "f1": 0.9649122807017544
+   },
+   "Paired_Doves": {
+    "support": 5,
+    "tp": 3,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.75,
+    "recall": 0.6,
+    "f1": 0.6666666666666665
+   },
+   "Power_Line": {
+    "support": 58,
+    "tp": 56,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.9655172413793104,
+    "f1": 0.9824561403508771
+   },
+   "Repeating_Blips": {
+    "support": 55,
+    "tp": 52,
+    "fp": 0,
+    "fn": 3,
+    "precision": 1.0,
+    "recall": 0.9454545454545454,
+    "f1": 0.9719626168224299
+   },
+   "Scattered_Light": {
+    "support": 59,
+    "tp": 59,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Scratchy": {
+    "support": 43,
+    "tp": 43,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "Tomte": {
+    "support": 59,
+    "tp": 58,
+    "fp": 2,
+    "fn": 1,
+    "precision": 0.9666666666666667,
+    "recall": 0.9830508474576272,
+    "f1": 0.9747899159663865
+   },
+   "Violin_Mode": {
+    "support": 58,
+    "tp": 55,
+    "fp": 5,
+    "fn": 3,
+    "precision": 0.9166666666666666,
+    "recall": 0.9482758620689655,
+    "f1": 0.9322033898305084
+   },
+   "Wandering_Line": {
+    "support": 2,
+    "tp": 2,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "f1": 0.8
+   },
+   "Whistle": {
+    "support": 60,
+    "tp": 53,
+    "fp": 1,
+    "fn": 7,
+    "precision": 0.9814814814814815,
+    "recall": 0.8833333333333333,
+    "f1": 0.9298245614035088
+   }
+  }
+ },
+ "test_by_era": {
+  "O3a": {
+   "n": 456,
+   "accuracy": 0.9627192982456141,
+   "balanced_accuracy": 0.955665343915344,
+   "macro_f1_present": 0.9488756326982614,
+   "weighted_f1": 0.9627254632211008,
+   "classes_present": 20,
+   "per_class": {
+    "1400Ripples": {
+     "support": 41,
+     "tp": 41,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Air_Compressor": {
+     "support": 12,
+     "tp": 12,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.9230769230769231,
+     "recall": 1.0,
+     "f1": 0.9600000000000001
+    },
+    "Blip": {
+     "support": 25,
+     "tp": 24,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.96,
+     "recall": 0.96,
+     "f1": 0.96
+    },
+    "Blip_Low_Frequency": {
+     "support": 24,
+     "tp": 23,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.9583333333333334,
+     "f1": 0.9787234042553191
+    },
+    "Extremely_Loud": {
+     "support": 23,
+     "tp": 23,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.8518518518518519,
+     "recall": 1.0,
+     "f1": 0.92
+    },
+    "Fast_Scattering": {
+     "support": 20,
+     "tp": 19,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.95,
+     "recall": 0.95,
+     "f1": 0.9500000000000001
+    },
+    "Koi_Fish": {
+     "support": 32,
+     "tp": 28,
+     "fp": 2,
+     "fn": 4,
+     "precision": 0.9333333333333333,
+     "recall": 0.875,
+     "f1": 0.9032258064516129
+    },
+    "Light_Modulation": {
+     "support": 5,
+     "tp": 4,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.8,
+     "f1": 0.888888888888889
+    },
+    "Low_Frequency_Burst": {
+     "support": 24,
+     "tp": 23,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.9583333333333334,
+     "f1": 0.9787234042553191
+    },
+    "Low_Frequency_Lines": {
+     "support": 24,
+     "tp": 24,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.96,
+     "recall": 1.0,
+     "f1": 0.9795918367346939
+    },
+    "No_Glitch": {
+     "support": 33,
+     "tp": 33,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.9428571428571428,
+     "recall": 1.0,
+     "f1": 0.9705882352941176
+    },
+    "Paired_Doves": {
+     "support": 1,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Power_Line": {
+     "support": 35,
+     "tp": 34,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.9714285714285714,
+     "f1": 0.9855072463768115
+    },
+    "Repeating_Blips": {
+     "support": 35,
+     "tp": 32,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.9142857142857143,
+     "f1": 0.955223880597015
+    },
+    "Scattered_Light": {
+     "support": 32,
+     "tp": 32,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Scratchy": {
+     "support": 26,
+     "tp": 26,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Tomte": {
+     "support": 25,
+     "tp": 25,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.9259259259259259,
+     "recall": 1.0,
+     "f1": 0.9615384615384615
+    },
+    "Violin_Mode": {
+     "support": 10,
+     "tp": 8,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.8888888888888888,
+     "recall": 0.8,
+     "f1": 0.8421052631578948
+    },
+    "Wandering_Line": {
+     "support": 2,
+     "tp": 2,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.6666666666666666,
+     "recall": 1.0,
+     "f1": 0.8
+    },
+    "Whistle": {
+     "support": 27,
+     "tp": 25,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.9615384615384616,
+     "recall": 0.9259259259259259,
+     "f1": 0.9433962264150944
+    }
+   }
+  },
+  "O3b": {
+   "n": 501,
+   "accuracy": 0.9640718562874252,
+   "balanced_accuracy": 0.9021097130112474,
+   "macro_f1_present": 0.8840701982802093,
+   "weighted_f1": 0.9625154264079943,
+   "classes_present": 21,
+   "per_class": {
+    "1080Lines": {
+     "support": 2,
+     "tp": 0,
+     "fp": 0,
+     "fn": 2,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "1400Ripples": {
+     "support": 1,
+     "tp": 1,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.3333333333333333,
+     "recall": 1.0,
+     "f1": 0.5
+    },
+    "Air_Compressor": {
+     "support": 39,
+     "tp": 39,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.9512195121951219,
+     "recall": 1.0,
+     "f1": 0.975
+    },
+    "Blip": {
+     "support": 33,
+     "tp": 33,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Blip_Low_Frequency": {
+     "support": 33,
+     "tp": 33,
+     "fp": 1,
+     "fn": 0,
+     "precision": 0.9705882352941176,
+     "recall": 1.0,
+     "f1": 0.9850746268656716
+    },
+    "Extremely_Loud": {
+     "support": 29,
+     "tp": 29,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Fast_Scattering": {
+     "support": 36,
+     "tp": 34,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "recall": 0.9444444444444444,
+     "f1": 0.9714285714285714
+    },
+    "Helix": {
+     "support": 1,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Koi_Fish": {
+     "support": 27,
+     "tp": 27,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Light_Modulation": {
+     "support": 6,
+     "tp": 5,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.8333333333333334,
+     "f1": 0.9090909090909091
+    },
+    "Low_Frequency_Burst": {
+     "support": 34,
+     "tp": 31,
+     "fp": 2,
+     "fn": 3,
+     "precision": 0.9393939393939394,
+     "recall": 0.9117647058823529,
+     "f1": 0.9253731343283583
+    },
+    "Low_Frequency_Lines": {
+     "support": 32,
+     "tp": 32,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.8888888888888888,
+     "recall": 1.0,
+     "f1": 0.9411764705882353
+    },
+    "No_Glitch": {
+     "support": 22,
+     "tp": 22,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.9166666666666666,
+     "recall": 1.0,
+     "f1": 0.9565217391304348
+    },
+    "Paired_Doves": {
+     "support": 4,
+     "tp": 2,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.6666666666666666,
+     "recall": 0.5,
+     "f1": 0.5714285714285715
+    },
+    "Power_Line": {
+     "support": 23,
+     "tp": 22,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.9565217391304348,
+     "f1": 0.9777777777777777
+    },
+    "Repeating_Blips": {
+     "support": 20,
+     "tp": 20,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Scattered_Light": {
+     "support": 27,
+     "tp": 27,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Scratchy": {
+     "support": 17,
+     "tp": 17,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Tomte": {
+     "support": 34,
+     "tp": 33,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.9705882352941176,
+     "f1": 0.9850746268656716
+    },
+    "Violin_Mode": {
+     "support": 48,
+     "tp": 47,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.9215686274509803,
+     "recall": 0.9791666666666666,
+     "f1": 0.9494949494949494
+    },
+    "Whistle": {
+     "support": 33,
+     "tp": 28,
+     "fp": 0,
+     "fn": 5,
+     "precision": 1.0,
+     "recall": 0.8484848484848485,
+     "f1": 0.9180327868852458
+    }
+   }
+  }
+ },
+ "test_by_ifo": {
+  "H1": {
+   "n": 400,
+   "accuracy": 0.965,
+   "balanced_accuracy": 0.8930018556244046,
+   "macro_f1_present": 0.902791199959257,
+   "weighted_f1": 0.9680873444492357,
+   "classes_present": 18,
+   "per_class": {
+    "1080Lines": {
+     "support": 1,
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "Air_Compressor": {
+     "support": 2,
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Blip": {
+     "support": 35,
+     "tp": 35,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Blip_Low_Frequency": {
+     "support": 28,
+     "tp": 28,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Extremely_Loud": {
+     "support": 17,
+     "tp": 17,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.8947368421052632,
+     "recall": 1.0,
+     "f1": 0.9444444444444444
+    },
+    "Fast_Scattering": {
+     "support": 26,
+     "tp": 26,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Koi_Fish": {
+     "support": 32,
+     "tp": 30,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "recall": 0.9375,
+     "f1": 0.967741935483871
+    },
+    "Light_Modulation": {
+     "support": 2,
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.5,
+     "f1": 0.6666666666666666
+    },
+    "Low_Frequency_Burst": {
+     "support": 28,
+     "tp": 26,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "recall": 0.9285714285714286,
+     "f1": 0.962962962962963
+    },
+    "Low_Frequency_Lines": {
+     "support": 25,
+     "tp": 25,
+     "fp": 3,
+     "fn": 0,
+     "precision": 0.8928571428571429,
+     "recall": 1.0,
+     "f1": 0.9433962264150945
+    },
+    "No_Glitch": {
+     "support": 26,
+     "tp": 26,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.9285714285714286,
+     "recall": 1.0,
+     "f1": 0.962962962962963
+    },
+    "Power_Line": {
+     "support": 18,
+     "tp": 16,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "recall": 0.8888888888888888,
+     "f1": 0.9411764705882353
+    },
+    "Repeating_Blips": {
+     "support": 23,
+     "tp": 23,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Scattered_Light": {
+     "support": 32,
+     "tp": 32,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Scratchy": {
+     "support": 22,
+     "tp": 22,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Tomte": {
+     "support": 16,
+     "tp": 16,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Violin_Mode": {
+     "support": 34,
+     "tp": 33,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.9166666666666666,
+     "recall": 0.9705882352941176,
+     "f1": 0.9428571428571428
+    },
+    "Whistle": {
+     "support": 33,
+     "tp": 28,
+     "fp": 0,
+     "fn": 5,
+     "precision": 1.0,
+     "recall": 0.8484848484848485,
+     "f1": 0.9180327868852458
+    }
+   }
+  },
+  "L1": {
+   "n": 557,
+   "accuracy": 0.9622980251346499,
+   "balanced_accuracy": 0.9043533594225909,
+   "macro_f1_present": 0.911720223559088,
+   "weighted_f1": 0.960868415233975,
+   "classes_present": 22,
+   "per_class": {
+    "1080Lines": {
+     "support": 1,
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "1400Ripples": {
+     "support": 42,
+     "tp": 42,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Air_Compressor": {
+     "support": 49,
+     "tp": 49,
+     "fp": 3,
+     "fn": 0,
+     "precision": 0.9423076923076923,
+     "recall": 1.0,
+     "f1": 0.9702970297029703
+    },
+    "Blip": {
+     "support": 23,
+     "tp": 22,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.9565217391304348,
+     "recall": 0.9565217391304348,
+     "f1": 0.9565217391304348
+    },
+    "Blip_Low_Frequency": {
+     "support": 29,
+     "tp": 28,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.9655172413793104,
+     "recall": 0.9655172413793104,
+     "f1": 0.9655172413793104
+    },
+    "Extremely_Loud": {
+     "support": 35,
+     "tp": 35,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.9459459459459459,
+     "recall": 1.0,
+     "f1": 0.9722222222222222
+    },
+    "Fast_Scattering": {
+     "support": 30,
+     "tp": 27,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.9642857142857143,
+     "recall": 0.9,
+     "f1": 0.9310344827586207
+    },
+    "Helix": {
+     "support": 1,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Koi_Fish": {
+     "support": 27,
+     "tp": 25,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.9259259259259259,
+     "recall": 0.9259259259259259,
+     "f1": 0.9259259259259259
+    },
+    "Light_Modulation": {
+     "support": 9,
+     "tp": 8,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.8888888888888888,
+     "f1": 0.9411764705882353
+    },
+    "Low_Frequency_Burst": {
+     "support": 30,
+     "tp": 28,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.9333333333333333,
+     "recall": 0.9333333333333333,
+     "f1": 0.9333333333333333
+    },
+    "Low_Frequency_Lines": {
+     "support": 31,
+     "tp": 31,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.9393939393939394,
+     "recall": 1.0,
+     "f1": 0.96875
+    },
+    "No_Glitch": {
+     "support": 29,
+     "tp": 29,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.9354838709677419,
+     "recall": 1.0,
+     "f1": 0.9666666666666666
+    },
+    "Paired_Doves": {
+     "support": 5,
+     "tp": 3,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "recall": 0.6,
+     "f1": 0.7499999999999999
+    },
+    "Power_Line": {
+     "support": 40,
+     "tp": 40,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Repeating_Blips": {
+     "support": 32,
+     "tp": 29,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.90625,
+     "f1": 0.9508196721311475
+    },
+    "Scattered_Light": {
+     "support": 27,
+     "tp": 27,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Scratchy": {
+     "support": 21,
+     "tp": 21,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Tomte": {
+     "support": 43,
+     "tp": 42,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.9545454545454546,
+     "recall": 0.9767441860465116,
+     "f1": 0.9655172413793104
+    },
+    "Violin_Mode": {
+     "support": 24,
+     "tp": 22,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.9166666666666666,
+     "recall": 0.9166666666666666,
+     "f1": 0.9166666666666666
+    },
+    "Wandering_Line": {
+     "support": 2,
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Whistle": {
+     "support": 27,
+     "tp": 25,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.9615384615384616,
+     "recall": 0.9259259259259259,
+     "f1": 0.9433962264150944
+    }
+   }
+  }
+ },
+ "test_by_provenance": {
+  "ml_pseudo_0.99": {
+   "n": 270,
+   "accuracy": 0.9629629629629629,
+   "balanced_accuracy": 0.8347066529961268,
+   "macro_f1_present": 0.858505607812663,
+   "weighted_f1": 0.9709153628163939,
+   "classes_present": 10,
+   "per_class": {
+    "1080Lines": {
+     "support": 2,
+     "tp": 0,
+     "fp": 0,
+     "fn": 2,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "1400Ripples": {
+     "support": 42,
+     "tp": 42,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Air_Compressor": {
+     "support": 51,
+     "tp": 51,
+     "fp": 3,
+     "fn": 0,
+     "precision": 0.9444444444444444,
+     "recall": 1.0,
+     "f1": 0.9714285714285714
+    },
+    "Blip_Low_Frequency": {
+     "support": 57,
+     "tp": 56,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.9824561403508771,
+     "f1": 0.9911504424778761
+    },
+    "Fast_Scattering": {
+     "support": 56,
+     "tp": 53,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.9464285714285714,
+     "f1": 0.9724770642201834
+    },
+    "Helix": {
+     "support": 1,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Light_Modulation": {
+     "support": 11,
+     "tp": 9,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "recall": 0.8181818181818182,
+     "f1": 0.9
+    },
+    "Paired_Doves": {
+     "support": 5,
+     "tp": 3,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "recall": 0.6,
+     "f1": 0.7499999999999999
+    },
+    "Scratchy": {
+     "support": 43,
+     "tp": 43,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Wandering_Line": {
+     "support": 2,
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   }
+  },
+  "volunteer_final": {
+   "n": 687,
+   "accuracy": 0.9636098981077147,
+   "balanced_accuracy": 0.9643023602477139,
+   "macro_f1_present": 0.9677232093575601,
+   "weighted_f1": 0.9676711804772761,
+   "classes_present": 12,
+   "per_class": {
+    "Blip": {
+     "support": 58,
+     "tp": 57,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.9827586206896551,
+     "recall": 0.9827586206896551,
+     "f1": 0.9827586206896551
+    },
+    "Extremely_Loud": {
+     "support": 52,
+     "tp": 52,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.9285714285714286,
+     "recall": 1.0,
+     "f1": 0.962962962962963
+    },
+    "Koi_Fish": {
+     "support": 59,
+     "tp": 55,
+     "fp": 2,
+     "fn": 4,
+     "precision": 0.9649122807017544,
+     "recall": 0.9322033898305084,
+     "f1": 0.9482758620689654
+    },
+    "Low_Frequency_Burst": {
+     "support": 58,
+     "tp": 54,
+     "fp": 0,
+     "fn": 4,
+     "precision": 1.0,
+     "recall": 0.9310344827586207,
+     "f1": 0.9642857142857143
+    },
+    "Low_Frequency_Lines": {
+     "support": 56,
+     "tp": 56,
+     "fp": 3,
+     "fn": 0,
+     "precision": 0.9491525423728814,
+     "recall": 1.0,
+     "f1": 0.9739130434782608
+    },
+    "No_Glitch": {
+     "support": 55,
+     "tp": 55,
+     "fp": 4,
+     "fn": 0,
+     "precision": 0.9322033898305084,
+     "recall": 1.0,
+     "f1": 0.9649122807017544
+    },
+    "Power_Line": {
+     "support": 58,
+     "tp": 56,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "recall": 0.9655172413793104,
+     "f1": 0.9824561403508771
+    },
+    "Repeating_Blips": {
+     "support": 55,
+     "tp": 52,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.9454545454545454,
+     "f1": 0.9719626168224299
+    },
+    "Scattered_Light": {
+     "support": 59,
+     "tp": 59,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "Tomte": {
+     "support": 59,
+     "tp": 58,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.9830508474576272,
+     "recall": 0.9830508474576272,
+     "f1": 0.9830508474576272
+    },
+    "Violin_Mode": {
+     "support": 58,
+     "tp": 55,
+     "fp": 3,
+     "fn": 3,
+     "precision": 0.9482758620689655,
+     "recall": 0.9482758620689655,
+     "f1": 0.9482758620689655
+    },
+    "Whistle": {
+     "support": 60,
+     "tp": 53,
+     "fp": 1,
+     "fn": 7,
+     "precision": 0.9814814814814815,
+     "recall": 0.8833333333333333,
+     "f1": 0.9298245614035088
+    }
+   }
+  }
+ },
+ "top_confusions": [
+  {
+   "true": "Koi_Fish",
+   "pred": "Extremely_Loud",
+   "events": 4
+  },
+  {
+   "true": "Low_Frequency_Burst",
+   "pred": "Low_Frequency_Lines",
+   "events": 3
+  },
+  {
+   "true": "Whistle",
+   "pred": "Violin_Mode",
+   "events": 3
+  },
+  {
+   "true": "1080Lines",
+   "pred": "Violin_Mode",
+   "events": 2
+  },
+  {
+   "true": "Fast_Scattering",
+   "pred": "Low_Frequency_Burst",
+   "events": 2
+  },
+  {
+   "true": "Light_Modulation",
+   "pred": "Low_Frequency_Lines",
+   "events": 2
+  },
+  {
+   "true": "Paired_Doves",
+   "pred": "Air_Compressor",
+   "events": 2
+  },
+  {
+   "true": "Repeating_Blips",
+   "pred": "Koi_Fish",
+   "events": 2
+  },
+  {
+   "true": "Whistle",
+   "pred": "1400Ripples",
+   "events": 2
+  },
+  {
+   "true": "Whistle",
+   "pred": "No_Glitch",
+   "events": 2
+  },
+  {
+   "true": "Blip",
+   "pred": "Tomte",
+   "events": 1
+  },
+  {
+   "true": "Blip_Low_Frequency",
+   "pred": "Tomte",
+   "events": 1
+  },
+  {
+   "true": "Fast_Scattering",
+   "pred": "Air_Compressor",
+   "events": 1
+  },
+  {
+   "true": "Low_Frequency_Burst",
+   "pred": "Fast_Scattering",
+   "events": 1
+  },
+  {
+   "true": "Power_Line",
+   "pred": "No_Glitch",
+   "events": 1
+  }
+ ],
+ "prob_sum_max_dev": 2.384185791015625e-07,
+ "accuracy_recomputed": 0.9634273772204807,
+ "split_counts_after_exclusion": {
+  "train": 4452,
+  "validation": 944,
+  "test": 957
+ },
+ "provenance_by_split_class": {
+  "train": {
+   "1080Lines": {
+    "ml_pseudo_0.99": 10
+   },
+   "1400Ripples": {
+    "ml_pseudo_0.99": 193
+   },
+   "Air_Compressor": {
+    "ml_pseudo_0.99": 245
+   },
+   "Blip": {
+    "volunteer_final": 272
+   },
+   "Blip_Low_Frequency": {
+    "ml_pseudo_0.99": 257
+   },
+   "Chirp": {
+    "ml_pseudo_0.99": 1
+   },
+   "Extremely_Loud": {
+    "volunteer_final": 250
+   },
+   "Fast_Scattering": {
+    "ml_pseudo_0.99": 242
+   },
+   "Helix": {
+    "ml_pseudo_0.99": 5
+   },
+   "Koi_Fish": {
+    "volunteer_final": 270
+   },
+   "Light_Modulation": {
+    "ml_pseudo_0.99": 48
+   },
+   "Low_Frequency_Burst": {
+    "volunteer_final": 268
+   },
+   "Low_Frequency_Lines": {
+    "volunteer_final": 271
+   },
+   "No_Glitch": {
+    "volunteer_final": 263
+   },
+   "Paired_Doves": {
+    "ml_pseudo_0.99": 19
+   },
+   "Power_Line": {
+    "volunteer_final": 268
+   },
+   "Repeating_Blips": {
+    "volunteer_final": 263
+   },
+   "Scattered_Light": {
+    "volunteer_final": 272
+   },
+   "Scratchy": {
+    "ml_pseudo_0.99": 222
+   },
+   "Tomte": {
+    "volunteer_final": 264
+   },
+   "Violin_Mode": {
+    "volunteer_final": 263
+   },
+   "Wandering_Line": {
+    "ml_pseudo_0.99": 6
+   },
+   "Whistle": {
+    "volunteer_final": 280
+   }
+  },
+  "validation": {
+   "1080Lines": {},
+   "1400Ripples": {
+    "ml_pseudo_0.99": 38
+   },
+   "Air_Compressor": {
+    "ml_pseudo_0.99": 54
+   },
+   "Blip": {
+    "volunteer_final": 58
+   },
+   "Blip_Low_Frequency": {
+    "ml_pseudo_0.99": 58
+   },
+   "Chirp": {},
+   "Extremely_Loud": {
+    "volunteer_final": 54
+   },
+   "Fast_Scattering": {
+    "ml_pseudo_0.99": 52
+   },
+   "Helix": {
+    "ml_pseudo_0.99": 2
+   },
+   "Koi_Fish": {
+    "volunteer_final": 57
+   },
+   "Light_Modulation": {
+    "ml_pseudo_0.99": 12
+   },
+   "Low_Frequency_Burst": {
+    "volunteer_final": 58
+   },
+   "Low_Frequency_Lines": {
+    "volunteer_final": 57
+   },
+   "No_Glitch": {
+    "volunteer_final": 55
+   },
+   "Paired_Doves": {
+    "ml_pseudo_0.99": 3
+   },
+   "Power_Line": {
+    "volunteer_final": 59
+   },
+   "Repeating_Blips": {
+    "volunteer_final": 52
+   },
+   "Scattered_Light": {
+    "volunteer_final": 59
+   },
+   "Scratchy": {
+    "ml_pseudo_0.99": 42
+   },
+   "Tomte": {
+    "volunteer_final": 57
+   },
+   "Violin_Mode": {
+    "volunteer_final": 57
+   },
+   "Wandering_Line": {
+    "ml_pseudo_0.99": 1
+   },
+   "Whistle": {
+    "volunteer_final": 59
+   }
+  },
+  "test": {
+   "1080Lines": {
+    "ml_pseudo_0.99": 2
+   },
+   "1400Ripples": {
+    "ml_pseudo_0.99": 42
+   },
+   "Air_Compressor": {
+    "ml_pseudo_0.99": 51
+   },
+   "Blip": {
+    "volunteer_final": 58
+   },
+   "Blip_Low_Frequency": {
+    "ml_pseudo_0.99": 57
+   },
+   "Chirp": {},
+   "Extremely_Loud": {
+    "volunteer_final": 52
+   },
+   "Fast_Scattering": {
+    "ml_pseudo_0.99": 56
+   },
+   "Helix": {
+    "ml_pseudo_0.99": 1
+   },
+   "Koi_Fish": {
+    "volunteer_final": 59
+   },
+   "Light_Modulation": {
+    "ml_pseudo_0.99": 11
+   },
+   "Low_Frequency_Burst": {
+    "volunteer_final": 58
+   },
+   "Low_Frequency_Lines": {
+    "volunteer_final": 56
+   },
+   "No_Glitch": {
+    "volunteer_final": 55
+   },
+   "Paired_Doves": {
+    "ml_pseudo_0.99": 5
+   },
+   "Power_Line": {
+    "volunteer_final": 58
+   },
+   "Repeating_Blips": {
+    "volunteer_final": 55
+   },
+   "Scattered_Light": {
+    "volunteer_final": 59
+   },
+   "Scratchy": {
+    "ml_pseudo_0.99": 43
+   },
+   "Tomte": {
+    "volunteer_final": 59
+   },
+   "Violin_Mode": {
+    "volunteer_final": 58
+   },
+   "Wandering_Line": {
+    "ml_pseudo_0.99": 2
+   },
+   "Whistle": {
+    "volunteer_final": 60
+   }
+  }
+ }
+}

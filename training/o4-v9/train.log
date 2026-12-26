@@ -1,0 +1,283 @@
+esemenyek 2620 kizart 11 hasznalhato 2566
+train/val/test/secondary 1800 384 382 43
+seed 20261216 epoch 1 val_acc 0.8359 val_macroF1 0.7134 (5s)
+seed 20261216 epoch 2 val_acc 0.9089 val_macroF1 0.9232 (3s)
+seed 20261216 epoch 3 val_acc 0.9089 val_macroF1 0.9263 (3s)
+seed 20261216 epoch 4 val_acc 0.9375 val_macroF1 0.9480 (3s)
+seed 20261216 epoch 5 val_acc 0.9531 val_macroF1 0.9600 (3s)
+seed 20261216 epoch 6 val_acc 0.9427 val_macroF1 0.9454 (3s)
+seed 20261216 epoch 7 val_acc 0.9661 val_macroF1 0.9731 (3s)
+seed 20261216 epoch 8 val_acc 0.9661 val_macroF1 0.9719 (3s)
+seed 20261216 epoch 9 val_acc 0.9688 val_macroF1 0.9683 (4s)
+seed 20261216 epoch 10 val_acc 0.9714 val_macroF1 0.9775 (3s)
+seed 20261216 epoch 11 val_acc 0.9766 val_macroF1 0.9814 (4s)
+seed 20261216 epoch 12 val_acc 0.9505 val_macroF1 0.9564 (3s)
+seed 20261216 epoch 13 val_acc 0.9792 val_macroF1 0.9833 (4s)
+seed 20261216 epoch 14 val_acc 0.9583 val_macroF1 0.9646 (3s)
+seed 20261216 epoch 15 val_acc 0.9714 val_macroF1 0.9804 (3s)
+seed 20261216 epoch 16 val_acc 0.9818 val_macroF1 0.9860 (3s)
+seed 20261216 epoch 17 val_acc 0.9766 val_macroF1 0.9813 (3s)
+seed 20261216 epoch 18 val_acc 0.9766 val_macroF1 0.9805 (3s)
+seed 20261216 epoch 19 val_acc 0.9818 val_macroF1 0.9852 (4s)
+seed 20261216 epoch 20 val_acc 0.9818 val_macroF1 0.9852 (3s)
+seed 20261216 epoch 21 val_acc 0.9818 val_macroF1 0.9851 (3s)
+seed 20261216 epoch 22 val_acc 0.9844 val_macroF1 0.9875 (3s)
+seed 20261216 epoch 23 val_acc 0.9844 val_macroF1 0.9874 (3s)
+seed 20261216 epoch 24 val_acc 0.9844 val_macroF1 0.9875 (3s)
+seed 20261216 epoch 25 val_acc 0.9844 val_macroF1 0.9874 (3s)
+seed 20261216 epoch 26 val_acc 0.9844 val_macroF1 0.9875 (3s)
+seed 20261216 epoch 27 val_acc 0.9844 val_macroF1 0.9874 (3s)
+seed 20261216 epoch 28 val_acc 0.9870 val_macroF1 0.9893 (4s)
+seed 20261216 epoch 29 val_acc 0.9844 val_macroF1 0.9875 (3s)
+seed 20261216 epoch 30 val_acc 0.9844 val_macroF1 0.9874 (3s)
+seed 20261216 epoch 31 val_acc 0.9870 val_macroF1 0.9893 (3s)
+seed 20261216 epoch 32 val_acc 0.9818 val_macroF1 0.9852 (4s)
+seed 20261216 epoch 33 val_acc 0.9818 val_macroF1 0.9852 (4s)
+seed 20261216 epoch 34 val_acc 0.9870 val_macroF1 0.9893 (4s)
+seed 20261216 epoch 35 val_acc 0.9844 val_macroF1 0.9874 (4s)
+SEED 20261216 VAL 0.9869791666666666 0.9892729134664618 best epoch 28 PL val {'support': 12, 'tp': 12, 'fp': 0, 'fn': 0, 'precision': 1.0, 'recall': 1.0, 'f1': 1.0}
+seed 20261217 epoch 1 val_acc 0.8620 val_macroF1 0.7573 (3s)
+seed 20261217 epoch 2 val_acc 0.8776 val_macroF1 0.8530 (3s)
+seed 20261217 epoch 3 val_acc 0.8464 val_macroF1 0.8244 (3s)
+seed 20261217 epoch 4 val_acc 0.9219 val_macroF1 0.9068 (4s)
+seed 20261217 epoch 5 val_acc 0.9557 val_macroF1 0.9584 (4s)
+seed 20261217 epoch 6 val_acc 0.9479 val_macroF1 0.9513 (4s)
+seed 20261217 epoch 7 val_acc 0.9505 val_macroF1 0.9580 (4s)
+seed 20261217 epoch 8 val_acc 0.9818 val_macroF1 0.9848 (5s)
+seed 20261217 epoch 9 val_acc 0.9297 val_macroF1 0.9396 (4s)
+seed 20261217 epoch 10 val_acc 0.9479 val_macroF1 0.9546 (4s)
+seed 20261217 epoch 11 val_acc 0.9818 val_macroF1 0.9816 (3s)
+seed 20261217 epoch 12 val_acc 0.9297 val_macroF1 0.9405 (4s)
+seed 20261217 epoch 13 val_acc 0.9479 val_macroF1 0.9597 (3s)
+seed 20261217 epoch 14 val_acc 0.9714 val_macroF1 0.9751 (3s)
+seed 20261217 epoch 15 val_acc 0.9766 val_macroF1 0.9793 (3s)
+seed 20261217 epoch 16 val_acc 0.9740 val_macroF1 0.9769 (4s)
+early stop 20261217 16
+SEED 20261217 VAL 0.9817708333333334 0.9847919592930678 best epoch 8 PL val {'support': 12, 'tp': 12, 'fp': 0, 'fn': 0, 'precision': 1.0, 'recall': 1.0, 'f1': 1.0}
+seed 20261218 epoch 1 val_acc 0.8411 val_macroF1 0.7494 (3s)
+seed 20261218 epoch 2 val_acc 0.8880 val_macroF1 0.7997 (4s)
+seed 20261218 epoch 3 val_acc 0.9141 val_macroF1 0.8087 (4s)
+seed 20261218 epoch 4 val_acc 0.9401 val_macroF1 0.9450 (4s)
+seed 20261218 epoch 5 val_acc 0.9375 val_macroF1 0.9502 (4s)
+seed 20261218 epoch 6 val_acc 0.9349 val_macroF1 0.9447 (3s)
+seed 20261218 epoch 7 val_acc 0.9766 val_macroF1 0.9786 (3s)
+seed 20261218 epoch 8 val_acc 0.9583 val_macroF1 0.9701 (4s)
+seed 20261218 epoch 9 val_acc 0.9401 val_macroF1 0.9503 (3s)
+seed 20261218 epoch 10 val_acc 0.9453 val_macroF1 0.9548 (3s)
+seed 20261218 epoch 11 val_acc 0.9505 val_macroF1 0.9602 (3s)
+seed 20261218 epoch 12 val_acc 0.9219 val_macroF1 0.9130 (3s)
+seed 20261218 epoch 13 val_acc 0.9714 val_macroF1 0.9796 (3s)
+seed 20261218 epoch 14 val_acc 0.9766 val_macroF1 0.9811 (3s)
+seed 20261218 epoch 15 val_acc 0.9740 val_macroF1 0.9791 (3s)
+seed 20261218 epoch 16 val_acc 0.9792 val_macroF1 0.9843 (4s)
+seed 20261218 epoch 17 val_acc 0.9479 val_macroF1 0.9436 (4s)
+seed 20261218 epoch 18 val_acc 0.9818 val_macroF1 0.9852 (4s)
+seed 20261218 epoch 19 val_acc 0.9818 val_macroF1 0.9869 (3s)
+seed 20261218 epoch 20 val_acc 0.9583 val_macroF1 0.9651 (3s)
+seed 20261218 epoch 21 val_acc 0.9818 val_macroF1 0.9853 (4s)
+seed 20261218 epoch 22 val_acc 0.9792 val_macroF1 0.9830 (3s)
+seed 20261218 epoch 23 val_acc 0.9792 val_macroF1 0.9838 (3s)
+seed 20261218 epoch 24 val_acc 0.9844 val_macroF1 0.9874 (4s)
+seed 20261218 epoch 25 val_acc 0.9818 val_macroF1 0.9852 (3s)
+seed 20261218 epoch 26 val_acc 0.9896 val_macroF1 0.9919 (3s)
+seed 20261218 epoch 27 val_acc 0.9844 val_macroF1 0.9874 (3s)
+seed 20261218 epoch 28 val_acc 0.9740 val_macroF1 0.9783 (3s)
+seed 20261218 epoch 29 val_acc 0.9870 val_macroF1 0.9897 (3s)
+seed 20261218 epoch 30 val_acc 0.9844 val_macroF1 0.9874 (4s)
+seed 20261218 epoch 31 val_acc 0.9714 val_macroF1 0.9760 (3s)
+seed 20261218 epoch 32 val_acc 0.9740 val_macroF1 0.9783 (4s)
+seed 20261218 epoch 33 val_acc 0.9844 val_macroF1 0.9874 (4s)
+seed 20261218 epoch 34 val_acc 0.9583 val_macroF1 0.9526 (4s)
+early stop 20261218 34
+SEED 20261218 VAL 0.9895833333333334 0.9919211815704381 best epoch 26 PL val {'support': 12, 'tp': 12, 'fp': 0, 'fn': 0, 'precision': 1.0, 'recall': 1.0, 'f1': 1.0}
+KIVALASZTOTT SEED (csak validacio alapjan): 20261218
+{
+ "chosen_seed": 20261218,
+ "seed_spread": {
+  "validation_macro_f1": [
+   0.9892729134664618,
+   0.9847919592930678,
+   0.9919211815704381
+  ],
+  "test_accuracy": [
+   0.9764397905759162,
+   0.9607329842931938,
+   0.9764397905759162
+  ],
+  "test_macro_f1": [
+   0.9769119470345873,
+   0.9646975589763588,
+   0.97732609728646
+  ],
+  "test_powerline_recall": [
+   0.9230769230769231,
+   0.9230769230769231,
+   0.9230769230769231
+  ],
+  "secondary_accuracy": [
+   0.8604651162790697,
+   0.8837209302325582,
+   0.8604651162790697
+  ]
+ },
+ "validation": {
+  "n": 384,
+  "accuracy": 0.9895833333333334,
+  "balanced_accuracy": 0.9912457912457913,
+  "macro_f1_present": 0.9919211815704381,
+  "weighted_f1": 0.9896081538314907,
+  "classes_present": 9
+ },
+ "calibration": {
+  "ece": 0.02052640961726921,
+  "logloss": 0.092561274766922,
+  "brier": 0.038391001522541046,
+  "mean_confidence": 0.9599968194961548
+ },
+ "thresholds": {
+  "0.8": {
+   "coverage": 0.9424083769633508,
+   "accuracy_above": 0.9888888888888889,
+   "n_above": 360,
+   "accuracy_below": 0.7727272727272727,
+   "n_below": 22
+  },
+  "0.9": {
+   "coverage": 0.9214659685863874,
+   "accuracy_above": 0.9914772727272727,
+   "n_above": 352,
+   "accuracy_below": 0.8,
+   "n_below": 30
+  },
+  "0.95": {
+   "coverage": 0.8586387434554974,
+   "accuracy_above": 0.9939024390243902,
+   "n_above": 328,
+   "accuracy_below": 0.8703703703703703,
+   "n_below": 54
+  }
+ },
+ "bootstrap_ci": {
+  "accuracy_95ci": [
+   0.9607329842931938,
+   0.9895287958115183
+  ],
+  "macro_f1_95ci": [
+   0.9570215797297108,
+   0.9910761643690275
+  ]
+ },
+ "powerline_detail": {
+  "test_n": 13,
+  "test_correct": 12,
+  "test_predicted_as": {
+   "Power_Line": 12,
+   "Scattered_Light": 1
+  },
+  "test_mean_confidence": 0.9302595853805542,
+  "false_positives_from": {},
+  "secondary_n": 43,
+  "secondary_correct": 37,
+  "secondary_predicted_as": {
+   "Power_Line": 37,
+   "No_Glitch": 3,
+   "Scattered_Light": 3
+  },
+  "secondary_mean_confidence": 0.9358869194984436,
+  "secondary_by_ifo": {
+   "H1": {
+    "n": 18,
+    "correct": 13
+   },
+   "L1": {
+    "n": 25,
+    "correct": 24
+   }
+  }
+ }
+}
+TEST 382 0.9764397905759162 0.97732609728646 0.9745541176575659 classes 9
+per class {
+ "Blip": {
+  "support": 60,
+  "tp": 59,
+  "fp": 3,
+  "fn": 1,
+  "precision": 0.9516129032258065,
+  "recall": 0.9833333333333333,
+  "f1": 0.9672131147540983
+ },
+ "Blip_Low_Frequency": {
+  "support": 1,
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0
+ },
+ "Extremely_Loud": {
+  "support": 47,
+  "tp": 47,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0
+ },
+ "Koi_Fish": {
+  "support": 60,
+  "tp": 58,
+  "fp": 0,
+  "fn": 2,
+  "precision": 1.0,
+  "recall": 0.9666666666666667,
+  "f1": 0.983050847457627
+ },
+ "Low_Frequency_Burst": {
+  "support": 39,
+  "tp": 39,
+  "fp": 1,
+  "fn": 0,
+  "precision": 0.975,
+  "recall": 1.0,
+  "f1": 0.9873417721518987
+ },
+ "No_Glitch": {
+  "support": 58,
+  "tp": 57,
+  "fp": 0,
+  "fn": 1,
+  "precision": 1.0,
+  "recall": 0.9827586206896551,
+  "f1": 0.9913043478260869
+ },
+ "Power_Line": {
+  "support": 13,
+  "tp": 12,
+  "fp": 0,
+  "fn": 1,
+  "precision": 1.0,
+  "recall": 0.9230769230769231,
+  "f1": 0.9600000000000001
+ },
+ "Repeating_Blips": {
+  "support": 44,
+  "tp": 41,
+  "fp": 3,
+  "fn": 3,
+  "precision": 0.9318181818181818,
+  "recall": 0.9318181818181818,
+  "f1": 0.9318181818181818
+ },
+ "Scattered_Light": {
+  "support": 60,
+  "tp": 59,
+  "fp": 2,
+  "fn": 1,
+  "precision": 0.9672131147540983,
+  "recall": 0.9833333333333333,
+  "f1": 0.9752066115702478
+ }
+}
+confusions [(('Repeating_Blips', 'Blip'), 3), (('Koi_Fish', 'Repeating_Blips'), 2), (('Blip', 'Repeating_Blips'), 1), (('No_Glitch', 'Scattered_Light'), 1), (('Scattered_Light', 'Low_Frequency_Burst'), 1), (('Power_Line', 'Scattered_Light'), 1)]
