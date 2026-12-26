@@ -51,19 +51,20 @@ Optional extras: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
 | Full status tables, methodology, development log with failures | The 5.5 GB training archive (linked verifiably in [DATA.md](DATA.md)) |
 | Data manifest with SHA-256 checksums (`data/`) | Any live LIGO connection or stochastic-background search |
 
-> **Legacy material warning.** Early exploratory scripts and simulated
-> arrays from the first development phase remain in the repository root
-> and in `scripts/`, `audits/`, `pipeline/`, `framework/`,
-> `LIGO_Gold_Standard/` and `LIGO_VALIDATED_DATA/`. They are historical
-> material only: some contain hard-coded local paths, synthetic data and
-> superseded claims, and they are **not** part of the current system,
-> are not covered by the tests, and must not be cited as results.
-> See the [legacy archive catalogue](archive/legacy-experiments/README.md)
-> and [docs/LEGACY.md](docs/LEGACY.md). Physical relocation of the
-> legacy files into that archive directory is still pending; until it
-> is completed, the original paths above remain historical material,
-> not maintained code. The maintained code is `ggwb/` with
-> `tests/test_*.py`.
+> **Legacy material warning.** The 66 legacy text files from the first
+> development phase (root exploratory scripts, `scripts/`, `audits/`,
+> `pipeline/`, `framework/`, non-automated `tests/` files, early text
+> reports) have been moved into
+> [`archive/legacy-experiments/`](archive/legacy-experiments/README.md)
+> and removed from their original paths. The binary legacy artefacts —
+> 2,200 simulated `.npy` arrays in `LIGO_Gold_Standard/` and
+> `LIGO_VALIDATED_DATA/`, `v12_deep_model.pth`, `logs/*.png` — still
+> remain at their original paths because the upload path accepts UTF-8
+> text only. All of this is historical material only: hard-coded local
+> paths, synthetic data and superseded claims; **not** part of the
+> current system, not covered by the tests, and must not be cited as
+> results. See [docs/LEGACY.md](docs/LEGACY.md). The maintained code is
+> `ggwb/` with `tests/test_*.py`.
 
 ## What the system does
 

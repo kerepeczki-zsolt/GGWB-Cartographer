@@ -50,19 +50,20 @@ Opcionális csomagok: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
 | Teljes állástáblázatok, módszertan, fejlesztési napló kudarcokkal | Az 5,5 GB-os tanítóarchívum (igazolhatóan linkelve: [DATA.hu.md](DATA.hu.md)) |
 | Adatjegyzék SHA-256 ellenőrző számokkal (`data/`) | Élő LIGO-kapcsolódás vagy sztochasztikus háttér keresése |
 
-> **Régi anyag figyelmeztetés.** A fejlesztés első szakaszának kísérleti
-> szkriptjei és szimulált tömbjei megmaradtak a repó gyökerében, valamint
-> a `scripts/`, `audits/`, `pipeline/`, `framework/`,
-> `LIGO_Gold_Standard/` és `LIGO_VALIDATED_DATA/` mappákban. Ezek csak
-> történeti anyagok: részben rögzített helyi útvonalakat, szintetikus
-> adatot és meghaladott állításokat tartalmaznak, **nem** részei a jelenlegi
-> rendszernek, a tesztek nem fedik őket, eredményként nem hivatkozhatók.
-> Lásd a [régi anyag archív jegyzékét](archive/legacy-experiments/README.hu.md)
-> és a [docs/LEGACY.md](docs/LEGACY.md) fájlt. A régi fájlok fizikai
-> áthelyezése ebbe az archív mappába még hátravan; amíg ez nem készül
-> el, a fenti eredeti helyek történeti anyagnak számítanak, nem
-> karbantartott kódnak. A karbantartott kód a `ggwb/`, a
-> `tests/test_*.py` tesztekkel.
+> **Régi anyag figyelmeztetés.** A fejlesztés első szakaszának 66 régi
+> szöveges fájlja (gyökérszintű kísérleti szkriptek, `scripts/`, `audits/`,
+> `pipeline/`, `framework/`, nem automatikus `tests/` fájlok, korai
+> szöveges jelentések) átkerült az
+> [`archive/legacy-experiments/`](archive/legacy-experiments/README.hu.md)
+> mappába, és az eredeti helyükről törölve lettek. A bináris régi anyag —
+> 2 200 szimulált `.npy` tömb a `LIGO_Gold_Standard/` és
+> `LIGO_VALIDATED_DATA/` mappákban, `v12_deep_model.pth`, `logs/*.png` —
+> még az eredeti helyén van, mert a feltöltési út csak UTF-8 szöveget
+> fogad. Mindez csak történeti anyag: rögzített helyi útvonalak,
+> szintetikus adat és meghaladott állítások; **nem** része a jelenlegi
+> rendszernek, a tesztek nem fedik, eredményként nem hivatkozható.
+> Lásd a [docs/LEGACY.md](docs/LEGACY.md) fájlt. A karbantartott kód a
+> `ggwb/`, a `tests/test_*.py` tesztekkel.
 
 ## Mit csinál a rendszer?
 

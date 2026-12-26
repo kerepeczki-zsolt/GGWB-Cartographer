@@ -44,7 +44,10 @@ of the current system.
 The single catalogue for this material is
 [`archive/legacy-experiments/`](../archive/legacy-experiments/README.md)
 (Hungarian: [`README.hu.md`](../archive/legacy-experiments/README.hu.md)).
-Physical relocation of the legacy files into that directory is still
-pending. Until that relocation is completed and verified, the files
-remain at the original paths listed above, and this file together with
-the archive catalogue is the authoritative warning.
+The 66 legacy text files have been physically moved into that archive
+directory and removed from their original paths. The binary legacy
+artefacts (2,200 `.npy` arrays, `v12_deep_model.pth`, `logs/*.png`, and
+the non-UTF-8 `final_scan_report.txt`) still remain at their original
+paths because the upload path accepts UTF-8 text only; this file
+together with the archive catalogue is the authoritative warning for
+them.

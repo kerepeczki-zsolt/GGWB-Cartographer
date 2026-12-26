@@ -4,11 +4,17 @@ Ez a mappa a GGWB-Cartographer első, kísérleti fejlesztési szakaszából
 származó anyag egyetlen jegyzéke. Ez csak történeti anyag, és **nem
 része a jelenlegi rendszernek**.
 
-> **Fizikai áthelyezés állapota:** az alább felsorolt régi fájlok még
-> az eredeti repóbeli helyükön vannak. Ez az archív mappa jelenleg a
-> mértékadó jegyzéket és figyelmeztetést adja; még nem tartalmazza
-> ezeknek a fájloknak a másolatát. Az eredeti helyeket nem szabad
-> karbantartott kódnak vagy jelenlegi bizonyítéknak tekinteni.
+> **Fizikai áthelyezés állapota:** az alább felsorolt 66 régi szöveges
+> fájl (gyökérszintű kísérleti szkriptek, `scripts/`, `audits/`,
+> `pipeline/`, `framework/`, a nem automatikus `tests/` fájlok és a korai
+> szöveges jelentések) átkerült ebbe az archív mappába, és az eredeti
+> helyükről törölve lettek. A bináris régi anyag — a 2 200 `.npy` tömb a
+> `LIGO_Gold_Standard/` és `LIGO_VALIDATED_DATA/` mappákban, a
+> `v12_deep_model.pth`, a `logs/*.png` képek és a nem UTF-8 kódolású
+> `final_scan_report.txt` — még az eredeti helyén van, mert a feltöltési
+> út csak UTF-8 szöveget fogad, bináris fájlt tömegesen nem tud
+> áthelyezni. Ezek csak történeti anyagok, nem karbantartott kód és nem
+> jelenlegi bizonyíték.
 
 ## Itt jegyzékbe vett régi anyag
 

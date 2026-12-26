@@ -4,11 +4,17 @@ This directory is the single catalogue for material from the first,
 exploratory development phase of GGWB-Cartographer. It is historical
 material only and is **not part of the current system**.
 
-> **Physical relocation status:** the legacy files listed below still
-> remain at their original repository paths. This archive directory
-> currently provides the authoritative catalogue and warning; it does
-> not yet contain copies of those files. Do not treat the original
-> paths as maintained code or current evidence.
+> **Physical relocation status:** the 66 legacy text files listed below
+> (root exploratory scripts, `scripts/`, `audits/`, `pipeline/`,
+> `framework/`, the non-automated `tests/` files and early text reports)
+> have been moved into this archive directory and removed from their
+> original paths. The binary legacy artefacts — the 2,200 `.npy` arrays
+> in `LIGO_Gold_Standard/` and `LIGO_VALIDATED_DATA/`,
+> `v12_deep_model.pth`, `logs/*.png` and the non-UTF-8
+> `final_scan_report.txt` — still remain at their original paths,
+> because the repository upload path accepts UTF-8 text only and cannot
+> move binary files in bulk. They are historical material only, not
+> maintained code and not current evidence.
 
 ## Legacy material catalogued here
 
