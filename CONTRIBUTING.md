@@ -39,7 +39,9 @@ python examples/quickstart.py
 
 Maintained code is `ggwb/` with `tests/test_*.py`. Legacy exploratory
 material (repository root scripts, `scripts/`, `audits/`, `pipeline/`,
-`framework/`, simulated arrays) is historical only; see
-[docs/LEGACY.md](docs/LEGACY.md) before touching it. Please also read
+`framework/`, simulated arrays) is historical only and is catalogued
+in [`archive/legacy-experiments/`](archive/legacy-experiments/README.md);
+see [docs/LEGACY.md](docs/LEGACY.md) before touching it. Physical
+relocation into the archive directory is still pending. Please also read
 the [Code of Conduct](CODE_OF_CONDUCT.md) and update
 [CHANGELOG.md](CHANGELOG.md) for notable changes.

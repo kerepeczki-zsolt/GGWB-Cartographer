@@ -56,8 +56,12 @@ Opcionális csomagok: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
 > történeti anyagok: részben rögzített helyi útvonalakat, szintetikus
 > adatot és meghaladott állításokat tartalmaznak, **nem** részei a jelenlegi
 > rendszernek, a tesztek nem fedik őket, eredményként nem hivatkozhatók.
-> Lásd [docs/LEGACY.md](docs/LEGACY.md). A karbantartott kód a `ggwb/`,
-> a `tests/test_*.py` tesztekkel.
+> Lásd a [régi anyag archív jegyzékét](archive/legacy-experiments/README.hu.md)
+> és a [docs/LEGACY.md](docs/LEGACY.md) fájlt. A régi fájlok fizikai
+> áthelyezése ebbe az archív mappába még hátravan; amíg ez nem készül
+> el, a fenti eredeti helyek történeti anyagnak számítanak, nem
+> karbantartott kódnak. A karbantartott kód a `ggwb/`, a
+> `tests/test_*.py` tesztekkel.
 
 ## Mit csinál a rendszer?
 

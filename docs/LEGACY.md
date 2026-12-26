@@ -41,5 +41,10 @@ of the current system.
   83.1%, unknown rejection 63.0% (95% gate not met), high-confidence
   error 16.2%.
 
-Legacy material will be moved to a separate archive or removed in a
-future cleanup; until then this file is the authoritative warning.
+The single catalogue for this material is
+[`archive/legacy-experiments/`](../archive/legacy-experiments/README.md)
+(Hungarian: [`README.hu.md`](../archive/legacy-experiments/README.hu.md)).
+Physical relocation of the legacy files into that directory is still
+pending. Until that relocation is completed and verified, the files
+remain at the original paths listed above, and this file together with
+the archive catalogue is the authoritative warning.

@@ -57,8 +57,12 @@ Optional extras: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
 > material only: some contain hard-coded local paths, synthetic data and
 > superseded claims, and they are **not** part of the current system,
 > are not covered by the tests, and must not be cited as results.
-> See [docs/LEGACY.md](docs/LEGACY.md). The maintained code is `ggwb/`
-> with `tests/test_*.py`.
+> See the [legacy archive catalogue](archive/legacy-experiments/README.md)
+> and [docs/LEGACY.md](docs/LEGACY.md). Physical relocation of the
+> legacy files into that archive directory is still pending; until it
+> is completed, the original paths above remain historical material,
+> not maintained code. The maintained code is `ggwb/` with
+> `tests/test_*.py`.
 
 ## What the system does
 

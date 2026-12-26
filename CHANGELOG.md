@@ -18,6 +18,9 @@ with an `-experimental` suffix while the system is not finished.
   (SciPy dependency, version synchronisation).
 
 ### Added
+- `archive/legacy-experiments/` catalogue (English and Hungarian)
+  separating historical exploratory material from the maintained
+  system; physical relocation of the legacy files is still pending.
 - `CODE_OF_CONDUCT.md`, `SECURITY.md`, `docs/ROADMAP.md`,
   `docs/LEGACY.md`, `examples/quickstart.py`, issue and pull-request
   templates, CI/license/Python badges.
