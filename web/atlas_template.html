@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GGWB-Cartographer web atlas v2</title>
+<style>
+:root{color-scheme:light dark}
+body{font-family:system-ui,sans-serif;margin:1rem;line-height:1.45;
+background:#fff;color:#111}
+@media (prefers-color-scheme:dark){body{background:#111;color:#f2f2f2}
+.card{border-color:#999}.bad{background:#3a1414}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.card{border:2px solid #666;padding:.6rem;border-radius:.4rem}
+.ok{border-color:#137a4b}.bad{border-color:#b3261e;background:#fff1f0}
+img{width:100%;height:auto;display:block}
+.badge{display:inline-block;border:1px solid currentColor;border-radius:1em;
+padding:.05em .6em;font-size:.85em;margin:.2em 0}
+.meta{font-size:.85em;overflow-wrap:anywhere}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.filters label{display:flex;flex-direction:column;font-size:.9em}
+select{font-size:1rem;padding:.3rem}
+:focus-visible{outline:3px solid #005fcc;outline-offset:2px}
+pre{overflow-x:auto;border:1px solid #888;padding:.6rem}
+section{margin:2rem 0}
+</style>
+</head>
+<body>
+<p class="version-stamp">__VERSION_STAMP__</p>
+<h1>GGWB-Cartographer — web atlas v2</h1>
+<p>Static, dependency-free diagnostic gallery generated from
+<code>gallery-index.json</code>. No external scripts, no trackers.
+Every slice keeps its honest scope badge; slices are never merged.
+There is no untouched blind-test set yet.</p>
+
+<section id="summary" aria-label="Summary slices"></section>
+
+<section aria-label="Filters">
+<h2>Filter cards</h2>
+<div class="filters">
+<label>Slice <select id="f-slice"></select></label>
+<label>True class <select id="f-class"></select></label>
+<label>Confusion pair <select id="f-pair"></select></label>
+<label>Detector <select id="f-detector"></select></label>
+<label>Confidence band <select id="f-band"></select></label>
+<label>Predicted class <select id="f-predicted"></select></label>
+<label>Event ID contains <input id="f-event" type="search"></label>
+<label>Confidence min <input id="f-conf-min" type="number" min="0" max="1" step="0.05"></label>
+<label>Confidence max <input id="f-conf-max" type="number" min="0" max="1" step="0.05"></label>
+<label>Result <select id="f-result">
+<option value="">all</option><option value="true">correct</option>
+<option value="false">wrong</option></select></label>
+</div>
+<p id="count" role="status"></p>
+<div id="gallery"></div>
+</section>
+
+<section aria-label="Exports and reproducibility">
+<h2>Machine-readable exports</h2>
+<ul>
+<li><a href="gallery-index.json">gallery-index.json</a></li>
+<li><a href="gallery-index.csv">gallery-index.csv</a></li>
+<li><a href="CITATION.bib">CITATION.bib</a> (BibTeX archive metadata)</li>
+<li><a href="card-schema.json">card-schema.json</a></li>
+</ul>
+<p>Rebuild: <code>python3 web/build_atlas.py PACK_DIR</code> ·
+Validate: <code>python3 web/validate_atlas.py</code> ·
+Tests: <code>pytest tests/test_web_atlas.py</code> (CI gate).
+Full-resolution Q-transform view: NOT available from the recorded
+packs; cards are cache previews, marked as such on every card.</p>
+</section>
+
+<section aria-label="Cite and archive">
+<h2>Cite / Archive</h2>
+<pre id="cite"></pre>
+<button id="copy-cite" type="button">Copy citation block</button>
+<h3>Open limitations (visible, not hidden behind design)</h3>
+<ul>
+<li>Unknown rejection 63.0%, high-confidence error 16.2% against a
+95% / at most 2% gate: gate not met.</li>
+<li>Measurement slice 0/75 on unseen classes (open-set block).</li>
+<li>No untouched blind-test set; internal samples are
+already-measured material.</li>
+<li>No torch CI job (workflow files cannot be written through the
+connector); golden-inference skips honestly in CI.</li>
+<li>Card images are cache previews, not full-resolution
+Q-transforms; GPS time, frequency scale and licence are explicit
+N/A where not recorded.</li>
+</ul>
+</section>
+
+<script>
+"use strict";
+const DATA = __ATLAS_DATA__;
+const idx = DATA.index, images = DATA.images;
+const esc = s => String(s).replace(/[&<>"']/g,
+  c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+document.getElementById("summary").innerHTML =
+  "<h2>Result slices (kept separate)</h2>" + idx.summary_slices.map(s =>
+    `<article><h3>${esc(s.label)}</h3>` +
+    `<span class="badge">${esc(s.badge)}</span><p>${esc(s.text)}</p></article>`
+  ).join("");
+
+const fields = [["f-slice","slice"],["f-class","true_label"],
+  ["f-predicted","predicted_label"],["f-pair","confusion_pair"],
+  ["f-detector","detector"],["f-band","confidence_band"]];
+for (const [id, key] of fields) {
+  const values = [...new Set(idx.cards.map(c => c[key]))].sort();
+  document.getElementById(id).innerHTML =
+    '<option value="">all</option>' +
+    values.map(v => `<option>${esc(v)}</option>`).join("");
+}
+
+function cardHtml(c) {
+  const img = images[c.card_id];
+  const imgHtml = img && img !== "N/A"
+    ? `<img loading="lazy" alt="Spectrogram cache preview, true ` +
+      `${esc(c.true_label)}, predicted ${esc(c.predicted_label)}" src="${img}">`
+    : `<p class="meta">Image: N/A (missing image fallback)</p>`;
+  const conf = c.confidence === null ? "N/A"
+    : (c.confidence * 100).toFixed(1) + "%";
+  return `<article class="card ${c.correct ? "ok" : "bad"}">${imgHtml}` +
+    `<p><b>${esc(c.true_label)}</b> → predicted ` +
+    `<b>${esc(c.predicted_label)}</b><br>confidence: ${conf} ` +
+    `(${esc(c.confidence_band)}) · ${c.correct ? "correct" : "WRONG"}</p>` +
+    `<p class="meta">slice: ${esc(c.slice)}<br>` +
+    `event: ${esc(c.event_id)} · detector: ${esc(c.detector)} · ` +
+    `epoch: ${esc(c.epoch)}<br>GPS time: ${esc(c.gps_time)} · ` +
+    `frequency scale: ${esc(c.frequency_scale)} · ` +
+    `licence: ${esc(c.licence)}<br>image: ${esc(c.image_kind)}<br>` +
+    `release: ${esc(c.release_tag)} · commit: ${esc(c.commit_sha)}<br>` +
+    `manifest digest: ${esc(c.source_manifest_digest)}<br>` +
+    `model: ${esc(c.model_id)} · Q value: ${esc(c.q_value)} · ` +
+    `card SHA-256: ${esc(c.card_sha256)}<br>` +
+    `provenance gaps (source not recorded): ` +
+    `${esc((c.provenance_gaps || []).join(", ") || "none")}</p></article>`;
+}
+
+function render() {
+  const want = {};
+  for (const [id, key] of fields) want[key] = document.getElementById(id).value;
+  const result = document.getElementById("f-result").value;
+  const ev = document.getElementById("f-event").value.trim();
+  const cmin = parseFloat(document.getElementById("f-conf-min").value);
+  const cmax = parseFloat(document.getElementById("f-conf-max").value);
+  const shown = idx.cards.filter(c =>
+    fields.every(([, key]) => !want[key] || c[key] === want[key]) &&
+    (!result || String(c.correct) === result) &&
+    (!ev || c.event_id.includes(ev)) &&
+    (isNaN(cmin) || (c.confidence !== null && c.confidence >= cmin)) &&
+    (isNaN(cmax) || (c.confidence !== null && c.confidence <= cmax)));
+  document.getElementById("count").textContent =
+    shown.length + " of " + idx.cards.length + " cards";
+  const bySlice = {};
+  for (const c of shown) (bySlice[c.slice] ||= []).push(c);
+  document.getElementById("gallery").innerHTML =
+    Object.entries(bySlice).map(([slice, cards]) => {
+      const meta = idx.slices[slice] || {label: slice, badge: "N/A"};
+      return `<section><h3>${esc(meta.label)}</h3>` +
+        `<span class="badge">${esc(meta.badge)}</span>` +
+        `<div class="grid">${cards.map(cardHtml).join("")}</div></section>`;
+    }).join("") || "<p>No cards match. JSON fallback: gallery-index.json</p>";
+}
+for (const id of [...fields.map(f => f[0]), "f-result", "f-event",
+                  "f-conf-min", "f-conf-max"])
+  document.getElementById(id).addEventListener("input", render);
+render();
+
+const cite = [
+  "GGWB-Cartographer web atlas v2",
+  "Release: " + idx.release_tag,
+  "Source commit: " + idx.commit_sha,
+  "Archive SHA-256: " + idx.source_manifest_digest,
+  "Model: " + idx.model,
+  "Tests: pytest green on main (golden-inference skips in CI without torch)",
+  "Open limitations: unknown rejection 63.0%, high-confidence error " +
+    "16.2% (gate not met); measurement 0/75 open-set; no untouched " +
+    "blind-test set; no torch CI job."
+].join("\n");
+document.getElementById("cite").textContent = cite;
+document.getElementById("copy-cite").addEventListener("click", () => {
+  if (navigator.clipboard) navigator.clipboard.writeText(cite);
+});
+</script>
+<noscript><p>JavaScript is off: read gallery-index.json directly.</p></noscript>
+</body>
+</html>

@@ -8,6 +8,15 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- Web atlas v2 first round on `feat/web-atlas-v2` (`web/`): card
+  metadata schema with explicit `N/A` for missing metadata,
+  `gallery-index.json` (105 cards from the stamped eye-check
+  packs), dependency-free filterable static page with separate
+  slice badges and a Cite/Archive block, validator and CI tests
+  (`tests/test_web_atlas.py`). Published archive and recorded
+  numbers untouched; open limitations stay visible on the page.
+
+### Added
 - `tests/test_golden_inference.py` + `tests/golden_inference.json`:
   golden-inference regression test (4 fixed spectrograms, top-1/
   top-3/logit tolerance, verified restore, fixed seed); skips
