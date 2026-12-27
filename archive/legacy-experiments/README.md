@@ -10,8 +10,8 @@ material only and is **not part of the current system**.
 > have been moved into this archive directory and removed from their
 > original paths. The binary legacy artefacts — the 2,200 `.npy` arrays
 > in `LIGO_Gold_Standard/` and `LIGO_VALIDATED_DATA/`,
-> `v12_deep_model.pth`, `logs/*.png` and the non-UTF-8
-> `final_scan_report.txt` — still remain at their original paths,
+> `v12_deep_model.pth` and `logs/*.png` — still remain at their
+> original paths,
 > because the repository upload path accepts UTF-8 text only and cannot
 > move binary files in bulk. They are historical material only, not
 > maintained code and not current evidence.
@@ -33,7 +33,7 @@ material only and is **not part of the current system**.
   are not a validated gold standard, and are not evidence for any
   current result.
 - Early report artefacts, including `L1_FINAL_REPORT.md`, `L1_*.json`,
-  `GGWB_Anomaly_Report.csv`, `final_scan_report.txt`,
+  `GGWB_Anomaly_Report.csv`, `final_scan_report.txt` (removed from the root 2026-12-27, see `audit_log/2026-12-27-p0-cleanup.md`),
   `hiteles_jegyzokonyv_22.csv`, `v12_deep_model.pth` and `logs/*.png`.
 
 ## Why this material is separated

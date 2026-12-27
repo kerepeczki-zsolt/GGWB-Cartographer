@@ -5,9 +5,12 @@ version: "V12"
 reproducibility:
   seed: 42
 
-# 1.1 Elérési utak (Nincs több hard-coded path a kódokban!)
+# 1.1 Elérési utak — minden útvonal relatív, a repó gyökeréhez képest.
+# Feltételezett munkakönyvtár (cwd): a repó gyökere.
+# Paths are relative to the repository root, which is the assumed
+# working directory (cwd) when running repository code.
 paths:
-  base_dir: "C:/Users/vivob/Desktop/GGWB_FINAL_V12"
+  base_dir: "."
   raw_data: "data/raw"
   processed_data: "data/processed"
   splits: "data/splits"

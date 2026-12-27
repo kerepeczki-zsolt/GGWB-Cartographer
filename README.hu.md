@@ -115,7 +115,7 @@ hamis pozitívval és kapuítélettel:
 
 Tanító darabszám az adott osztály legerősebb modelljéből. Ahol több modell van, a táblázat a bizonyított vagy kísérleti szintet adó modellt mutatja. Ahol adat hiányzik: nincs adat.
 
-**2026-12-18 esti körök:** Low_Frequency_Lines friss felismerés 91,2% / 84,8%, ensemble 89,2%, hamis pozitív friss kontrollon ensemble 0,8% — gyenge, szint nélkül. Power_Line friss felismerés H1 250/250, L1 250/250, hamis pozitív friss nem-Power_Line 5,9% — kísérleti-gyenge, kapu nem. Chirp két detektoros próba kapu teljesült kísérleti szinten kis mintán (BBH 100%, BNS 97,5% rho=12-nél, glitch hamis pozitív 1,25%), szigorú fő típus számba nem számítva. Összesítés változatlan: 18/23 és 21/48.
+**2026-12-18 esti körök:** Low_Frequency_Lines friss felismerés 91,2% / 84,8%, ensemble 89,2%, hamis pozitív friss kontrollon ensemble 0,8% — gyenge, szint nélkül. Power_Line friss felismerés H1 250/250, L1 250/250, hamis pozitív friss nem-Power_Line 5,9% — kísérleti-gyenge, kapu nem. Chirp két detektoros próba kapu teljesült kísérleti szinten kis mintán (BBH 100%, BNS 97,5% rho=12-nél, glitch hamis pozitív 1,25%), szigorú fő típus számba nem számítva. Összesítés akkor: 18/23 és 21/48. *(Ez a 2026-12-18-i összegzés felülírva/archiválva 2026-12-27-én; az aktuális állás 41/63, lásd audit_log/2026-12-27-p0-cleanup.md.)*
 
 | Név | Fő típus vagy alpopuláció | Tanító darabszám | Teszt minta | Felismerés | Hamis pozitív | Kapu |
 |---|---|---:|---:|---:|---:|---|
@@ -126,7 +126,7 @@ Tanító darabszám az adott osztály legerősebb modelljéből. Ahol több mode
 | Scattered_Light | fő típus | 280 | 60, friss O4 469, 1000-es 996 | 98,3%, O4 friss 99,6%, 1000-es 99,3% | O4 friss 0,74%, 1000-es 3,54% | igen |
 | Koi_Fish | fő típus | 280 | 60, friss O4 984, 1000-es 963 | 96,7%, O4 friss 95,3%, 1000-es 89,1% | O4 friss 1,69%, 1000-es 0,67% | igen |
 | Repeating_Blips | fő típus | 205 | 44, friss O3 194, 1000-es 945 | 93,2%, friss 97,4%, 1000-es 90,2% | 1000-es 6,21% | igen friss O3, nem 1000-es |
-| Power_Line | fő típus | 58 | friss érintetlen pozitív 0, kontroll 2300 | nem mérhető (pozitív minta 0) | ensemble 0,8% (18/2300), None_of_the_Above 5,3% (16/300) | ❓ nem, szint nincs, címkénkénti FP-kapu egy maggal és ensemble-lel bukik; új forrás/futam anyaga kell |
+| Power_Line | fő típus | 83 új esemény (o4-v9: tanító 58, validáció 12, teszt 13) | teszt n=13 | 12/13 helyes (92,3%), másodlagos 37/43 (H1 13/18, L1 24/25) | ensemble 0,8% (18/2300), None_of_the_Above 5,3% (16/300) | ❓ nem, szint nincs: kis tesztminta (n=13), címkénkénti FP-kapu nem teljesült; nagyobb érintetlen minta kell |
 | Blip_Low_Frequency | fő típus | 335 gépi pszeudocímke (emberi erős csak 27, kép nélkül) | 220 gépi pszeudocímke | ensemble 99,1% | 1,3% | ✓* lezárt, kevés anyag — kísérleti-gyenge, csak gépi egyezés, emberi címkés teszt nincs |
 | 1080Lines | fő típus | 21 | 34, 1000-es 996 nem tanított modellben | 34/34 kísérleti | nincs adat | igen kísérleti, kicsi minta |
 | Scratchy | fő típus | 36 | 18, 1000-es 841 nem tanított modellben | 18/18 kísérleti | nincs adat | igen kísérleti, kicsi minta |
@@ -218,8 +218,9 @@ anyag O1/O2 kori (2015–2017), a nyilvános segédcsatorna-adat O3/O4
 kori, időben nem találkoznak. Ez forráshiány, nem a módszer cáfolata.
 
 ### További őszinte korlátok
-- **Power_Line:** érintetlen pozitív minta 0; csak hamispozitív-oldal
-  mérhető (2300 kontroll, ensemble 0,8%, de None_of_the_Above 5,3%).
+- **Power_Line:** o4-v9 teszt n=13, 12/13 helyes; másodlagos 37/43.
+  Kis minta, szint nincs; hamispozitív-oldal: 2300 kontroll,
+  ensemble 0,8%, de None_of_the_Above 5,3%.
 - **violin_downconverted:** friss 54 pozitívon 87,0%; detektorátviteli
   hiba (L1 92,2%, H1 0/3), érintetlen H1 pozitív helyben 0.
 - **virgo_420hz:** friss 41 pozitívon 82,9%, hamis pozitív 0/165;

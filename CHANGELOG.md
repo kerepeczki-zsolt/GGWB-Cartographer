@@ -7,6 +7,32 @@ with an `-experimental` suffix while the system is not finished.
 
 ## [Unreleased]
 
+### Removed
+- Invalid root artefacts `H1_config_hash.txt` (not a valid SHA-256
+  digest), `final_scan_report.txt` (corrupted encoding, pre-protocol
+  report) and `L1_environment.json` (placeholder `"3.x"`), recorded in
+  `audit_log/2026-12-27-p0-cleanup.md`; they remain in git history.
+
+### Changed
+- `configs/default.yaml`: hard-coded absolute Windows path replaced
+  with relative paths; repository root documented as the assumed
+  working directory.
+- Power_Line status row synchronised with the o4-v9 stage (83 new
+  events; test n=13, 12/13 correct; secondary 37/43; still no level,
+  small sample) in both READMEs and status tables. The dated
+  2026-12-18 summary (18/23, 21/48) is marked superseded. Standing
+  unchanged: 41/63.
+
+### Added
+- `training/audit_leakage.py`: unified leakage audit reporting kept
+  hash-based and ID-based overlaps separately; a missing source list
+  is `null` / `MISSING_SOURCE`, never 0; non-zero exit on any kept
+  overlap. Tests in `tests/test_audit_leakage.py`.
+- `audit_log/2026-12-27-p0-leakage-status.json`: per-stage audit
+  status (o4-v9 and o4-masodlagos `kept_* = 0` proven; o3-v5 and
+  o4-v8 `MISSING_SOURCE`).
+- `audit_log/2026-12-27-p0-cleanup.md`: P0 cleanup record.
+
 ### Changed
 - Repository documentation audit against established gravitational-wave
   software repositories (PyCBC, pygwb, GWpy, Gravity Spy): installation

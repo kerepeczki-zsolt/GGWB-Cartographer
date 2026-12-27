@@ -6,7 +6,7 @@ Standing 2026-12-25: **41/63 ticks**; main types 19/23 (8 proven, 11 experimenta
 
 The training count comes from the strongest model for that class. Where several models exist, the table shows the model that reaches the proven or experimental level. Where data is missing: no data.
 
-**2026-12-18 evening rounds:** Low_Frequency_Lines fresh recognition 91.2% / 84.8%, ensemble 89.2%, false positives on fresh control ensemble 0.8% — weak, no level. Power_Line fresh recognition H1 250/250, L1 250/250, false positives fresh non-Power_Line 5.9% — experimental-weak, gate no. Chirp two-detector test gate met at experimental level on a small sample (BBH 100%, BNS 97.5% at rho=12, glitch false positives 1.25%), not counted in the strict main-type count. Summary unchanged: 18/23 and 21/48.
+**2026-12-18 evening rounds:** Low_Frequency_Lines fresh recognition 91.2% / 84.8%, ensemble 89.2%, false positives on fresh control ensemble 0.8% — weak, no level. Power_Line fresh recognition H1 250/250, L1 250/250, false positives fresh non-Power_Line 5.9% — experimental-weak, gate no. Chirp two-detector test gate met at experimental level on a small sample (BBH 100%, BNS 97.5% at rho=12, glitch false positives 1.25%), not counted in the strict main-type count. Summary at the time: 18/23 and 21/48. *(This 2026-12-18 summary is superseded/archived as of 2026-12-27; current standing 41/63, see audit_log/2026-12-27-p0-cleanup.md.)*
 
 | Name | Main type or subpopulation | Training count | Test sample | Recognition | False positives | Gate |
 |---|---|---:|---:|---:|---:|---|
@@ -17,7 +17,7 @@ The training count comes from the strongest model for that class. Where several 
 | Scattered_Light | main type | 280 | 60, fresh O4 469, 1000-sample 996 | 98.3%, fresh O4 99.6%, 1000-sample 99.3% | fresh O4 0.74%, 1000-sample 3.54% | yes |
 | Koi_Fish | main type | 280 | 60, fresh O4 984, 1000-sample 963 | 96.7%, fresh O4 95.3%, 1000-sample 89.1% | fresh O4 1.69%, 1000-sample 0.67% | yes |
 | Repeating_Blips | main type | 205 | 44, fresh O3 194, 1000-sample 945 | 93.2%, fresh 97.4%, 1000-sample 90.2% | 1000-sample 6.21% | yes on fresh O3, no on the 1000-sample |
-| Power_Line | main type | 58 | fresh untouched positives 0, controls 2300 | not measurable (0 positives) | ensemble 0.8% (18/2300), None_of_the_Above 5.3% (16/300) | ❓ no, no level, per-label FP gate fails with one seed and the ensemble; new source/run material needed |
+| Power_Line | main type | 83 new events (o4-v9: train 58, validation 12, test 13) | test n=13 | 12/13 correct (92.3%), secondary 37/43 (H1 13/18, L1 24/25) | ensemble 0.8% (18/2300), None_of_the_Above 5.3% (16/300) | ❓ no, no level: small test sample (n=13), per-label FP gate not met; larger untouched sample needed |
 | Blip_Low_Frequency | main type | 335 machine pseudo-labels (only 27 strong human, no images) | 220 machine pseudo-labels | ensemble 99.1% | 1.3% | ✓* closed, insufficient material — experimental-weak, machine agreement only, no human-labelled test |
 | 1080Lines | main type | 21 | 34, 1000-sample 996 in a model not trained on it | 34/34 experimental | no data | yes, experimental, small sample |
 | Scratchy | main type | 36 | 18, 1000-sample 841 in a model not trained on it | 18/18 experimental | no data | yes, experimental, small sample |
@@ -110,7 +110,7 @@ they do not meet in time. This is a data-availability limit, not a
 refutation of the method.
 
 ### Further honest limits
-- **Power_Line:** 0 untouched positives; only the false-positive side
+- **Power_Line:** o4-v9 test n=13, 12/13 correct; secondary 37/43; small sample, no level; false-positive side
   is measurable (2300 controls, ensemble 0.8%, but None_of_the_Above 5.3%).
 - **violin_downconverted:** 87.0% on 54 fresh positives; detector-transfer
   failure (L1 92.2%, H1 0/3), 0 untouched H1 positives locally.

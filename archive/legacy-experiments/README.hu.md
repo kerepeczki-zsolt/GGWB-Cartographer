@@ -10,8 +10,8 @@ része a jelenlegi rendszernek**.
 > szöveges jelentések) átkerült ebbe az archív mappába, és az eredeti
 > helyükről törölve lettek. A bináris régi anyag — a 2 200 `.npy` tömb a
 > `LIGO_Gold_Standard/` és `LIGO_VALIDATED_DATA/` mappákban, a
-> `v12_deep_model.pth`, a `logs/*.png` képek és a nem UTF-8 kódolású
-> `final_scan_report.txt` — még az eredeti helyén van, mert a feltöltési
+> `v12_deep_model.pth` és a `logs/*.png` képek — még az eredeti
+> helyükön vannak, mert a feltöltési
 > út csak UTF-8 szöveget fogad, bináris fájlt tömegesen nem tud
 > áthelyezni. Ezek csak történeti anyagok, nem karbantartott kód és nem
 > jelenlegi bizonyíték.
@@ -33,7 +33,7 @@ része a jelenlegi rendszernek**.
   aranystandardok, és nem bizonyítékok egyetlen jelenlegi eredményre
   sem.
 - Korai jelentésanyagok, köztük `L1_FINAL_REPORT.md`, `L1_*.json`,
-  `GGWB_Anomaly_Report.csv`, `final_scan_report.txt`,
+  `GGWB_Anomaly_Report.csv`, `final_scan_report.txt` (2026-12-27-én eltávolítva a gyökérből, lásd `audit_log/2026-12-27-p0-cleanup.md`),
   `hiteles_jegyzokonyv_22.csv`, `v12_deep_model.pth` és `logs/*.png`.
 
 ## Miért van elkülönítve ez az anyag?
