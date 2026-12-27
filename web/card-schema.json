@@ -65,6 +65,9 @@
   "licence": {
    "type": "string"
   },
+  "licence_note": {
+   "type": "string"
+  },
   "manifest_stage": {
    "type": "string"
   },
@@ -72,6 +75,9 @@
    "type": "string"
   },
   "model_id": {
+   "type": "string"
+  },
+  "panoptes_id": {
    "type": "string"
   },
   "predicted_label": {
@@ -91,7 +97,10 @@
    "type": "string"
   },
   "q_value": {
-   "type": "string"
+   "type": [
+    "number",
+    "string"
+   ]
   },
   "release_tag": {
    "const": "archive-2026-12-27"
@@ -143,7 +152,9 @@
   "provenance_gaps",
   "provenance_note",
   "event_date",
-  "manifest_stage"
+  "manifest_stage",
+  "panoptes_id",
+  "licence_note"
  ],
  "title": "GGWB web-atlas card",
  "type": "object"

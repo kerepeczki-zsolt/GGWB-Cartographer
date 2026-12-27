@@ -106,6 +106,16 @@ def base_card(slice_name, source_pack):
         "model": MODEL,
         "model_id": MODEL,
         "q_value": NA,
+        "panoptes_id": NA,
+        "licence_note": (
+            "Preview images come from Zooniverse Panoptes subjects; "
+            "subject metadata carries no licence field. The Gravity "
+            "Spy volunteer-classifications dataset (Zenodo "
+            "10.5281/zenodo.13904422) is CC BY-NC-ND 4.0 and the "
+            "updated training set (Zenodo 10.5281/zenodo.1476551) "
+            "is CC BY 4.0, but neither licence is asserted for "
+            "these preview images, so licence stays N/A."
+        ),
         "card_sha256": NA,
         "provenance_gaps": {
             "gps_time": "missing_in_source",
@@ -245,8 +255,24 @@ def load_manifest_events(manifest_dir):
     return events
 
 
+def load_panoptes_provenance():
+    """Q values from the committed Panoptes metadata snapshot.
+
+    web/panoptes-provenance.json records, per gravityspy_id, the
+    panoptes_id and q_value read from the public Panoptes subjects
+    API on 2026-12-27, verified against card event_id, event_date
+    and detector. The same metadata carries no GPS/event time and
+    no licence, so gps_time and licence stay explicit N/A.
+    """
+    path = Path(__file__).with_name("panoptes-provenance.json")
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text(encoding="utf-8")).get("subjects", {})
+
+
 def enrich(cards, manifest_dir):
     events = load_manifest_events(manifest_dir)
+    panoptes = load_panoptes_provenance()
     for c in cards:
         hit = events.get(c["event_id"])
         if hit:
@@ -255,6 +281,12 @@ def enrich(cards, manifest_dir):
             date = str(ev.get("date") or "")
             if len(date) == 8 and date.isdigit():
                 c["event_date"] = f"{date[:4]}-{date[4:6]}-{date[6:]}"
+        sub = panoptes.get(c["event_id"])
+        if sub and str(sub.get("date")) == c["event_date"].replace("-", "") \
+                and sub.get("ifo") == c["detector"]:
+            c["panoptes_id"] = str(sub["panoptes_id"])
+            c["q_value"] = float(sub["q_value"])
+            c["provenance_gaps"].pop("q_value", None)
     return cards
 
 
@@ -282,7 +314,11 @@ def build(pack_dir, manifest_dir=None):
             "N/A fields carry a reason code in provenance_gaps "
             "(missing_in_source / not_recorded_at_export / "
             "schema_gap); they are not zero values. event_date is "
-            "the manifest calendar date, not a GPS time."
+            "the manifest calendar date, not a GPS time. q_value "
+            "comes from Panoptes subject metadata "
+            "(web/panoptes-provenance.json); that metadata and the "
+            "Zenodo volunteer-classifications fields carry no GPS "
+            "time, so gps_time stays N/A."
         )
     index = {
         "schema_version": 2,
@@ -298,6 +334,16 @@ def build(pack_dir, manifest_dir=None):
         "model": MODEL,
         "model_id": MODEL,
         "q_value": NA,
+        "panoptes_id": NA,
+        "licence_note": (
+            "Preview images come from Zooniverse Panoptes subjects; "
+            "subject metadata carries no licence field. The Gravity "
+            "Spy volunteer-classifications dataset (Zenodo "
+            "10.5281/zenodo.13904422) is CC BY-NC-ND 4.0 and the "
+            "updated training set (Zenodo 10.5281/zenodo.1476551) "
+            "is CC BY 4.0, but neither licence is asserted for "
+            "these preview images, so licence stays N/A."
+        ),
         "card_sha256": NA,
         "provenance_gaps": {
             "gps_time": "missing_in_source",
@@ -375,7 +421,8 @@ def main(argv):
     sums = []
     for name in ("gallery-index.json", "gallery-index.csv",
                  "gallery-manifest.jsonl", "CITATION.bib",
-                 "card-schema.json", "index.html"):
+                 "card-schema.json", "panoptes-provenance.json",
+                 "index.html"):
         sums.append(f"{hashlib.sha256((here / name).read_bytes()).hexdigest()}"
                     f"  web/{name}")
     for c in index["cards"]:

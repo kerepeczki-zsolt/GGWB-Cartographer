@@ -1,0 +1,607 @@
+{
+ "note": "Subject metadata carries date, q_value, filenames, subject_id and ML top label/confidence. It carries no GPS/event time and no licence field; GPS time therefore stays explicit N/A (missing_in_source) on every card. q_value below was verified per card: metadata subject_id, date and filename detector match the card event_id, event_date and detector (105/105 cards, 100 unique events).",
+ "retrieved": "2026-12-27",
+ "source": "Zooniverse Panoptes public API, subjects endpoint (metadata)",
+ "subjects": {
+  "13TBydCl1o": {
+   "date": "20230527",
+   "ifo": "L1",
+   "panoptes_id": "89809914",
+   "q_value": 5.65685424949238
+  },
+  "2I9aNZ002F": {
+   "date": "20231221",
+   "ifo": "H1",
+   "panoptes_id": "96519982",
+   "q_value": 45.25483399593904
+  },
+  "2ZY8uyvLy4": {
+   "date": "20231010",
+   "ifo": "L1",
+   "panoptes_id": "92422280",
+   "q_value": 5.65685424949238
+  },
+  "3K1gTSBRNW": {
+   "date": "20230817",
+   "ifo": "H1",
+   "panoptes_id": "91374602",
+   "q_value": 5.65685424949238
+  },
+  "3KFs5zx7aH": {
+   "date": "20230627",
+   "ifo": "H1",
+   "panoptes_id": "90347528",
+   "q_value": 5.65685424949238
+  },
+  "3TCFHqdMmn": {
+   "date": "20230916",
+   "ifo": "H1",
+   "panoptes_id": "91825153",
+   "q_value": 5.65685424949238
+  },
+  "4H2grzBjTV": {
+   "date": "20240507",
+   "ifo": "L1",
+   "panoptes_id": "99590770",
+   "q_value": 5.65685424949238
+  },
+  "4vM2jJk5JL": {
+   "date": "20230923",
+   "ifo": "L1",
+   "panoptes_id": "92001228",
+   "q_value": 5.65685424949238
+  },
+  "5n79hYid5O": {
+   "date": "20230626",
+   "ifo": "H1",
+   "panoptes_id": "90343191",
+   "q_value": 45.25483399593904
+  },
+  "6TbBs1Yi8f": {
+   "date": "20230601",
+   "ifo": "L1",
+   "panoptes_id": "89812017",
+   "q_value": 22.627416997969522
+  },
+  "6xSqCGbNAd": {
+   "date": "20231103",
+   "ifo": "H1",
+   "panoptes_id": "96369818",
+   "q_value": 45.25483399593904
+  },
+  "8QrjbAxNFs": {
+   "date": "20230808",
+   "ifo": "H1",
+   "panoptes_id": "91201956",
+   "q_value": 45.25483399593904
+  },
+  "9GRBtxBr0e": {
+   "date": "20230530",
+   "ifo": "H1",
+   "panoptes_id": "89807341",
+   "q_value": 22.627416997969522
+  },
+  "9SyaBm5Bwe": {
+   "date": "20230906",
+   "ifo": "H1",
+   "panoptes_id": "91656224",
+   "q_value": 45.25483399593904
+  },
+  "9enlCO2az1": {
+   "date": "20230725",
+   "ifo": "L1",
+   "panoptes_id": "91202878",
+   "q_value": 5.65685424949238
+  },
+  "9eyc5BCYX7": {
+   "date": "20230828",
+   "ifo": "L1",
+   "panoptes_id": "91740842",
+   "q_value": 45.25483399593904
+  },
+  "9vWpgvDKCc": {
+   "date": "20230612",
+   "ifo": "L1",
+   "panoptes_id": "90884414",
+   "q_value": 5.65685424949238
+  },
+  "9xYLSRzWCg": {
+   "date": "20230810",
+   "ifo": "L1",
+   "panoptes_id": "91313365",
+   "q_value": 11.31370849898476
+  },
+  "APlcVQDT7l": {
+   "date": "20230630",
+   "ifo": "H1",
+   "panoptes_id": "90437929",
+   "q_value": 45.25483399593904
+  },
+  "BdispB6t8Z": {
+   "date": "20231025",
+   "ifo": "H1",
+   "panoptes_id": "96360053",
+   "q_value": 5.65685424949238
+  },
+  "BigDF1Hlxy": {
+   "date": "20230725",
+   "ifo": "L1",
+   "panoptes_id": "91202890",
+   "q_value": 11.31370849898476
+  },
+  "By2pqZBPfE": {
+   "date": "20230812",
+   "ifo": "L1",
+   "panoptes_id": "91313584",
+   "q_value": 45.25483399593904
+  },
+  "CXcZlpDpQn": {
+   "date": "20231204",
+   "ifo": "H1",
+   "panoptes_id": "94652440",
+   "q_value": 45.25483399593904
+  },
+  "D87yFDRfYm": {
+   "date": "20231114",
+   "ifo": "H1",
+   "panoptes_id": "96374529",
+   "q_value": 5.65685424949238
+  },
+  "DgfkI8Rfx6": {
+   "date": "20231229",
+   "ifo": "L1",
+   "panoptes_id": "95437857",
+   "q_value": 5.65685424949238
+  },
+  "DuLtJzSk2q": {
+   "date": "20240111",
+   "ifo": "H1",
+   "panoptes_id": "96585011",
+   "q_value": 5.65685424949238
+  },
+  "EVseV2EETX": {
+   "date": "20230628",
+   "ifo": "H1",
+   "panoptes_id": "90353524",
+   "q_value": 45.25483399593904
+  },
+  "EXHDCEu7kH": {
+   "date": "20231106",
+   "ifo": "L1",
+   "panoptes_id": "96357976",
+   "q_value": 5.65685424949238
+  },
+  "EiPWEtOUXR": {
+   "date": "20231012",
+   "ifo": "H1",
+   "panoptes_id": "92459674",
+   "q_value": 45.25483399593904
+  },
+  "FOUUHuIa4i": {
+   "date": "20230609",
+   "ifo": "L1",
+   "panoptes_id": "90883504",
+   "q_value": 5.65685424949238
+  },
+  "FRXbZdEKFo": {
+   "date": "20230916",
+   "ifo": "H1",
+   "panoptes_id": "91825110",
+   "q_value": 5.65685424949238
+  },
+  "G96o1CLhud": {
+   "date": "20240112",
+   "ifo": "H1",
+   "panoptes_id": "96585739",
+   "q_value": 45.25483399593904
+  },
+  "Gma6ccfNJq": {
+   "date": "20230914",
+   "ifo": "H1",
+   "panoptes_id": "91825081",
+   "q_value": 45.25483399593904
+  },
+  "HwGNLoFYYF": {
+   "date": "20231123",
+   "ifo": "H1",
+   "panoptes_id": "96380225",
+   "q_value": 5.65685424949238
+  },
+  "J1PnlHMnMR": {
+   "date": "20230709",
+   "ifo": "L1",
+   "panoptes_id": "90890891",
+   "q_value": 5.65685424949238
+  },
+  "JvdLxwIRp3": {
+   "date": "20231018",
+   "ifo": "H1",
+   "panoptes_id": "96347347",
+   "q_value": 5.65685424949238
+  },
+  "NTPqz9J2NW": {
+   "date": "20230819",
+   "ifo": "H1",
+   "panoptes_id": "91375452",
+   "q_value": 5.65685424949238
+  },
+  "OQRiDIXxVz": {
+   "date": "20230828",
+   "ifo": "L1",
+   "panoptes_id": "91741027",
+   "q_value": 5.65685424949238
+  },
+  "PfAdkoDtlL": {
+   "date": "20230723",
+   "ifo": "H1",
+   "panoptes_id": "90956423",
+   "q_value": 45.25483399593904
+  },
+  "QN7lpDa83q": {
+   "date": "20240115",
+   "ifo": "H1",
+   "panoptes_id": "96603722",
+   "q_value": 5.65685424949238
+  },
+  "QT2S1UZCMX": {
+   "date": "20230810",
+   "ifo": "L1",
+   "panoptes_id": "91313357",
+   "q_value": 5.65685424949238
+  },
+  "QnohMS9HMz": {
+   "date": "20230726",
+   "ifo": "H1",
+   "panoptes_id": "91020418",
+   "q_value": 5.65685424949238
+  },
+  "QrKNoZn7rY": {
+   "date": "20230531",
+   "ifo": "H1",
+   "panoptes_id": "89807557",
+   "q_value": 22.627416997969522
+  },
+  "RnpZ1Z3NfR": {
+   "date": "20230805",
+   "ifo": "L1",
+   "panoptes_id": "91204025",
+   "q_value": 5.65685424949238
+  },
+  "SG3vbyy2P5": {
+   "date": "20230727",
+   "ifo": "H1",
+   "panoptes_id": "91019379",
+   "q_value": 45.25483399593904
+  },
+  "SjVgRCGaBJ": {
+   "date": "20231109",
+   "ifo": "H1",
+   "panoptes_id": "96371224",
+   "q_value": 11.31370849898476
+  },
+  "TWgP7yuaVJ": {
+   "date": "20230715",
+   "ifo": "L1",
+   "panoptes_id": "90891734",
+   "q_value": 45.25483399593904
+  },
+  "UAerzs59c8": {
+   "date": "20230705",
+   "ifo": "L1",
+   "panoptes_id": "90890238",
+   "q_value": 45.25483399593904
+  },
+  "VxgMwR8R3G": {
+   "date": "20230825",
+   "ifo": "H1",
+   "panoptes_id": "91535597",
+   "q_value": 45.25483399593904
+  },
+  "WnZHpMqtH6": {
+   "date": "20230829",
+   "ifo": "H1",
+   "panoptes_id": "91581630",
+   "q_value": 45.25483399593904
+  },
+  "X7Ez5osXJO": {
+   "date": "20230710",
+   "ifo": "L1",
+   "panoptes_id": "90891244",
+   "q_value": 5.65685424949238
+  },
+  "XDAAZxsXJe": {
+   "date": "20230923",
+   "ifo": "L1",
+   "panoptes_id": "92001100",
+   "q_value": 22.627416997969522
+  },
+  "XEWbutA1TH": {
+   "date": "20230719",
+   "ifo": "H1",
+   "panoptes_id": "90830751",
+   "q_value": 45.25483399593904
+  },
+  "XRF5UnOjrj": {
+   "date": "20230923",
+   "ifo": "L1",
+   "panoptes_id": "92006865",
+   "q_value": 22.627416997969522
+  },
+  "XcNHGPkW2a": {
+   "date": "20230810",
+   "ifo": "H1",
+   "panoptes_id": "91208673",
+   "q_value": 45.25483399593904
+  },
+  "Xiv7C58AWZ": {
+   "date": "20230813",
+   "ifo": "H1",
+   "panoptes_id": "91273391",
+   "q_value": 11.31370849898476
+  },
+  "YRDzPCjlmv": {
+   "date": "20230806",
+   "ifo": "L1",
+   "panoptes_id": "91204215",
+   "q_value": 5.65685424949238
+  },
+  "YUWYLA5Ht8": {
+   "date": "20231210",
+   "ifo": "H1",
+   "panoptes_id": "94677774",
+   "q_value": 45.25483399593904
+  },
+  "ZAABXt0Yuu": {
+   "date": "20230828",
+   "ifo": "L1",
+   "panoptes_id": "91741075",
+   "q_value": 45.25483399593904
+  },
+  "ZGDGb3gzyt": {
+   "date": "20240114",
+   "ifo": "H1",
+   "panoptes_id": "96586331",
+   "q_value": 5.65685424949238
+  },
+  "ZWUWQUn1BL": {
+   "date": "20230912",
+   "ifo": "L1",
+   "panoptes_id": "91777865",
+   "q_value": 5.65685424949238
+  },
+  "aKp0oldeeI": {
+   "date": "20230723",
+   "ifo": "H1",
+   "panoptes_id": "90958731",
+   "q_value": 5.65685424949238
+  },
+  "bM9zkZNVst": {
+   "date": "20231010",
+   "ifo": "H1",
+   "panoptes_id": "92419021",
+   "q_value": 11.31370849898476
+  },
+  "bOHCY1ZIru": {
+   "date": "20230621",
+   "ifo": "L1",
+   "panoptes_id": "90887301",
+   "q_value": 45.25483399593904
+  },
+  "csklPcfcAn": {
+   "date": "20230924",
+   "ifo": "H1",
+   "panoptes_id": "92008985",
+   "q_value": 45.25483399593904
+  },
+  "dOmmOPpBoQ": {
+   "date": "20231227",
+   "ifo": "H1",
+   "panoptes_id": "96533460",
+   "q_value": 45.25483399593904
+  },
+  "dnvBLPsDvD": {
+   "date": "20230609",
+   "ifo": "H1",
+   "panoptes_id": "89937675",
+   "q_value": 45.25483399593904
+  },
+  "eANuJcyyss": {
+   "date": "20230531",
+   "ifo": "L1",
+   "panoptes_id": "89811918",
+   "q_value": 5.65685424949238
+  },
+  "gZDVswZN2h": {
+   "date": "20231223",
+   "ifo": "H1",
+   "panoptes_id": "96525229",
+   "q_value": 45.25483399593904
+  },
+  "hPriZmNmvh": {
+   "date": "20230923",
+   "ifo": "H1",
+   "panoptes_id": "92002749",
+   "q_value": 5.65685424949238
+  },
+  "iCDum4QNjg": {
+   "date": "20231225",
+   "ifo": "H1",
+   "panoptes_id": "96530885",
+   "q_value": 5.65685424949238
+  },
+  "iTfIkJ2wi3": {
+   "date": "20230814",
+   "ifo": "H1",
+   "panoptes_id": "91275060",
+   "q_value": 5.65685424949238
+  },
+  "lMQPKixVOP": {
+   "date": "20230626",
+   "ifo": "L1",
+   "panoptes_id": "90888695",
+   "q_value": 45.25483399593904
+  },
+  "mgdaTvs3Ul": {
+   "date": "20231006",
+   "ifo": "L1",
+   "panoptes_id": "92370069",
+   "q_value": 5.65685424949238
+  },
+  "nG9BnRoNX5": {
+   "date": "20230623",
+   "ifo": "L1",
+   "panoptes_id": "90888001",
+   "q_value": 5.65685424949238
+  },
+  "o5arBsuP8o": {
+   "date": "20230530",
+   "ifo": "H1",
+   "panoptes_id": "89807766",
+   "q_value": 22.627416997969522
+  },
+  "oyrcABQNhP": {
+   "date": "20230527",
+   "ifo": "L1",
+   "panoptes_id": "89809627",
+   "q_value": 22.627416997969522
+  },
+  "p8ZqjwFkqD": {
+   "date": "20231109",
+   "ifo": "L1",
+   "panoptes_id": "96358342",
+   "q_value": 5.65685424949238
+  },
+  "pEdAw4d1S4": {
+   "date": "20230827",
+   "ifo": "L1",
+   "panoptes_id": "91740720",
+   "q_value": 5.65685424949238
+  },
+  "pR3tUZnLxf": {
+   "date": "20231022",
+   "ifo": "L1",
+   "panoptes_id": "96349994",
+   "q_value": 45.25483399593904
+  },
+  "pUOlXboXyA": {
+   "date": "20240506",
+   "ifo": "L1",
+   "panoptes_id": "99587448",
+   "q_value": 45.25483399593904
+  },
+  "s7JIj6qUB1": {
+   "date": "20230901",
+   "ifo": "H1",
+   "panoptes_id": "91601882",
+   "q_value": 11.31370849898476
+  },
+  "skhBfpcFTB": {
+   "date": "20231012",
+   "ifo": "H1",
+   "panoptes_id": "92502008",
+   "q_value": 5.65685424949238
+  },
+  "t5gOTXP5ku": {
+   "date": "20230828",
+   "ifo": "L1",
+   "panoptes_id": "91740817",
+   "q_value": 11.31370849898476
+  },
+  "tGpRdaNKGm": {
+   "date": "20230707",
+   "ifo": "L1",
+   "panoptes_id": "90890518",
+   "q_value": 5.65685424949238
+  },
+  "tMVvrsBC9O": {
+   "date": "20230602",
+   "ifo": "H1",
+   "panoptes_id": "89811241",
+   "q_value": 22.627416997969522
+  },
+  "ttrZ3huO6y": {
+   "date": "20231028",
+   "ifo": "H1",
+   "panoptes_id": "96363534",
+   "q_value": 11.31370849898476
+  },
+  "uMY9eElHFu": {
+   "date": "20230806",
+   "ifo": "L1",
+   "panoptes_id": "91204192",
+   "q_value": 22.627416997969522
+  },
+  "v1UOLUybn0": {
+   "date": "20230720",
+   "ifo": "L1",
+   "panoptes_id": "90892632",
+   "q_value": 5.65685424949238
+  },
+  "vFZgM03oNf": {
+   "date": "20230925",
+   "ifo": "H1",
+   "panoptes_id": "92026994",
+   "q_value": 5.65685424949238
+  },
+  "wJCxuyQo0E": {
+   "date": "20230601",
+   "ifo": "H1",
+   "panoptes_id": "89811333",
+   "q_value": 5.65685424949238
+  },
+  "x4N8MdOl7T": {
+   "date": "20230623",
+   "ifo": "H1",
+   "panoptes_id": "90267919",
+   "q_value": 45.25483399593904
+  },
+  "yBaRqC5yNM": {
+   "date": "20230904",
+   "ifo": "H1",
+   "panoptes_id": "91618869",
+   "q_value": 5.65685424949238
+  },
+  "yh7oxvToYM": {
+   "date": "20230919",
+   "ifo": "H1",
+   "panoptes_id": "91881798",
+   "q_value": 45.25483399593904
+  },
+  "yy3wSPyG16": {
+   "date": "20230730",
+   "ifo": "L1",
+   "panoptes_id": "91203495",
+   "q_value": 11.31370849898476
+  },
+  "zDPix6ut6p": {
+   "date": "20230722",
+   "ifo": "H1",
+   "panoptes_id": "90910113",
+   "q_value": 45.25483399593904
+  },
+  "zW2zyM5v2e": {
+   "date": "20231227",
+   "ifo": "H1",
+   "panoptes_id": "96533469",
+   "q_value": 45.25483399593904
+  },
+  "zkqrtoNE7r": {
+   "date": "20230727",
+   "ifo": "H1",
+   "panoptes_id": "91020022",
+   "q_value": 45.25483399593904
+  },
+  "zqspvdwFpR": {
+   "date": "20230903",
+   "ifo": "H1",
+   "panoptes_id": "91618870",
+   "q_value": 22.627416997969522
+  },
+  "zu7p7bnvVi": {
+   "date": "20230527",
+   "ifo": "L1",
+   "panoptes_id": "89809186",
+   "q_value": 5.65685424949238
+  }
+ }
+}

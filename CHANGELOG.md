@@ -8,6 +8,25 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- Web atlas GPS/licence round on `feat/web-atlas-v2`: Q value
+  recovered for all 105 cards from Panoptes subject metadata
+  (committed snapshot `web/panoptes-provenance.json`, verified
+  per card against event_id, date and detector). GPS time was
+  searched in the same metadata and in the Zenodo
+  volunteer-classifications fields (10.5281/zenodo.13904422);
+  neither carries GPS time and no public O4 GPS catalogue keyed
+  by gravityspy_id was found, so `gps_time` stays explicit
+  `N/A` (`missing_in_source`) on 105/105 cards. Licence
+  clarified and separated: classifications dataset
+  CC BY-NC-ND 4.0, updated training set CC BY 4.0, neither
+  asserted for the Panoptes preview images (no licence field in
+  subject metadata), so `licence` stays `N/A` with
+  `licence_note`. `SHA256SUMS` verified to cover the JSONL
+  manifest and all card images without listing itself; export
+  hashes are checked in CI tests. GitHub Pages stays off.
+  Published archive and recorded numbers untouched.
+
+### Added
 - Web atlas provenance round on `feat/web-atlas-v2`: manifest
   calendar date (`event_date`) and stage recovered for all 105
   cards from the o4-v9/o4-masodlagos stage manifests; GPS time,

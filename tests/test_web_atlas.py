@@ -59,9 +59,16 @@ def test_gap_reason_codes_and_manifest_date():
     for card in INDEX["cards"]:
         assert isinstance(card["provenance_gaps"], dict)
         assert set(card["provenance_gaps"].values()) <= codes
-        for field in ("gps_time", "q_value", "frequency_scale", "licence"):
+        for field in ("gps_time", "frequency_scale", "licence"):
             assert card[field] == "N/A"
             assert field in card["provenance_gaps"]
+        # Q value recovered from Panoptes subject metadata for
+        # every card; GPS time is absent from that metadata and
+        # from the Zenodo classification fields, so it stays N/A.
+        assert isinstance(card["q_value"], float) and card["q_value"] > 0
+        assert "q_value" not in card["provenance_gaps"]
+        assert card["panoptes_id"].isdigit()
+        assert "CC BY-NC-ND 4.0" in card["licence_note"]
         # Manifest calendar date recovered for every card; it is
         # not a GPS time and gps_time stays explicit N/A.
         assert len(card["event_date"]) == 10
@@ -75,6 +82,20 @@ def test_exports_and_checksums():
     first = json.loads(lines[0])
     assert first["card_id"] == INDEX["cards"][0]["card_id"]
     sums = (ROOT / "web/SHA256SUMS").read_text("utf-8").splitlines()
-    assert len(sums) == 111  # 6 exports + 105 cards
+    assert len(sums) == 112  # 7 exports + 105 cards
+    # SHA256SUMS covers the JSONL manifest and every card image
+    # without listing itself (no circular reference), and the
+    # export hashes verify against the committed files.
+    import hashlib
+    entries = dict(line.split("  ", 1)[::-1] for line in sums)
+    assert "web/gallery-manifest.jsonl" in entries
+    assert "web/SHA256SUMS" not in entries
+    for name, digest in entries.items():
+        if name.startswith("web/"):
+            raw = (ROOT / name).read_bytes()
+            assert hashlib.sha256(raw).hexdigest() == digest, name
+    card_digests = {c["card_sha256"] for c in INDEX["cards"]}
+    listed = {d for n, d in entries.items() if n.startswith("card:")}
+    assert listed == card_digests
     assert INDEX["atlas_commit"] in HTML
     assert "52134297454" in INDEX["ci_status"]

@@ -10,8 +10,13 @@ trackers, no build step at view time.
   metadata is the explicit string `N/A`; a missing key or empty
   string is a validation error (silent absence is forbidden).
 - `gallery-manifest.jsonl` — one card per line with gap reason
-  codes; `SHA256SUMS` — checksums of the exports and all 105 card
-  images.
+  codes; `SHA256SUMS` — checksums of the exports (including the
+  JSONL manifest, excluding itself) and all 105 card images.
+- `panoptes-provenance.json` — snapshot of Panoptes subject
+  metadata (panoptes_id, q_value, date, detector) for the 100
+  unique card events, read from the public API on 2026-12-27 and
+  verified against each card. It is the source of the per-card
+  `q_value`.
 - `gallery-index.json` — machine-readable index of 105 cards from
   the three stamped eye-check packs, with slice, class, confusion
   pair, detector, confidence band and correct/wrong per card.
@@ -41,13 +46,21 @@ trackers, no build step at view time.
 
 Card images are spectrogram-cache previews, not full-resolution
 Q-transforms. Stage manifests record a calendar date per event
-(recovered as `event_date` on all 105 cards) but no GPS time, no
-Q value and no frequency scale; GPS time, Q value, frequency
-scale and licence stay explicit `N/A` with a reason code
-(`missing_in_source` / `not_recorded_at_export` / `schema_gap`)
-in `provenance_gaps`. GitHub Pages is not enabled; that is a
-separate decision after licence clarification, so the atlas
-stays on this branch. Unknown rejection 63.0% and
+(recovered as `event_date` on all 105 cards). Q value was
+recovered for all 105 cards from Panoptes subject metadata
+(`panoptes-provenance.json`, verified per card). That metadata
+carries no GPS/event time and no licence, and the Zenodo
+volunteer-classifications fields (10.5281/zenodo.13904422) carry
+no GPS time either, so GPS time stays explicit `N/A`
+(`missing_in_source`) on all 105 cards; no public O4 GPS
+catalogue keyed by gravityspy_id was found. Licence: the
+volunteer-classifications dataset is CC BY-NC-ND 4.0 and the
+updated training set (10.5281/zenodo.1476551) is CC BY 4.0, but
+neither licence is asserted for the Panoptes preview images,
+whose subject metadata has no licence field; licence therefore
+stays `N/A` with the distinction recorded in `licence_note`.
+GitHub Pages is not enabled; that is a separate decision after
+licence clarification, so the atlas stays on this branch. Unknown rejection 63.0% and
 high-confidence error 16.2% remain visible limitations; the gate
 is not met. No untouched blind-test set exists yet. No torch CI
 job (workflow files cannot be written through the connector).
