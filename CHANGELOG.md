@@ -8,6 +8,16 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- Experimental branch `exp/ablation-ood`: H1 Power_Line sample
+  conditions and material search (no qualifying unused H1
+  consensus material; 33 already used, 88 below threshold, 190
+  ML pseudo-labelled), meta-layer per-detector calibration
+  protocol frozen but not run, HTML sample-card version stamp
+  (`exp/stamp_sample_html.py`, `exp/h1_powerline_candidates.py`,
+  `audit_log/2026-12-27-h1-powerline-calibration.md`).
+  Published archive and recorded numbers untouched.
+
+### Added
 - Experimental branch `exp/ablation-ood`: torch-free CI sanity gate
   (`tests/test_ci_sanity.py`), controlled OOD ablation on the
   recorded LOCO scores (`exp/ablation_ood.py`, no arm beats the
