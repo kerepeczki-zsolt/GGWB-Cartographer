@@ -7,6 +7,29 @@ with an `-experimental` suffix while the system is not finished.
 
 ## [Unreleased]
 
+### Changed
+- Technosignature templates separated from the detector classifier:
+  `ggwb/technosignature.py` moved to `speculative/technosignature.py`
+  with `speculative/README.md` stating plainly that it is a
+  speculative thought experiment, not detector science, not counted
+  in the status tables and not evidence. Front-page and methodology
+  descriptions no longer list it as part of the core; one reference
+  line remains. Historical development-log entries unchanged.
+- Test count corrected to 27 and `tests/test_audit_leakage.py` added
+  to the pytest `testpaths`, so CI actually runs the leakage-audit
+  tests.
+
+### Added
+- `audit_log/2026-12-27-legacy-npy-manifest.json`: manifest and
+  removal plan for the 2,200 uniform-size legacy `.npy` arrays
+  (remove from the main branch into a release archive, not a final
+  deletion). Status: manifest recorded, removal pending; the files
+  still sit at their original paths. See `docs/LEGACY.md`.
+- `audit_log/2026-12-27-p1-blind-test-protocol.md`: frozen blind-test
+  protocol for the o4-v9 candidate. The test is **not run**: no
+  untouched human-consensus material disjoint from earlier stages
+  was available, and no old test set is relabelled as blind.
+
 ### Removed
 - Invalid root artefacts `H1_config_hash.txt` (not a valid SHA-256
   digest), `final_scan_report.txt` (corrupted encoding, pre-protocol

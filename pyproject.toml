@@ -41,6 +41,7 @@ include = ["ggwb*"]
 # (tests/blind_test.py, tests/injection_test.py, tests/total_blind_test.py,
 # audits/, scripts/) are historical material, not tests.
 testpaths = [
+    "tests/test_audit_leakage.py",
     "tests/test_clients.py",
     "tests/test_core_functions.py",
     "tests/test_diagnostics.py",

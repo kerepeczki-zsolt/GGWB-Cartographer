@@ -1,5 +1,5 @@
 import pytest
-from ggwb.technosignature import TEMPLATES, report
+from speculative.technosignature import TEMPLATES, report
 
 def test_five_templates():
     assert len(TEMPLATES) == 5

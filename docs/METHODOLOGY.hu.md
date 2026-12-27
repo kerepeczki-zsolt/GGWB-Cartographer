@@ -52,11 +52,14 @@ O1/O2-kori, a nyilvános segédadat O3/O4, közös minta 0. Diagnózis: zárt
 halmazra tanult térben végzett nyílt halmazú elutasítás; tartós megoldás
 a nyitott halmazra tervezett architektúra, nem a küszöbállítás.
 
-## Diagnosztika és technoszignatúra
-Segédcsatornás robusztus statisztika (`ggwb/diagnostics.py`), nyilvános
-mérnökinapló-keresés (aLOG), és öt technoszignatúra sablonág százalékkal
-és bizonytalansággal, emberi ellenőrzéssel; idegen eredetet soha nem
-állítunk (`ggwb/technosignature.py`).
+## Diagnosztika
+Segédcsatornás robusztus statisztika (`ggwb/diagnostics.py`) és nyilvános
+mérnökinapló-keresés (aLOG).
+
+A technoszignatúra-sablonok gondolatkísérlete 2026-12-27-én levált az
+osztályozóról, és a `speculative/` mappában él; nem része a detektor
+módszertanának és bizonyítékláncának. Lásd
+[../speculative/README.md](../speculative/README.md).
 
 ## Webes felület
 HU/EN webes rendszer helyben elkészült (adatbetöltés, idő/frekvencia

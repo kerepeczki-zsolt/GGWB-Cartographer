@@ -34,7 +34,7 @@ honest bookkeeping.
 git clone https://github.com/kerepeczki-zsolt/GGWB-Cartographer.git
 cd GGWB-Cartographer
 python -m pip install -r requirements.txt
-python -m pytest -q          # 15 automated tests, synthetic data only
+python -m pytest -q          # 27 automated tests, synthetic data only
 python examples/quickstart.py
 ```
 
@@ -45,9 +45,9 @@ Optional extras: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
 
 | In this repository | Not in this repository |
 |---|---|
-| Signal-processing core (`ggwb/`): spectrogram parameters, diagnostics, unknown-rejection metrics, technosignature templates, public-data clients | The local HU/EN web interface (unfinished; Frame reading unverified, Q view approximate) |
+| Signal-processing core (`ggwb/`): spectrogram parameters, diagnostics, unknown-rejection metrics, public-data clients | The local HU/EN web interface (unfinished; Frame reading unverified, Q view approximate) |
 | Trained main CNN weights (`models/`, base64 text with SHA-256 manifest and restore script) and the training pipeline (`training/`: builders, protocols, leakage checks, train/evaluate code, logs, test results) — see [docs/MODEL.md](docs/MODEL.md) | Specialist/experimental seed models beyond the six main weights |
-| 15 automated tests (`tests/test_*.py`), CI on Python 3.11/3.12 | Live LIGO connection or stochastic-background search |
+| 27 automated tests (`tests/test_*.py`), CI on Python 3.11/3.12 | Live LIGO connection or stochastic-background search |
 | Full status tables, methodology, development log with failures | The 5.5 GB training archive (linked verifiably in [DATA.md](DATA.md)) |
 | Data manifest with SHA-256 checksums (`data/`) | Any live LIGO connection or stochastic-background search |
 
@@ -77,11 +77,7 @@ Optional extras: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
    deviation, similarity search.
 4. **Unknown rejection:** sibling guard and meta-model try to flag
    unknown signals for human review (currently weak, see below).
-5. **Technosignature templates:** 5 template branches with percentages
-   and uncertainty; the system never claims alien origin. RAMAcraft
-   and unknown correlated burst pass an experimental gate; warp,
-   Messenger and GW-transmitter templates are uncertain.
-6. **Output:** type + confidence percentage + diagnostic explanation +
+5. **Output:** type + confidence percentage + diagnostic explanation +
    uncertainty marking.
 
 ## Measurement protocol (step by step)
@@ -247,9 +243,13 @@ refutation of the method.
 
 ## Code and tests
 
-- `ggwb/` — spectrogram, diagnostics, unknown-rejection,
-  technosignature and public-data client modules.
-- `tests/test_*.py` — 15 automated tests. Run:
+- `ggwb/` — spectrogram, diagnostics, unknown-rejection and
+  public-data client modules.
+- `speculative/` — technosignature template thought experiment,
+  separated from the classifier; not detector science, not counted
+  in the status tables, not evidence. See
+  [speculative/README.md](speculative/README.md).
+- `tests/test_*.py` — 27 automated tests. Run:
   `pip install -r requirements.txt && python -m pytest -q`
   (`pyproject.toml` runs only the real test files; legacy experimental
   files — `tests/blind_test.py`, `audits/`, `scripts/` — are historical

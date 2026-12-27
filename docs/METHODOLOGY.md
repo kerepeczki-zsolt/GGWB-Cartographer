@@ -50,11 +50,14 @@ be joined: local material is O1/O2-era, public auxiliary data is O3/O4,
 0 common samples. Diagnosis: closed-set representation used for open-set
 rejection; the durable fix is an open-set architecture, not thresholding.
 
-## Diagnostics and technosignatures
-Auxiliary-channel robust statistics (`ggwb/diagnostics.py`), engineering-log
-(aLOG) public search links, and five technosignature template branches
-reporting percentage + uncertainty with human check; alien origin is never
-asserted (`ggwb/technosignature.py`).
+## Diagnostics
+Auxiliary-channel robust statistics (`ggwb/diagnostics.py`) and
+engineering-log (aLOG) public search links.
+
+The technosignature template thought experiment was separated from the
+classifier on 2026-12-27 and lives in `speculative/`; it is not part
+of the detector methodology or evidence chain. See
+[../speculative/README.md](../speculative/README.md).
 
 ## Web interface
 A HU/EN web system exists locally (data loading, time/frequency

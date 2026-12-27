@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-27",
+ "decision": "Remove from the public main branch into a separate archive/release package with this manifest; not a final deletion. Preserved for the dissertation record and retrieval.",
+ "reason": "2,200 uniform-size legacy .npy arrays from the first exploratory phase. Despite the directory names they are not official LIGO data products, not a validated gold standard, and not evidence for any current result. Their presence in the main branch invites a synthetic/placeholder reading and pollutes the evidence chain.",
+ "origin": "First development phase simulation/validation experiments (see docs/LEGACY.md).",
+ "git_reference_head": "0352a3dd545714a78e5ac189584ab8fe5abf64ed",
+ "total_files": 2200,
+ "total_bytes": 72371200,
+ "directories": {
+  "LIGO_Gold_Standard": {
+   "files": 1100,
+   "bytes": 36185600,
+   "classes": {
+    "1080Lines": 50,
+    "1400Ripples": 50,
+    "Air_Compressor": 50,
+    "Blip": 50,
+    "CANDIDATE_GW": 50,
+    "Chirp": 50,
+    "Extremely_Loud": 50,
+    "Helix": 50,
+    "Koi_Fish": 50,
+    "Light_Modulation": 50,
+    "Low_Frequency_Burst": 50,
+    "No_Glitch": 50,
+    "None_of_the_Above": 50,
+    "Paired_Doves": 50,
+    "Power_Line": 50,
+    "Repeating_Blips": 50,
+    "Scattered_Light": 50,
+    "Scratchy": 50,
+    "Tomte": 50,
+    "Violin_Mode": 50,
+    "Wandering_Line": 50,
+    "Whistle": 50
+   },
+   "file_sizes_bytes": {
+    "32896": 1100
+   }
+  },
+  "LIGO_VALIDATED_DATA": {
+   "files": 1100,
+   "bytes": 36185600,
+   "classes": {
+    "1080Lines": 50,
+    "1400Ripples": 50,
+    "Air_Compressor": 50,
+    "Blip": 50,
+    "CANDIDATE_GW": 50,
+    "Chirp": 50,
+    "Extremely_Loud": 50,
+    "Helix": 50,
+    "Koi_Fish": 50,
+    "Light_Modulation": 50,
+    "Low_Frequency_Burst": 50,
+    "No_Glitch": 50,
+    "None_of_the_Above": 50,
+    "Paired_Doves": 50,
+    "Power_Line": 50,
+    "Repeating_Blips": 50,
+    "Scattered_Light": 50,
+    "Scratchy": 50,
+    "Tomte": 50,
+    "Violin_Mode": 50,
+    "Wandering_Line": 50,
+    "Whistle": 50
+   },
+   "file_sizes_bytes": {
+    "32896": 1100
+   }
+  }
+ },
+ "status": "MANIFEST_RECORDED_REMOVAL_PENDING",
+ "removal_plan": {
+  "constraint": "The repository connector deletes one file per approval window; 2,200 deletions that way are not acceptable and were not started.",
+  "options": [
+   "Local git on the project owner's machine: git rm -r LIGO_Gold_Standard LIGO_VALIDATED_DATA, one commit, push. Files remain in git history and in the release archive.",
+   "Release archive first: zip/tar the two directories from the referenced HEAD, attach to a GitHub Release with SHA-256 of the archive recorded here, then the same single local git commit removes them from the main branch.",
+   "History rewrite (git filter-repo) only if repository size must shrink; not recommended, it breaks every existing commit hash and the audit trail."
+  ],
+  "recommended": "Release archive + single local git commit; history and hashes stay intact."
+ }
+}

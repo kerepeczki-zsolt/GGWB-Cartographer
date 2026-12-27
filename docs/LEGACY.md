@@ -32,9 +32,11 @@ of the current system.
 ## What is maintained
 
 - `ggwb/` — signal-processing core (spectrogram parameters, diagnostics,
-  unknown-rejection metrics, technosignature templates, public-data
-  clients).
-- `tests/test_*.py` — 15 automated tests, run in CI.
+  unknown-rejection metrics, public-data clients).
+- `speculative/` — technosignature template thought experiment,
+  separated from the classifier on 2026-12-27; speculative, not
+  detector science, not evidence (see `speculative/README.md`).
+- `tests/test_*.py` — 27 automated tests, run in CI.
 - `README.md` / `README.hu.md`, `DATA.md` / `DATA.hu.md`, `docs/` —
   current status, methodology, references and development log with
   honest numbers: 41/63 active classes passing, known recognition
@@ -53,3 +55,20 @@ the authoritative warning for them. Three invalid root artefacts
 (`H1_config_hash.txt`, `final_scan_report.txt`, `L1_environment.json`)
 were removed from the root on 2026-12-27; see
 `audit_log/2026-12-27-p0-cleanup.md`. They remain in the git history.
+
+## Legacy .npy arrays: removal decision (2026-12-27)
+
+Decision: the 2,200 uniform-size (32,896-byte) `.npy` arrays in
+`LIGO_Gold_Standard/` and `LIGO_VALIDATED_DATA/` are to be removed
+from the public main branch into a separate archive/release package —
+not finally deleted, and preserved for the record. The manifest
+(per-directory and per-class counts, sizes, origin, reason, git
+reference) is `audit_log/2026-12-27-legacy-npy-manifest.json`.
+
+Status: manifest recorded, removal pending. The files still sit at
+their original paths because the connector path would need one
+approval window per file (2,200 windows), which is not acceptable.
+The planned route is a release archive plus a single local git
+commit; the files remain in git history either way. Until that
+commit lands, treat this section and the manifest as the
+authoritative warning: these arrays are historical material only.

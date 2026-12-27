@@ -11,7 +11,6 @@ import numpy as np
 from ggwb.clients import aux_channel_counts
 from ggwb.core_functions import apply_bandpass_filter, whiten_signal
 from ggwb.spectrogram import WINDOWS, era_title
-from ggwb.technosignature import report as technosignature_report
 from ggwb.unknown_rejection import CURRENT, GATE, gate_passed
 
 
@@ -34,7 +33,6 @@ def main() -> None:
     print(f"current (adaptive material): {CURRENT}")
     print(f"gate passed: {gate_passed(CURRENT)}")  # False: 63.0% < 95%
 
-    print(technosignature_report("ramacraft", 62.0, 15.0))
 
 
 if __name__ == "__main__":
