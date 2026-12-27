@@ -1,0 +1,308 @@
+{
+ "seed": 20261230,
+ "rounds": {
+  "1080_Line": {
+   "temperature": 1.2332184028894295,
+   "n_unknown": 50
+  },
+  "1400_Ripple": {
+   "temperature": 1.2244515354960743,
+   "n_unknown": 50
+  },
+  "Blip": {
+   "temperature": 1.1693026200548329,
+   "n_unknown": 50
+  },
+  "Chirp": {
+   "temperature": 1.252653314161479,
+   "n_unknown": 50
+  },
+  "Extremely_Loud": {
+   "temperature": 1.2269757827026322,
+   "n_unknown": 50
+  },
+  "Helix": {
+   "temperature": 1.2167608036327993,
+   "n_unknown": 50
+  },
+  "Koi_Fish": {
+   "temperature": 1.2261960365940165,
+   "n_unknown": 50
+  },
+  "Light_Modulation": {
+   "temperature": 1.2241120049746501,
+   "n_unknown": 50
+  },
+  "Low_Frequency_Burst": {
+   "temperature": 1.2022473373685776,
+   "n_unknown": 50
+  },
+  "Low_Frequency_Line": {
+   "temperature": 1.264868370640691,
+   "n_unknown": 50
+  },
+  "No_Glitch": {
+   "temperature": 1.24633962470389,
+   "n_unknown": 50
+  },
+  "Paired_Doves": {
+   "temperature": 1.2303699572386348,
+   "n_unknown": 27
+  },
+  "Power_Line": {
+   "temperature": 1.246326110549259,
+   "n_unknown": 50
+  },
+  "Repeating_Blips": {
+   "temperature": 1.2886224303858187,
+   "n_unknown": 50
+  },
+  "Scattered_Light": {
+   "temperature": 1.2153791508906375,
+   "n_unknown": 50
+  },
+  "Scratchy": {
+   "temperature": 1.189675192408169,
+   "n_unknown": 50
+  },
+  "Tomte": {
+   "temperature": 1.24213469668207,
+   "n_unknown": 50
+  },
+  "Violin_Mode": {
+   "temperature": 1.1774627252035583,
+   "n_unknown": 50
+  },
+  "Wandering_Line": {
+   "temperature": 1.1439907626720889,
+   "n_unknown": 43
+  },
+  "Whistle": {
+   "temperature": 1.2076149523309843,
+   "n_unknown": 50
+  }
+ },
+ "rows": [
+  {
+   "arm": "A_raw",
+   "validation_quantile": 0.01,
+   "n_unknown": 970,
+   "rejected": 55,
+   "rejection": 0.05670103092783505,
+   "n_known": 8170,
+   "known_recognition": 0.8505507955936352,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 332,
+   "high_confidence_error": 0.3422680412371134
+  },
+  {
+   "arm": "A_raw",
+   "validation_quantile": 0.02,
+   "n_unknown": 970,
+   "rejected": 101,
+   "rejection": 0.10412371134020619,
+   "n_known": 8170,
+   "known_recognition": 0.8417380660954712,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 332,
+   "high_confidence_error": 0.3422680412371134
+  },
+  {
+   "arm": "A_raw",
+   "validation_quantile": 0.03,
+   "n_unknown": 970,
+   "rejected": 155,
+   "rejection": 0.15979381443298968,
+   "n_known": 8170,
+   "known_recognition": 0.8315789473684211,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 332,
+   "high_confidence_error": 0.3422680412371134
+  },
+  {
+   "arm": "A_raw",
+   "validation_quantile": 0.05,
+   "n_unknown": 970,
+   "rejected": 207,
+   "rejection": 0.2134020618556701,
+   "n_known": 8170,
+   "known_recognition": 0.8165238678090575,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 332,
+   "high_confidence_error": 0.3422680412371134
+  },
+  {
+   "arm": "A_raw",
+   "validation_quantile": 0.1,
+   "n_unknown": 970,
+   "rejected": 342,
+   "rejection": 0.3525773195876289,
+   "n_known": 8170,
+   "known_recognition": 0.7788249694002448,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 332,
+   "high_confidence_error": 0.3422680412371134
+  },
+  {
+   "arm": "A_raw",
+   "validation_quantile": 0.2,
+   "n_unknown": 970,
+   "rejected": 502,
+   "rejection": 0.5175257731958763,
+   "n_known": 8170,
+   "known_recognition": 0.7067319461444308,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 332,
+   "high_confidence_error": 0.3422680412371134
+  },
+  {
+   "arm": "A_temp",
+   "validation_quantile": 0.01,
+   "n_unknown": 970,
+   "rejected": 67,
+   "rejection": 0.06907216494845361,
+   "n_known": 8170,
+   "known_recognition": 0.8490820073439412,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 332,
+   "high_confidence_error": 0.3422680412371134
+  },
+  {
+   "arm": "A_temp",
+   "validation_quantile": 0.02,
+   "n_unknown": 970,
+   "rejected": 111,
+   "rejection": 0.11443298969072165,
+   "n_known": 8170,
+   "known_recognition": 0.8397796817625459,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 332,
+   "high_confidence_error": 0.3422680412371134
+  },
+  {
+   "arm": "A_temp",
+   "validation_quantile": 0.03,
+   "n_unknown": 970,
+   "rejected": 152,
+   "rejection": 0.15670103092783505,
+   "n_known": 8170,
+   "known_recognition": 0.8317013463892289,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 332,
+   "high_confidence_error": 0.3422680412371134
+  },
+  {
+   "arm": "A_temp",
+   "validation_quantile": 0.05,
+   "n_unknown": 970,
+   "rejected": 208,
+   "rejection": 0.21443298969072164,
+   "n_known": 8170,
+   "known_recognition": 0.8162790697674419,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 332,
+   "high_confidence_error": 0.3422680412371134
+  },
+  {
+   "arm": "A_temp",
+   "validation_quantile": 0.1,
+   "n_unknown": 970,
+   "rejected": 342,
+   "rejection": 0.3525773195876289,
+   "n_known": 8170,
+   "known_recognition": 0.7805385556915545,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 332,
+   "high_confidence_error": 0.3422680412371134
+  },
+  {
+   "arm": "A_temp",
+   "validation_quantile": 0.2,
+   "n_unknown": 970,
+   "rejected": 501,
+   "rejection": 0.5164948453608248,
+   "n_known": 8170,
+   "known_recognition": 0.7045287637698898,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 332,
+   "high_confidence_error": 0.3422680412371134
+  },
+  {
+   "arm": "B_ood",
+   "validation_quantile": 0.01,
+   "n_unknown": 970,
+   "rejected": 373,
+   "rejection": 0.3845360824742268,
+   "n_known": 8170,
+   "known_recognition": 0.7664626682986536,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 150,
+   "high_confidence_error": 0.15463917525773196
+  },
+  {
+   "arm": "B_ood",
+   "validation_quantile": 0.02,
+   "n_unknown": 970,
+   "rejected": 385,
+   "rejection": 0.39690721649484534,
+   "n_known": 8170,
+   "known_recognition": 0.7534883720930232,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 143,
+   "high_confidence_error": 0.14742268041237114
+  },
+  {
+   "arm": "B_ood",
+   "validation_quantile": 0.03,
+   "n_unknown": 970,
+   "rejected": 397,
+   "rejection": 0.4092783505154639,
+   "n_known": 8170,
+   "known_recognition": 0.7482252141982864,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 141,
+   "high_confidence_error": 0.14536082474226805
+  },
+  {
+   "arm": "B_ood",
+   "validation_quantile": 0.05,
+   "n_unknown": 970,
+   "rejected": 409,
+   "rejection": 0.4216494845360825,
+   "n_known": 8170,
+   "known_recognition": 0.7367197062423501,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 137,
+   "high_confidence_error": 0.14123711340206185
+  },
+  {
+   "arm": "B_ood",
+   "validation_quantile": 0.1,
+   "n_unknown": 970,
+   "rejected": 453,
+   "rejection": 0.4670103092783505,
+   "n_known": 8170,
+   "known_recognition": 0.702937576499388,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 127,
+   "high_confidence_error": 0.1309278350515464
+  },
+  {
+   "arm": "B_ood",
+   "validation_quantile": 0.2,
+   "n_unknown": 970,
+   "rejected": 561,
+   "rejection": 0.5783505154639176,
+   "n_known": 8170,
+   "known_recognition": 0.6070991432068543,
+   "closed_accuracy": 0.8602203182374542,
+   "high_confidence_accepted_unknown": 90,
+   "high_confidence_error": 0.09278350515463918
+  }
+ ],
+ "directing_recorded": {
+  "rejection": 0.6298969072164948,
+  "known_recognition": 0.8313341493268054,
+  "high_confidence_error": 0.1618556701030928
+ }
+}

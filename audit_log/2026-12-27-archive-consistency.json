@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-27",
+ "archive_tag": "archive-2026-12-27",
+ "archive_zip_sha256": "34fb7ce68588621bf13b642bf84bfb723433a293b958dafa4b56551d9b810f30",
+ "checks": [
+  {
+   "path": "training/o4-v9/test-result.json",
+   "bytes": 18718,
+   "sha256": "1eecf97e02cc23538a2743ea03d95a3126ff6ab632dc77f74b93f2a8bd8e2089",
+   "inventory_match": [
+    {
+     "id": "stage/o4-v9/test-result.json",
+     "digest_equal": true,
+     "bytes_equal": true
+    }
+   ]
+  },
+  {
+   "path": "training/o4-v9/dataset_manifest.json",
+   "bytes": 1827552,
+   "sha256": "87b93ea1384ea3d8418dd1a5c169f19d482acdbc757b050c36d7d0548f9d973f",
+   "inventory_match": [
+    {
+     "id": "stage/o4-v9/dataset_manifest.json",
+     "digest_equal": true,
+     "bytes_equal": true
+    }
+   ]
+  },
+  {
+   "path": "training/o4-v9/cache_meta.json",
+   "bytes": 764513,
+   "sha256": "debd7f829548c2b39cb4d99681625625e84d17fa22380fcf21306820950e47ae",
+   "inventory_match": [
+    {
+     "id": "stage/o4-v9/cache_meta.json",
+     "digest_equal": true,
+     "bytes_equal": true
+    }
+   ]
+  },
+  {
+   "path": "training/o4-v9/leakage_checks.json",
+   "bytes": 1155,
+   "sha256": "797a1362ba5b8ce57367b4b0c37b6a8355acb66ece95291b790beeb9191a3c53",
+   "inventory_match": [
+    {
+     "id": "stage/o4-v9/leakage_checks.json",
+     "digest_equal": true,
+     "bytes_equal": true
+    }
+   ]
+  },
+  {
+   "path": "training/o4-masodlagos/test-result.json",
+   "bytes": 36165,
+   "sha256": "a98cf719c0d5bbb647cecf3143375e31d670cd60e9a36aac110291474352d56a",
+   "inventory_match": [
+    {
+     "id": "stage/o4-masodlagos/test-result.json",
+     "digest_equal": true,
+     "bytes_equal": true
+    }
+   ]
+  },
+  {
+   "path": "training/o4-masodlagos/dataset_manifest.json",
+   "bytes": 1857838,
+   "sha256": "9eec59b92b2d97206604208bb52fabd5f9142c78c9a65565fb016e7debdefb0d",
+   "inventory_match": [
+    {
+     "id": "stage/o4-masodlagos/dataset_manifest.json",
+     "digest_equal": true,
+     "bytes_equal": true
+    }
+   ]
+  },
+  {
+   "path": "training/o4-masodlagos/cache_meta.json",
+   "bytes": 796564,
+   "sha256": "7b9769f5d6948d8972117cda247f6d723736beff0f30124aa181cc036f7c20e6",
+   "inventory_match": [
+    {
+     "id": "stage/o4-masodlagos/cache_meta.json",
+     "digest_equal": true,
+     "bytes_equal": true
+    }
+   ]
+  },
+  {
+   "path": "models/manifest.json",
+   "bytes": 27776,
+   "sha256": "661637507b5e3f3ae6bcc5d4aa3e3b95ef778c6455f60d89a3632ee556f5feac",
+   "inventory_match": []
+  },
+  {
+   "path": "tests/golden_inference.json",
+   "bytes": 109651,
+   "sha256": "e40175934e0432a05c989f2220162e0962dd776717a74001172985b34dd8e0de",
+   "inventory_match": []
+  },
+  {
+   "path": "exp/ablation-ood-result.json",
+   "bytes": 7833,
+   "sha256": "489bd286a1f322e215f91ca5933d4007a75f79a8e928e6f074cd29219c4b6617",
+   "inventory_match": []
+  }
+ ],
+ "html_cards": {
+  "file": "szemrevetelezes-bizonytalan.html (outside repository)",
+  "sha256": "248d010e57519afa8b65caf7d16e40b501d5a3a4f22e933f3c1ff15fdfe6060c",
+  "mentions_seed_20261228": true,
+  "version_identifier_in_cards": false
+ },
+ "independent_slice": "none: no untouched time-window material exists; measurement slice is unseen-class, not independent in-scope"
+}

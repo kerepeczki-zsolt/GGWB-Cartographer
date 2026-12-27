@@ -8,6 +8,15 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- Experimental branch `exp/ablation-ood`: torch-free CI sanity gate
+  (`tests/test_ci_sanity.py`), controlled OOD ablation on the
+  recorded LOCO scores (`exp/ablation_ood.py`, no arm beats the
+  directing 63.0% / 83.1% / 16.2%), confusion diagnosis and
+  archive-consistency registry
+  (`audit_log/2026-12-27-ablation-diagnosis-archive.md`).
+  Published archive and recorded numbers untouched.
+
+### Added
 - `tests/test_golden_inference.py` + `tests/golden_inference.json`:
   golden-inference regression test (4 fixed spectrograms, top-1/
   top-3/logit tolerance, verified restore, fixed seed); skips
