@@ -52,3 +52,29 @@ def test_limitations_visible():
     for text in ("63.0%", "16.2%", "0/75", "NOT a blind test",
                  "Cite / Archive"):
         assert text in HTML
+
+
+def test_gap_reason_codes_and_manifest_date():
+    codes = {"missing_in_source", "not_recorded_at_export", "schema_gap"}
+    for card in INDEX["cards"]:
+        assert isinstance(card["provenance_gaps"], dict)
+        assert set(card["provenance_gaps"].values()) <= codes
+        for field in ("gps_time", "q_value", "frequency_scale", "licence"):
+            assert card[field] == "N/A"
+            assert field in card["provenance_gaps"]
+        # Manifest calendar date recovered for every card; it is
+        # not a GPS time and gps_time stays explicit N/A.
+        assert len(card["event_date"]) == 10
+        assert card["manifest_stage"] in ("o4-v9", "o4-masodlagos")
+
+
+def test_exports_and_checksums():
+    jsonl = (ROOT / "web/gallery-manifest.jsonl").read_text("utf-8")
+    lines = [l for l in jsonl.splitlines() if l.strip()]
+    assert len(lines) == 105
+    first = json.loads(lines[0])
+    assert first["card_id"] == INDEX["cards"][0]["card_id"]
+    sums = (ROOT / "web/SHA256SUMS").read_text("utf-8").splitlines()
+    assert len(sums) == 111  # 6 exports + 105 cards
+    assert INDEX["atlas_commit"] in HTML
+    assert "52134297454" in INDEX["ci_status"]

@@ -8,6 +8,19 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- Web atlas provenance round on `feat/web-atlas-v2`: manifest
+  calendar date (`event_date`) and stage recovered for all 105
+  cards from the o4-v9/o4-masodlagos stage manifests; GPS time,
+  Q value, frequency scale and licence remain explicit `N/A`
+  with per-field reason codes (`missing_in_source`,
+  `not_recorded_at_export`, `schema_gap`) because the manifests
+  do not record them. New `web/gallery-manifest.jsonl` and
+  `web/SHA256SUMS` (exports + 105 card images); Cite/Archive
+  block carries atlas version/commit and CI status. GitHub
+  Pages stays off pending licence clarification. Published
+  archive and recorded numbers untouched.
+
+### Added
 - Web atlas v2 first round on `feat/web-atlas-v2` (`web/`): card
   metadata schema with explicit `N/A` for missing metadata,
   `gallery-index.json` (105 cards from the stamped eye-check

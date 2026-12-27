@@ -45,6 +45,20 @@ def validate(index, html_text, schema):
             "source_manifest_digest"
         ):
             errors.append(f"{cid}: manifest digest mismatch with index")
+        gaps = card.get("provenance_gaps")
+        if not isinstance(gaps, dict):
+            errors.append(f"{cid}: provenance_gaps must be a reason-code map")
+        else:
+            for field, code in gaps.items():
+                if code not in ("missing_in_source",
+                                "not_recorded_at_export", "schema_gap"):
+                    errors.append(f"{cid}: bad gap code {field}={code}")
+                if card.get(field) != NA:
+                    errors.append(f"{cid}: gap field {field} is not N/A")
+            for field in ("gps_time", "q_value", "frequency_scale",
+                          "licence"):
+                if card.get(field) == NA and field not in gaps:
+                    errors.append(f"{cid}: N/A {field} lacks reason code")
         true, pred = card.get("true_label"), card.get("predicted_label")
         if true != NA and pred != NA:
             if card.get("correct") != (true == pred):

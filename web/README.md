@@ -9,6 +9,9 @@ trackers, no build step at view time.
 - `card-schema.json` — mandatory card metadata schema. Missing
   metadata is the explicit string `N/A`; a missing key or empty
   string is a validation error (silent absence is forbidden).
+- `gallery-manifest.jsonl` — one card per line with gap reason
+  codes; `SHA256SUMS` — checksums of the exports and all 105 card
+  images.
 - `gallery-index.json` — machine-readable index of 105 cards from
   the three stamped eye-check packs, with slice, class, confusion
   pair, detector, confidence band and correct/wrong per card.
@@ -16,7 +19,7 @@ trackers, no build step at view time.
   honest badges, client-side filters (slice, class, confusion pair,
   detector, confidence band, result), Cite/Archive block, visible
   open limitations, missing-image/JSON fallback text.
-- `build_atlas.py` — generator. `python3 web/build_atlas.py PACK_DIR`
+- `build_atlas.py` — generator. `python3 web/build_atlas.py PACK_DIR [TRAINING_DIR]`
   rebuilds `gallery-index.json` and `index.html` from the stamped
   sample packs; it refuses packs whose version stamp does not match
   the frozen release.
@@ -37,8 +40,14 @@ trackers, no build step at view time.
 ## Honest limits
 
 Card images are spectrogram-cache previews, not full-resolution
-Q-transforms. GPS time, frequency scale and licence are explicit
-`N/A` where not recorded. Unknown rejection 63.0% and
+Q-transforms. Stage manifests record a calendar date per event
+(recovered as `event_date` on all 105 cards) but no GPS time, no
+Q value and no frequency scale; GPS time, Q value, frequency
+scale and licence stay explicit `N/A` with a reason code
+(`missing_in_source` / `not_recorded_at_export` / `schema_gap`)
+in `provenance_gaps`. GitHub Pages is not enabled; that is a
+separate decision after licence clarification, so the atlas
+stays on this branch. Unknown rejection 63.0% and
 high-confidence error 16.2% remain visible limitations; the gate
 is not met. No untouched blind-test set exists yet. No torch CI
 job (workflow files cannot be written through the connector).

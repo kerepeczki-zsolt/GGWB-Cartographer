@@ -62,8 +62,10 @@ There is no untouched blind-test set yet.</p>
 <li><a href="gallery-index.csv">gallery-index.csv</a></li>
 <li><a href="CITATION.bib">CITATION.bib</a> (BibTeX archive metadata)</li>
 <li><a href="card-schema.json">card-schema.json</a></li>
+<li><a href="gallery-manifest.jsonl">gallery-manifest.jsonl</a> (one card per line, gap reason codes)</li>
+<li><a href="SHA256SUMS">SHA256SUMS</a> (exports and 105 card images)</li>
 </ul>
-<p>Rebuild: <code>python3 web/build_atlas.py PACK_DIR</code> ·
+<p>Rebuild: <code>python3 web/build_atlas.py PACK_DIR [TRAINING_DIR]</code> ·
 Validate: <code>python3 web/validate_atlas.py</code> ·
 Tests: <code>pytest tests/test_web_atlas.py</code> (CI gate).
 Full-resolution Q-transform view: NOT available from the recorded
@@ -84,8 +86,9 @@ already-measured material.</li>
 <li>No torch CI job (workflow files cannot be written through the
 connector); golden-inference skips honestly in CI.</li>
 <li>Card images are cache previews, not full-resolution
-Q-transforms; GPS time, frequency scale and licence are explicit
-N/A where not recorded.</li>
+Q-transforms; GPS time, Q value, frequency scale and licence are explicit
+N/A with a reason code where not recorded; event_date is the
+manifest calendar date, not a GPS time.</li>
 </ul>
 </section>
 
@@ -133,8 +136,10 @@ function cardHtml(c) {
     `manifest digest: ${esc(c.source_manifest_digest)}<br>` +
     `model: ${esc(c.model_id)} · Q value: ${esc(c.q_value)} · ` +
     `card SHA-256: ${esc(c.card_sha256)}<br>` +
-    `provenance gaps (source not recorded): ` +
-    `${esc((c.provenance_gaps || []).join(", ") || "none")}</p></article>`;
+    `event date (manifest, not GPS): ${esc(c.event_date)} · ` +
+    `manifest stage: ${esc(c.manifest_stage)}<br>` +
+    `provenance gaps: ` +
+    `${esc(Object.entries(c.provenance_gaps || {}).map(([k,v]) => k + "=" + v).join(", ") || "none")}</p></article>`;
 }
 
 function render() {
@@ -173,7 +178,9 @@ const cite = [
   "Source commit: " + idx.commit_sha,
   "Archive SHA-256: " + idx.source_manifest_digest,
   "Model: " + idx.model,
-  "Tests: pytest green on main (golden-inference skips in CI without torch)",
+  "Atlas version: " + idx.atlas_version + " at " + idx.atlas_commit,
+  "CI: " + idx.ci_status,
+  "Exports: gallery-index.json/csv, gallery-manifest.jsonl, SHA256SUMS",
   "Open limitations: unknown rejection 63.0%, high-confidence error " +
     "16.2% (gate not met); measurement 0/75 open-set; no untouched " +
     "blind-test set; no torch CI job."

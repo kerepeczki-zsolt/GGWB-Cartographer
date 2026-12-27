@@ -29,6 +29,10 @@ ARCHIVE_ZIP_SHA256 = (
     "34fb7ce68588621bf13b642bf84bfb723433a293b958dafa4b56551d9b810f30"
 )
 MODEL = "model-O4-v9.pt"
+ATLAS_COMMIT = "52683aa4ff6ce568ee17a28d70b6493102ffafac"
+ATLAS_VERSION = "web-atlas-v2"
+CI_STATUS = ("CI success on feat/web-atlas-v2 at " + ATLAS_COMMIT +
+             " (Python 3.11 and 3.12, run 52134297454)")
 NA = "N/A"
 
 # Slice taxonomy. Every card belongs to exactly one slice; slices are
@@ -103,14 +107,20 @@ def base_card(slice_name, source_pack):
         "model_id": MODEL,
         "q_value": NA,
         "card_sha256": NA,
-        "provenance_gaps": ["gps_time", "frequency_scale", "licence",
-                            "q_value"],
+        "provenance_gaps": {
+            "gps_time": "missing_in_source",
+            "q_value": "missing_in_source",
+            "frequency_scale": "not_recorded_at_export",
+            "licence": "missing_in_source",
+        },
         "slice": slice_name,
         "source_pack": source_pack,
         "event_id": NA,
         "detector": NA,
         "epoch": NA,
         "gps_time": NA,
+        "event_date": NA,
+        "manifest_stage": NA,
         "frequency_scale": NA,
         "licence": NA,
         "image_kind": "cache preview (first spectrogram-cache view, "
@@ -214,7 +224,41 @@ def parse_random_sample(text):
     return cards
 
 
-def build(pack_dir):
+def load_manifest_events(manifest_dir):
+    """Event metadata from stage manifests, keyed by gravityspy_id.
+
+    Manifests record a calendar date (YYYYMMDD) but no GPS time,
+    no Q value and no frequency scale; those stay explicit N/A
+    with a missing_in_source / not_recorded_at_export reason code.
+    """
+    events = {}
+    if manifest_dir is None:
+        return events
+    manifest_dir = Path(manifest_dir)
+    for stage in ("o4-v9", "o4-masodlagos"):
+        path = manifest_dir / stage / "dataset_manifest.json"
+        if not path.exists():
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        for ev in data.get("events", []):
+            events.setdefault(ev["gravityspy_id"], (stage, ev))
+    return events
+
+
+def enrich(cards, manifest_dir):
+    events = load_manifest_events(manifest_dir)
+    for c in cards:
+        hit = events.get(c["event_id"])
+        if hit:
+            stage, ev = hit
+            c["manifest_stage"] = stage
+            date = str(ev.get("date") or "")
+            if len(date) == 8 and date.isdigit():
+                c["event_date"] = f"{date[:4]}-{date[4:6]}-{date[6:]}"
+    return cards
+
+
+def build(pack_dir, manifest_dir=None):
     pack_dir = Path(pack_dir)
     parsers = [
         ("szemrevetelezes-mintacsomag.html", parse_internal_sample, 20),
@@ -230,15 +274,24 @@ def build(pack_dir):
         if len(got) != expected:
             raise SystemExit(f"{name}: parsed {len(got)} cards, want {expected}")
         cards.extend(got)
+    enrich(cards, manifest_dir)
     for i, c in enumerate(cards):
         c["card_id"] = f"card-{i:03d}"
     for c in cards:
         c["provenance_note"] = (
-            "N/A fields are source gaps: not recorded at pack "
-            "generation time, not zero values."
+            "N/A fields carry a reason code in provenance_gaps "
+            "(missing_in_source / not_recorded_at_export / "
+            "schema_gap); they are not zero values. event_date is "
+            "the manifest calendar date, not a GPS time."
         )
     index = {
-        "schema_version": 1,
+        "schema_version": 2,
+        "atlas_version": ATLAS_VERSION,
+        "atlas_commit": ATLAS_COMMIT,
+        "ci_status": CI_STATUS,
+        "rebuild_cli": "python3 web/build_atlas.py PACK_DIR [TRAINING_DIR]",
+        "validate_cli": "python3 web/validate_atlas.py",
+        "checksum_file": "web/SHA256SUMS",
         "release_tag": RELEASE_TAG,
         "commit_sha": COMMIT_SHA,
         "source_manifest_digest": ARCHIVE_ZIP_SHA256,
@@ -246,8 +299,12 @@ def build(pack_dir):
         "model_id": MODEL,
         "q_value": NA,
         "card_sha256": NA,
-        "provenance_gaps": ["gps_time", "frequency_scale", "licence",
-                            "q_value"],
+        "provenance_gaps": {
+            "gps_time": "missing_in_source",
+            "q_value": "missing_in_source",
+            "frequency_scale": "not_recorded_at_export",
+            "licence": "missing_in_source",
+        },
         "slices": SLICES,
         "summary_slices": SUMMARY_SLICES,
         "card_count": len(cards),
@@ -272,7 +329,8 @@ def render_html(index, cards):
     )
     stamp = (
         f"Release: {RELEASE_TAG} | Source commit: {COMMIT_SHA} | "
-        f"Model: {MODEL} | Archive SHA-256: {ARCHIVE_ZIP_SHA256}"
+        f"Model: {MODEL} | Archive SHA-256: {ARCHIVE_ZIP_SHA256} | "
+        f"Atlas: {ATLAS_VERSION} at {ATLAS_COMMIT}"
     )
     return template.replace("__VERSION_STAMP__", html.escape(stamp)).replace(
         "__ATLAS_DATA__", data.replace("</", "<\\/")
@@ -280,9 +338,11 @@ def render_html(index, cards):
 
 
 def main(argv):
-    if len(argv) != 2:
+    if len(argv) not in (2, 3):
         raise SystemExit(__doc__)
-    index, cards = build(argv[1])
+    manifest_dir = argv[2] if len(argv) == 3 else (
+        Path(__file__).resolve().parent.parent / "training")
+    index, cards = build(argv[1], manifest_dir)
     here = Path(__file__).parent
     (here / "gallery-index.json").write_text(
         json.dumps(index, ensure_ascii=False, indent=1) + "\n",
@@ -291,11 +351,14 @@ def main(argv):
     (here / "index.html").write_text(render_html(index, cards), encoding="utf-8")
     import csv, io
     buf = io.StringIO()
-    fields = [k for k in index["cards"][0] if k != "provenance_gaps"]
+    fields = [k for k in index["cards"][0] if k != "provenance_gaps"] + ["provenance_gap_codes"]
     w = csv.DictWriter(buf, fieldnames=fields, extrasaction="ignore")
     w.writeheader()
     for c in index["cards"]:
-        w.writerow(c)
+        row = dict(c)
+        row["provenance_gap_codes"] = ";".join(
+            f"{k}={v}" for k, v in sorted(c["provenance_gaps"].items()))
+        w.writerow(row)
     (here / "gallery-index.csv").write_text(buf.getvalue(), encoding="utf-8")
     bib = (
         "@misc{ggwb_cartographer_archive_2026_12_27,\n"
@@ -306,6 +369,18 @@ def main(argv):
         "  year = {2026}\n}\n"
     )
     (here / "CITATION.bib").write_text(bib, encoding="utf-8")
+    with open(here / "gallery-manifest.jsonl", "w", encoding="utf-8") as fh:
+        for c in index["cards"]:
+            fh.write(json.dumps(c, ensure_ascii=False, sort_keys=True) + "\n")
+    sums = []
+    for name in ("gallery-index.json", "gallery-index.csv",
+                 "gallery-manifest.jsonl", "CITATION.bib",
+                 "card-schema.json", "index.html"):
+        sums.append(f"{hashlib.sha256((here / name).read_bytes()).hexdigest()}"
+                    f"  web/{name}")
+    for c in index["cards"]:
+        sums.append(f"{c['card_sha256']}  card:{c['card_id']}:{c['event_id']}")
+    (here / "SHA256SUMS").write_text("\n".join(sums) + "\n", encoding="utf-8")
     digest = hashlib.sha256(
         (here / "gallery-index.json").read_bytes()
     ).hexdigest()
