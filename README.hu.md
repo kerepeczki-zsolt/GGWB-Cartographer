@@ -33,7 +33,7 @@ a pipa 41 maradt. **Ez nem modelljavulás**, csak őszinte könyvelés.
 git clone https://github.com/kerepeczki-zsolt/GGWB-Cartographer.git
 cd GGWB-Cartographer
 python -m pip install -r requirements.txt
-python -m pytest -q          # 30 automatikus teszt, csak szintetikus adat
+python -m pytest -q          # 36 automatikus teszt
 python examples/quickstart.py
 ```
 
@@ -46,7 +46,7 @@ Opcionális csomagok: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
 |---|---|
 | Jelfeldolgozó mag (`ggwb/`): spektrogram-paraméterek, diagnosztika, ismeretlen-elutasítási mutatók, nyilvános adatkapcsolatok | A helyi HU/EN webes felület (nincs kész; Frame-olvasás nem igazolt, Q-nézet közelítő) |
 | Tanított fő CNN-súlyok (`models/`, base64 szöveg SHA-256 jegyzékkel és visszaállító szkripttel) és a tanítási folyamat (`training/`: építők, protokollok, szivárgás-ellenőrzések, tanító/kiértékelő kód, naplók, teszteredmények) — lásd [docs/MODEL.hu.md](docs/MODEL.hu.md) | A hat fő súlyon túli specialista/kísérleti magmodellek |
-| 30 automatikus teszt (`tests/test_*.py`), CI Python 3.11/3.12 alatt | Élő LIGO-kapcsolódás vagy sztochasztikus háttér keresése |
+| 36 automatikus teszt (`tests/test_*.py`), CI Python 3.11/3.12 alatt | Élő LIGO-kapcsolódás vagy sztochasztikus háttér keresése |
 | Teljes állástáblázatok, módszertan, fejlesztési napló kudarcokkal | Az 5,5 GB-os tanítóarchívum (igazolhatóan linkelve: [DATA.hu.md](DATA.hu.md)) |
 | Adatjegyzék SHA-256 ellenőrző számokkal (`data/`) | Élő LIGO-kapcsolódás vagy sztochasztikus háttér keresése |
 
@@ -259,7 +259,7 @@ kori, időben nem találkoznak. Ez forráshiány, nem a módszer cáfolata.
   leválasztva az osztályozóról; nem detektortudomány, nem számít
   bele az állapot-táblázatba, nem bizonyíték. Lásd
   [speculative/README.md](speculative/README.md).
-- `tests/test_*.py` — 30 automatikus teszt. Futtatás:
+- `tests/test_*.py` — 36 automatikus teszt. Futtatás:
   `pip install -r requirements.txt && python -m pytest -q`
   (a `pyproject.toml` csak a valódi tesztfájlokat futtatja; a régi
   kísérleti fájlok — `tests/blind_test.py`, `audits/`, `scripts/` —

@@ -34,7 +34,7 @@ honest bookkeeping.
 git clone https://github.com/kerepeczki-zsolt/GGWB-Cartographer.git
 cd GGWB-Cartographer
 python -m pip install -r requirements.txt
-python -m pytest -q          # 30 automated tests, synthetic data only
+python -m pytest -q          # 36 automated tests
 python examples/quickstart.py
 ```
 
@@ -47,7 +47,7 @@ Optional extras: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
 |---|---|
 | Signal-processing core (`ggwb/`): spectrogram parameters, diagnostics, unknown-rejection metrics, public-data clients | The local HU/EN web interface (unfinished; Frame reading unverified, Q view approximate) |
 | Trained main CNN weights (`models/`, base64 text with SHA-256 manifest and restore script) and the training pipeline (`training/`: builders, protocols, leakage checks, train/evaluate code, logs, test results) — see [docs/MODEL.md](docs/MODEL.md) | Specialist/experimental seed models beyond the six main weights |
-| 30 automated tests (`tests/test_*.py`), CI on Python 3.11/3.12 | Live LIGO connection or stochastic-background search |
+| 36 automated tests (`tests/test_*.py`), CI on Python 3.11/3.12 | Live LIGO connection or stochastic-background search |
 | Full status tables, methodology, development log with failures | The 5.5 GB training archive (linked verifiably in [DATA.md](DATA.md)) |
 | Data manifest with SHA-256 checksums (`data/`) | Any live LIGO connection or stochastic-background search |
 
@@ -256,7 +256,7 @@ refutation of the method.
   separated from the classifier; not detector science, not counted
   in the status tables, not evidence. See
   [speculative/README.md](speculative/README.md).
-- `tests/test_*.py` — 30 automated tests. Run:
+- `tests/test_*.py` — 36 automated tests. Run:
   `pip install -r requirements.txt && python -m pytest -q`
   (`pyproject.toml` runs only the real test files; legacy experimental
   files — `tests/blind_test.py`, `audits/`, `scripts/` — are historical

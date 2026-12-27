@@ -63,3 +63,14 @@ Open-set rejection 63.0%, high-confidence error 16.2% against the
 95% / at most 2% gate: unchanged, gate far from met, no level
 claimed. 41/63 remains internal bookkeeping; 0 proven subpopulations;
 no untouched blind-test material exists yet.
+
+## Commit splitting note (size limit)
+
+The three commits above (`fe61baa`, `8a74147`, `c71aa3a`) were split
+by stage because the first single bundled push was rejected with a
+413 (request too large) error: the three stage manifests together
+exceeded the upload request size limit. Four approval windows were
+used in total (one rejected attempt, three successful pushes). The
+split was a transport constraint, not a content change: each stage
+manifest is byte-identical to the hash-identified inventory, as the
+manifest-integrity test now verifies in CI.

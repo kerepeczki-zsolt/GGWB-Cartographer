@@ -8,6 +8,18 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- `tests/test_manifest_integrity.py`: CI test that the committed
+  o4-v8/o4-v9/o4-masodlagos manifests stay byte-identical to the
+  hash-identified inventory and that kept split overlaps recomputed
+  from the repository alone stay zero (36 tests total; stale test
+  counts corrected).
+- `audit_log/2026-12-27-manifest-ci-and-uncertain-sample.md` and a
+  45-event uncertain/error eye-check sample (all o4-v9 test and
+  secondary errors, lowest-confidence correct cases, and an
+  unseen-class measurement slice; 15/45 in the targeted sample, not
+  a blind test). Commit-splitting note added to the previous audit
+  entry (413 size limit, 3 commits, 4 approval windows).
+### Added
 - Stage manifests committed for o4-v8, o4-v9 and o4-masodlagos
   (`dataset_manifest.json`, `cache_meta.json`, byte-identical to the
   hash-identified inventory), so kept-overlap checks rerun from the

@@ -4,7 +4,7 @@
 
 ```bash
 python -m pip install -r requirements.txt
-python -m pytest -q   # pyproject.toml selects the 6 real test files (15 tests)
+python -m pytest -q   # pyproject.toml selects the real test files (36 tests)
 ```
 
 Environment: Python 3.11 or 3.12 (CI matrix), dependencies pinned by
