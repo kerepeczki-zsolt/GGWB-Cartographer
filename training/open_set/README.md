@@ -60,8 +60,11 @@ The code is now auditable, but the result is **not reproducible
 from this repository alone**: the input score material
 (`pontszam-anyag.json` / `pontszam-anyag.npz`) and the LOCO round
 material (`manifest.json`, `cache.uint8.npy`) are large generated
-artefacts that are not committed here. Until those inputs (or a
-regeneration path with hashes) are archived, 63.0% / 16.2% is a
+artefacts that are not committed here. They are now inventoried
+with byte length, SHA-256 and schema version in
+`audit_log/2026-12-27-score-and-manifest-archive.json`, so a release
+archive built outside this repository can be verified by digest.
+Until that archive exists and is reachable, 63.0% / 16.2% is a
 recorded adaptive result with auditable code and definitions, not
 a repository-reproducible measurement. The four targeted rounds of
 2026-12-25 (narrower sibling guard, neighbour agreement, double

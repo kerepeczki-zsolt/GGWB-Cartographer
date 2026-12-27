@@ -8,6 +8,21 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- `audit_log/2026-12-27-score-and-manifest-archive.json`:
+  hash-identified inventory (byte length, SHA-256, schema version)
+  of the open-set score inputs behind 63.0% / 16.2% and of every
+  stage manifest, for a release archive built outside this
+  repository; `audit_log/2026-12-27-manifest-cross-check.json`:
+  kept split overlaps recomputed from local manifests — o4-v8,
+  o4-v9 and o4-masodlagos kept overlap 0 (o4-v8 supersedes its
+  earlier `MISSING_SOURCE`), o3-v5 kept remains `MISSING_SOURCE`
+  because its exclusion list was never recorded.
+- Tensor shape/dtype and exact class-order verification in
+  `models/restore_models.py` via inert pickle-opcode stack
+  simulation (nothing unpickled or executed); expected shapes and
+  dtypes recorded in `models/manifest.json`. mean/std numeric
+  values remain unverified.
+- `audit_log/2026-12-27-archive-and-cross-check.md`.
 - `training/open_set/`: the actual 2026-12-20 open-set evaluation
   code, pre-registered protocol and result summary behind the
   63.0% / 83.1% / 16.2% adaptive result, with exact definitions.

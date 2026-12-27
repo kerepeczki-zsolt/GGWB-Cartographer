@@ -203,6 +203,9 @@ A kiértékelő kód és a definíciók a
 [`training/open_set/`](training/open_set/README.md) mappában vannak;
 a bemenő pontszám-anyag nincs ebben a tárolóban, ezért a számok
 ellenőrizhetők, de **a tárolóból önmagában nem reprodukálhatók**.
+A bemenetek ellenőrző összeggel azonosítva szerepelnek az
+[`audit_log/2026-12-27-score-and-manifest-archive.json`](audit_log/2026-12-27-score-and-manifest-archive.json)
+jegyzékben, a tárolón kívül készülő archívumhoz.
 
 2026-12-25-én négy célzott kör futott, **egyik sem lett átvéve**:
 | Kör | Elutasítás | Ismert felismerés | Magas bizalmú tévedés |

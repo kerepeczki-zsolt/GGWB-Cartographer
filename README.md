@@ -200,7 +200,10 @@ known recognition 83.1%, high-confidence error 16.2%**. The gate
 The evaluation code and definitions are in
 [`training/open_set/`](training/open_set/README.md); the input score
 material is not in this repository, so the numbers are auditable
-but **not reproducible from the repository alone** today.
+but **not reproducible from the repository alone** today. The inputs
+are hash-identified in
+[`audit_log/2026-12-27-score-and-manifest-archive.json`](audit_log/2026-12-27-score-and-manifest-archive.json)
+for a release archive built outside this repository.
 
 Four targeted rounds on 2026-12-25, **none adopted**:
 | Round | Rejection | Known recognition | High-confidence error |

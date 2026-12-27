@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-27",
+ "method": "kept split intersections recomputed from local dataset_manifest.json + cache_meta.json image_sha256 (all views) and gravityspy_id, after removing excluded_indices where recorded; missing exclusion list = MISSING_SOURCE, never 0",
+ "stages": {
+  "o3-v5": {
+   "events_total": 7070,
+   "split_sizes_raw": {
+    "train": 4948,
+    "validation": 1061,
+    "test": 1061
+   },
+   "raw_pairwise_overlaps": {
+    "test|train": {
+     "id_overlap": 0,
+     "hash_overlap": 276
+    },
+    "test|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 104
+    },
+    "train|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 324
+    }
+   },
+   "kept_status": "MISSING_SOURCE",
+   "kept_note": "excluded_indices not recorded for this stage (only excluded counts by split); kept overlap cannot be recomputed and is not claimed as 0",
+   "kept_pairwise_overlaps": null
+  },
+  "o4-v8": {
+   "events_total": 2494,
+   "split_sizes_raw": {
+    "train": 1749,
+    "validation": 374,
+    "test": 371
+   },
+   "raw_pairwise_overlaps": {
+    "test|train": {
+     "id_overlap": 0,
+     "hash_overlap": 4
+    },
+    "test|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "train|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 4
+    }
+   },
+   "kept_status": "RECOMPUTED",
+   "excluded_indices_n": 11,
+   "split_sizes_kept": {
+    "train": 1742,
+    "validation": 372,
+    "test": 369
+   },
+   "kept_pairwise_overlaps": {
+    "test|train": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "test|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "train|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    }
+   },
+   "test_vs_o3-v5_kept_union": "MISSING_SOURCE"
+  },
+  "o4-v9": {
+   "events_total": 2620,
+   "split_sizes_raw": {
+    "train": 1807,
+    "validation": 386,
+    "test": 384,
+    "secondary": 43
+   },
+   "raw_pairwise_overlaps": {
+    "secondary|test": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "secondary|train": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "secondary|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "test|train": {
+     "id_overlap": 0,
+     "hash_overlap": 4
+    },
+    "test|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "train|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 4
+    }
+   },
+   "kept_status": "RECOMPUTED",
+   "excluded_indices_n": 11,
+   "split_sizes_kept": {
+    "train": 1800,
+    "validation": 384,
+    "test": 382,
+    "secondary": 43
+   },
+   "kept_pairwise_overlaps": {
+    "secondary|test": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "secondary|train": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "secondary|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "test|train": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "test|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "train|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    }
+   },
+   "test_vs_o4-v8_kept_union": {
+    "id_overlap": 369,
+    "hash_overlap": 1476
+   }
+  },
+  "o4-masodlagos": {
+   "events_total": 2909,
+   "split_sizes_raw": {
+    "train": 1955,
+    "validation": 419,
+    "test": 417,
+    "secondary": 43,
+    "measurement": 75
+   },
+   "raw_pairwise_overlaps": {
+    "measurement|secondary": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "measurement|test": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "measurement|train": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "measurement|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "secondary|test": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "secondary|train": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "secondary|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "test|train": {
+     "id_overlap": 0,
+     "hash_overlap": 4
+    },
+    "test|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "train|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 8
+    }
+   },
+   "kept_status": "RECOMPUTED",
+   "excluded_indices_n": 13,
+   "split_sizes_kept": {
+    "train": 1947,
+    "validation": 416,
+    "test": 415,
+    "secondary": 43,
+    "measurement": 75
+   },
+   "kept_pairwise_overlaps": {
+    "measurement|secondary": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "measurement|test": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "measurement|train": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "measurement|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "secondary|test": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "secondary|train": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "secondary|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "test|train": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "test|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    },
+    "train|validation": {
+     "id_overlap": 0,
+     "hash_overlap": 0
+    }
+   }
+  }
+ }
+}

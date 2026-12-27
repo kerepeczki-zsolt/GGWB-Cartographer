@@ -1,0 +1,209 @@
+{
+ "archive_schema_version": "score-and-manifest-archive/1",
+ "date": "2026-12-27",
+ "purpose": "Hash-identified inventory of the open-set score inputs behind 63.0%/16.2% and of every training-stage manifest, so a release archive built outside this repository can be verified by SHA-256 digest and schema version.",
+ "storage": "Large artefacts are NOT committed here. The release archive is built outside the repository; an archived file is the inventoried file iff byte length and SHA-256 match this manifest.",
+ "reproducibility_status": "Inputs identified and hashed locally; until the release archive exists and is reachable, 63.0%/16.2% remains auditable but not reproducible from the repository alone.",
+ "items": [
+  {
+   "id": "open-set/score-input/pontszam-anyag.json",
+   "role": "score-input",
+   "stage": "open-set-2026-12-20",
+   "schema_version": "pontszam-anyag-json/1 (ids,label,role,unk_pool,rounds)",
+   "status": "PRESENT_LOCAL",
+   "bytes": 272814,
+   "sha256": "e94cf35a054544ed0d74923568b7afbb5e906e1f650540ec63f2b68297f08d81"
+  },
+  {
+   "id": "open-set/score-input/pontszam-anyag.npz",
+   "role": "score-input",
+   "stage": "open-set-2026-12-20",
+   "schema_version": "pontszam-anyag-npz/1 (arrays keyed as in evaluation code)",
+   "status": "PRESENT_LOCAL",
+   "bytes": 6334723,
+   "sha256": "36c18fd801144a0900c076aefce4c00a3c391c6d43352b3178173233fc48ff7a"
+  },
+  {
+   "id": "open-set/score-input/loco-manifest.json",
+   "role": "score-input",
+   "stage": "open-set-2026-12-20",
+   "schema_version": "loco-manifest/1 (list: gid,label,role,unk_pool,rank,filename)",
+   "status": "PRESENT_LOCAL",
+   "bytes": 235812,
+   "sha256": "f7b74a61476f3f10dd00269a874699ada4977005a2ef43df1b903b9fc812f44f",
+   "note": "event order verified identical to pontszam-anyag.json ids (1490)"
+  },
+  {
+   "id": "open-set/score-input/loco-cache.uint8.npy",
+   "role": "score-input",
+   "stage": "open-set-2026-12-20",
+   "schema_version": "loco-cache/1 (uint8 spectrogram cache, row order = loco-manifest)",
+   "status": "PRESENT_LOCAL",
+   "bytes": 763008,
+   "sha256": "ca5b6e43c719314140f647840bb505c96e0761c47ef14977ba801a003fdf16c8"
+  },
+  {
+   "id": "open-set/result/eredmeny.json",
+   "role": "result",
+   "stage": "open-set-2026-12-20",
+   "schema_version": "konformalis-eredmeny/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 116572,
+   "sha256": "bb1f834f10514aca149123b5fd8e167256b6a2fd6f6203e8b95d3786ee243655"
+  },
+  {
+   "id": "open-set/score-input/fizikai-alap.pkl",
+   "role": "score-input",
+   "stage": "open-set-2026-12-20",
+   "schema_version": "fizikai-alap-pickle/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 12400761,
+   "sha256": "48bcf2adb9f5d69d305adad26554560f775a969cf1ca5f47d24240ab536282ca",
+   "note": "upstream base-model artefact the score material was derived from; pickle, hash only, never loaded for this inventory"
+  },
+  {
+   "id": "stage/o3-v5/dataset_manifest.json",
+   "role": "stage-manifest",
+   "stage": "o3-v5",
+   "schema_version": "dataset-manifest/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 6869177,
+   "sha256": "52ce1c308d07d29375df1aac43e4d4d049dc845cb1f1bec9d84a4d8281ed3f0f"
+  },
+  {
+   "id": "stage/o3-v5/cache_meta.json",
+   "role": "stage-manifest",
+   "stage": "o3-v5",
+   "schema_version": "cache-meta/1 (image_sha256 per event, aligned by index)",
+   "status": "PRESENT_LOCAL",
+   "bytes": 7984343,
+   "sha256": "39b6b4bbe3218335e2a972e6dc523cb717954e6648e8a6083c32822e2bfc724e"
+  },
+  {
+   "id": "stage/o3-v5/leakage_checks.json",
+   "role": "stage-manifest",
+   "stage": "o3-v5",
+   "schema_version": "leakage-checks/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 327,
+   "sha256": "64d0dc950875d9347236684361eb8c5f8d01510f29072a5015cbaeb4907eb4e2"
+  },
+  {
+   "id": "stage/o3-v5/test-result.json",
+   "role": "result",
+   "stage": "o3-v5",
+   "schema_version": "test-result/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 29123,
+   "sha256": "e261ed7ae2cc7514bfee97a90b2a2aabb47bedac294eca40d4f698f4a1976053"
+  },
+  {
+   "id": "stage/o4-v8/dataset_manifest.json",
+   "role": "stage-manifest",
+   "stage": "o4-v8",
+   "schema_version": "dataset-manifest/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 1683835,
+   "sha256": "e73aa4ffd114bf98d3afc33a82629ec351ae658635e59f94a861292ccb4373be"
+  },
+  {
+   "id": "stage/o4-v8/cache_meta.json",
+   "role": "stage-manifest",
+   "stage": "o4-v8",
+   "schema_version": "cache-meta/1 (image_sha256 per event, aligned by index)",
+   "status": "PRESENT_LOCAL",
+   "bytes": 728040,
+   "sha256": "eb0bf8fbd706c6ca6bd55c2e3ddfd6ef6b8e698e99fb5ff1f49539b119b7a3f7"
+  },
+  {
+   "id": "stage/o4-v8/leakage_checks.json",
+   "role": "stage-manifest",
+   "stage": "o4-v8",
+   "schema_version": "leakage-checks/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 509,
+   "sha256": "370ee8a2aa09e2b8a7318ed5e52b0ce69e507dcba32b084e716f0470d9615b0f"
+  },
+  {
+   "id": "stage/o4-v8/test-result.json",
+   "role": "result",
+   "stage": "o4-v8",
+   "schema_version": "test-result/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 6799,
+   "sha256": "ddb1233f5cdf34dfcfbcab8da96b9197b372f4bb0a91143e3a3c218accb2f43c"
+  },
+  {
+   "id": "stage/o4-v9/dataset_manifest.json",
+   "role": "stage-manifest",
+   "stage": "o4-v9",
+   "schema_version": "dataset-manifest/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 1827552,
+   "sha256": "87b93ea1384ea3d8418dd1a5c169f19d482acdbc757b050c36d7d0548f9d973f"
+  },
+  {
+   "id": "stage/o4-v9/cache_meta.json",
+   "role": "stage-manifest",
+   "stage": "o4-v9",
+   "schema_version": "cache-meta/1 (image_sha256 per event, aligned by index)",
+   "status": "PRESENT_LOCAL",
+   "bytes": 764513,
+   "sha256": "debd7f829548c2b39cb4d99681625625e84d17fa22380fcf21306820950e47ae"
+  },
+  {
+   "id": "stage/o4-v9/leakage_checks.json",
+   "role": "stage-manifest",
+   "stage": "o4-v9",
+   "schema_version": "leakage-checks/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 1155,
+   "sha256": "797a1362ba5b8ce57367b4b0c37b6a8355acb66ece95291b790beeb9191a3c53"
+  },
+  {
+   "id": "stage/o4-v9/test-result.json",
+   "role": "result",
+   "stage": "o4-v9",
+   "schema_version": "test-result/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 18718,
+   "sha256": "1eecf97e02cc23538a2743ea03d95a3126ff6ab632dc77f74b93f2a8bd8e2089"
+  },
+  {
+   "id": "stage/o4-masodlagos/dataset_manifest.json",
+   "role": "stage-manifest",
+   "stage": "o4-masodlagos",
+   "schema_version": "dataset-manifest/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 1857838,
+   "sha256": "9eec59b92b2d97206604208bb52fabd5f9142c78c9a65565fb016e7debdefb0d"
+  },
+  {
+   "id": "stage/o4-masodlagos/cache_meta.json",
+   "role": "stage-manifest",
+   "stage": "o4-masodlagos",
+   "schema_version": "cache-meta/1 (image_sha256 per event, aligned by index)",
+   "status": "PRESENT_LOCAL",
+   "bytes": 796564,
+   "sha256": "7b9769f5d6948d8972117cda247f6d723736beff0f30124aa181cc036f7c20e6"
+  },
+  {
+   "id": "stage/o4-masodlagos/leakage_checks.json",
+   "role": "stage-manifest",
+   "stage": "o4-masodlagos",
+   "schema_version": "leakage-checks/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 561,
+   "sha256": "5384b327052edd6b5d643df164472583715c4cfcd46dde8e328fd4565b50ebdc"
+  },
+  {
+   "id": "stage/o4-masodlagos/test-result.json",
+   "role": "result",
+   "stage": "o4-masodlagos",
+   "schema_version": "test-result/1",
+   "status": "PRESENT_LOCAL",
+   "bytes": 36165,
+   "sha256": "a98cf719c0d5bbb647cecf3143375e31d670cd60e9a36aac110291474352d56a"
+  }
+ ]
+}
