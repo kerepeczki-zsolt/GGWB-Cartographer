@@ -202,10 +202,16 @@ mondhat. Irányadó legjobb eredmény helyi adaptív anyagon: **elutasítás
 A kiértékelő kód és a definíciók a
 [`training/open_set/`](training/open_set/README.md) mappában vannak;
 a bemenő pontszám-anyag nincs ebben a tárolóban, ezért a számok
-ellenőrizhetők, de **a tárolóból önmagában nem reprodukálhatók**.
-A bemenetek ellenőrző összeggel azonosítva szerepelnek az
+**a tárolóból önmagában nem reprodukálhatók**. A bemenetek
+ellenőrző összeggel azonosítva szerepelnek az
 [`audit_log/2026-12-27-score-and-manifest-archive.json`](audit_log/2026-12-27-score-and-manifest-archive.json)
-jegyzékben, a tárolón kívül készülő archívumhoz.
+jegyzékben, és közzé vannak téve a
+[pontszám- és manifest-archívum kiadásban](https://github.com/kerepeczki-zsolt/GGWB-Cartographer/releases/tag/archive-2026-12-27)
+(ZIP SHA-256:
+`34fb7ce68588621bf13b642bf84bfb723433a293b958dafa4b56551d9b810f30`),
+így külső bíráló is letöltheti és ellenőrizheti őket; lásd
+[`audit_log/2026-12-27-release-archive-published.md`](audit_log/2026-12-27-release-archive-published.md).
+Ez a közölt számok reprodukálhatósága, nem vakteszt.
 
 2026-12-25-én négy célzott kör futott, **egyik sem lett átvéve**:
 | Kör | Elutasítás | Ismert felismerés | Magas bizalmú tévedés |

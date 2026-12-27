@@ -8,6 +8,15 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- Score and manifest archive published as GitHub Release
+  `archive-2026-12-27`
+  (https://github.com/kerepeczki-zsolt/GGWB-Cartographer/releases/tag/archive-2026-12-27):
+  `ggwb-release-archive-2026-12-27.zip`, 24,174,122 bytes, SHA-256
+  `34fb7ce68588621bf13b642bf84bfb723433a293b958dafa4b56551d9b810f30`,
+  matching the hash-identified inventory. Recorded in
+  `audit_log/2026-12-27-release-archive-published.md`; README (EN/HU)
+  and `docs/REPRODUCIBILITY.md` updated. Reproducibility of the
+  reported 63.0% / 16.2% numbers, not a blind test.
 - `tests/test_manifest_integrity.py`: CI test that the committed
   o4-v8/o4-v9/o4-masodlagos manifests stay byte-identical to the
   hash-identified inventory and that kept split overlaps recomputed

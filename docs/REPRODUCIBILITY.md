@@ -19,6 +19,17 @@ Tests use synthetic signals only; no detector data, account, or network access i
   model weights are not yet released, so classifier results are
   reported with full protocol and numbers but are not yet end-to-end
   reproducible from this repository alone (see docs/ROADMAP.md).
+- The open-set score inputs and stage manifests behind the reported
+  63.0% unknown rejection / 16.2% high-confidence error are published
+  in the
+  [score and manifest archive release](https://github.com/kerepeczki-zsolt/GGWB-Cartographer/releases/tag/archive-2026-12-27)
+  (`ggwb-release-archive-2026-12-27.zip`, 24,174,122 bytes, SHA-256
+  `34fb7ce68588621bf13b642bf84bfb723433a293b958dafa4b56551d9b810f30`).
+  Verify the ZIP digest, then each file against
+  `audit_log/2026-12-27-score-and-manifest-archive.json`; see
+  `audit_log/2026-12-27-release-archive-published.md`. This makes the
+  reported numbers reproducible from their inputs; it is not a blind
+  test, and no untouched blind-test set exists yet.
 - Public inputs come from Gravity Spy / Zooniverse public collections and GWOSC public data, under their original terms.
 - Only certain labels are used for training. Expert-collection labels are verified; machine pseudo-labels are never treated as proven labels.
 - Deduplication and leakage checks (subject ID, URL, image hash) precede every measurement.

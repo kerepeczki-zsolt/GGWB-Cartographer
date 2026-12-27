@@ -199,11 +199,17 @@ known recognition 83.1%, high-confidence error 16.2%**. The gate
 (95% / 90% / at most 2%) is **far from met**; no level is claimed.
 The evaluation code and definitions are in
 [`training/open_set/`](training/open_set/README.md); the input score
-material is not in this repository, so the numbers are auditable
-but **not reproducible from the repository alone** today. The inputs
-are hash-identified in
+material is not in this repository tree, so the numbers are not
+reproducible from the repository tree alone. The inputs are
+hash-identified in
 [`audit_log/2026-12-27-score-and-manifest-archive.json`](audit_log/2026-12-27-score-and-manifest-archive.json)
-for a release archive built outside this repository.
+and published in the
+[score and manifest archive release](https://github.com/kerepeczki-zsolt/GGWB-Cartographer/releases/tag/archive-2026-12-27)
+(ZIP SHA-256
+`34fb7ce68588621bf13b642bf84bfb723433a293b958dafa4b56551d9b810f30`),
+so an external reviewer can download and verify them; see
+[`audit_log/2026-12-27-release-archive-published.md`](audit_log/2026-12-27-release-archive-published.md).
+This is reproducibility of the reported numbers, not a blind test.
 
 Four targeted rounds on 2026-12-25, **none adopted**:
 | Round | Rejection | Known recognition | High-confidence error |
