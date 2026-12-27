@@ -29,7 +29,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-ID_FIELDS = ("event_id", "id", "gps")
+ID_FIELDS = ("event_id", "id", "gps", "gravityspy_id")
 HASH_FIELDS = ("hash", "image_hash", "sha256")
 MISSING = "MISSING_SOURCE"
 

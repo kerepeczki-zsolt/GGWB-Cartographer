@@ -34,7 +34,7 @@ honest bookkeeping.
 git clone https://github.com/kerepeczki-zsolt/GGWB-Cartographer.git
 cd GGWB-Cartographer
 python -m pip install -r requirements.txt
-python -m pytest -q          # 27 automated tests, synthetic data only
+python -m pytest -q          # 30 automated tests, synthetic data only
 python examples/quickstart.py
 ```
 
@@ -47,7 +47,7 @@ Optional extras: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
 |---|---|
 | Signal-processing core (`ggwb/`): spectrogram parameters, diagnostics, unknown-rejection metrics, public-data clients | The local HU/EN web interface (unfinished; Frame reading unverified, Q view approximate) |
 | Trained main CNN weights (`models/`, base64 text with SHA-256 manifest and restore script) and the training pipeline (`training/`: builders, protocols, leakage checks, train/evaluate code, logs, test results) — see [docs/MODEL.md](docs/MODEL.md) | Specialist/experimental seed models beyond the six main weights |
-| 27 automated tests (`tests/test_*.py`), CI on Python 3.11/3.12 | Live LIGO connection or stochastic-background search |
+| 30 automated tests (`tests/test_*.py`), CI on Python 3.11/3.12 | Live LIGO connection or stochastic-background search |
 | Full status tables, methodology, development log with failures | The 5.5 GB training archive (linked verifiably in [DATA.md](DATA.md)) |
 | Data manifest with SHA-256 checksums (`data/`) | Any live LIGO connection or stochastic-background search |
 
@@ -197,6 +197,10 @@ A closed-set classifier can force an unknown signal into a known class.
 Best directing result on local adaptive material: **rejection 63.0%,
 known recognition 83.1%, high-confidence error 16.2%**. The gate
 (95% / 90% / at most 2%) is **far from met**; no level is claimed.
+The evaluation code and definitions are in
+[`training/open_set/`](training/open_set/README.md); the input score
+material is not in this repository, so the numbers are auditable
+but **not reproducible from the repository alone** today.
 
 Four targeted rounds on 2026-12-25, **none adopted**:
 | Round | Rejection | Known recognition | High-confidence error |
@@ -249,7 +253,7 @@ refutation of the method.
   separated from the classifier; not detector science, not counted
   in the status tables, not evidence. See
   [speculative/README.md](speculative/README.md).
-- `tests/test_*.py` — 27 automated tests. Run:
+- `tests/test_*.py` — 30 automated tests. Run:
   `pip install -r requirements.txt && python -m pytest -q`
   (`pyproject.toml` runs only the real test files; legacy experimental
   files — `tests/blind_test.py`, `audits/`, `scripts/` — are historical

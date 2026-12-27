@@ -7,6 +7,31 @@ with an `-experimental` suffix while the system is not finished.
 
 ## [Unreleased]
 
+### Added
+- `training/open_set/`: the actual 2026-12-20 open-set evaluation
+  code, pre-registered protocol and result summary behind the
+  63.0% / 83.1% / 16.2% adaptive result, with exact definitions.
+  The input score material is not in this repository, so the
+  numbers are auditable but not repository-reproducible today;
+  the front page says so next to the claim.
+- Checkpoint metadata verification in `models/restore_models.py`
+  (top-level/state_dict keys, classes, run/stage/seed/provenance
+  from `expected_metadata` in `models/manifest.json`, scanned
+  read-only without unpickling), with
+  `tests/test_restore_models.py`. Unrecorded fields (mean/std
+  values; o3-v5 run/stage/seed) are null and reported unverified.
+- `training/README.md`: mandatory per-stage event-manifest,
+  overlap-record and checkpoint-record rule.
+- `audit_log/2026-12-27-p2-open-set-and-metadata.md`.
+
+### Changed
+- `training/o4-v9/train_evaluate.py`: placeholder `sys.path.insert`
+  removed; kept ID/hash overlap between every pair of kept splits
+  is now recomputed from the manifest and hash cache before
+  training, exiting non-zero on any overlap or missing hash
+  source. Training logic and numbers unchanged.
+- Test count 27 to 30.
+
 ### Changed
 - Technosignature templates separated from the detector classifier:
   `ggwb/technosignature.py` moved to `speculative/technosignature.py`

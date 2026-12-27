@@ -36,7 +36,7 @@ of the current system.
 - `speculative/` — technosignature template thought experiment,
   separated from the classifier on 2026-12-27; speculative, not
   detector science, not evidence (see `speculative/README.md`).
-- `tests/test_*.py` — 27 automated tests, run in CI.
+- `tests/test_*.py` — 30 automated tests, run in CI.
 - `README.md` / `README.hu.md`, `DATA.md` / `DATA.hu.md`, `docs/` —
   current status, methodology, references and development log with
   honest numbers: 41/63 active classes passing, known recognition

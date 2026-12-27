@@ -1,0 +1,4002 @@
+{
+ "date": "2026-12-20",
+ "round": "ismeretlen-konformalis-2026-12-20",
+ "protocol": "protokoll.md",
+ "material": "LOCO 20 kor helyi anyag, adaptiv, erintetlen minta nincs",
+ "status": "kiserleti-gyenge, adaptiv, eloleptetes nincs; aktiv allas 41/63 pipa valtozatlan",
+ "method_question": "osztalyonkenti veges mintara korrigalt split-konformalis kuszob szeles G1 orrel",
+ "gate": {
+  "rejection_min": 0.95,
+  "known_recall_min": 0.9,
+  "high_conf_max": 0.02
+ },
+ "arms": {
+  "G0_empirical": {
+   "rejected": 567,
+   "n_unknown": 970,
+   "rejection": 0.5845,
+   "wilson95": [
+    0.5532,
+    0.6152
+   ],
+   "sibling_rejected": 369,
+   "sibling_n": 647,
+   "sibling_rejection": 0.5703,
+   "nonsibling_rejection": 0.613,
+   "known_recall": 0.8393,
+   "known_correct": 6857,
+   "n_known": 8170,
+   "test_known_acceptance": 0.9541,
+   "high_conf_accepted_unknown": 175,
+   "high_conf_rate": 0.1804,
+   "auroc_mean": 0.9102,
+   "gate_rejection95": false,
+   "gate_known_recall90": false,
+   "gate_high_conf2": false,
+   "high_conf_pairs": [
+    {
+     "held": "1400_Ripple",
+     "predicted": "Whistle",
+     "n": 22
+    },
+    {
+     "held": "Chirp",
+     "predicted": "Blip",
+     "n": 14
+    },
+    {
+     "held": "Light_Modulation",
+     "predicted": "Low_Frequency_Burst",
+     "n": 14
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "Scratchy",
+     "n": 13
+    },
+    {
+     "held": "1080_Line",
+     "predicted": "1400_Ripple",
+     "n": 10
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Scattered_Light",
+     "n": 10
+    },
+    {
+     "held": "Low_Frequency_Burst",
+     "predicted": "Light_Modulation",
+     "n": 7
+    },
+    {
+     "held": "Low_Frequency_Burst",
+     "predicted": "Low_Frequency_Line",
+     "n": 7
+    },
+    {
+     "held": "Whistle",
+     "predicted": "1400_Ripple",
+     "n": 6
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Koi_Fish",
+     "n": 5
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Repeating_Blips",
+     "n": 5
+    },
+    {
+     "held": "Koi_Fish",
+     "predicted": "Tomte",
+     "n": 5
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "Blip",
+     "n": 5
+    },
+    {
+     "held": "Scattered_Light",
+     "predicted": "Power_Line",
+     "n": 4
+    },
+    {
+     "held": "Scratchy",
+     "predicted": "No_Glitch",
+     "n": 4
+    },
+    {
+     "held": "Blip",
+     "predicted": "Repeating_Blips",
+     "n": 3
+    },
+    {
+     "held": "Light_Modulation",
+     "predicted": "Koi_Fish",
+     "n": 3
+    },
+    {
+     "held": "Low_Frequency_Line",
+     "predicted": "Helix",
+     "n": 3
+    },
+    {
+     "held": "Low_Frequency_Line",
+     "predicted": "Low_Frequency_Burst",
+     "n": 3
+    },
+    {
+     "held": "Paired_Doves",
+     "predicted": "No_Glitch",
+     "n": 3
+    },
+    {
+     "held": "1080_Line",
+     "predicted": "Whistle",
+     "n": 2
+    },
+    {
+     "held": "Koi_Fish",
+     "predicted": "Extremely_Loud",
+     "n": 2
+    },
+    {
+     "held": "Koi_Fish",
+     "predicted": "Repeating_Blips",
+     "n": 2
+    },
+    {
+     "held": "No_Glitch",
+     "predicted": "Paired_Doves",
+     "n": 2
+    },
+    {
+     "held": "Paired_Doves",
+     "predicted": "Tomte",
+     "n": 2
+    },
+    {
+     "held": "Scattered_Light",
+     "predicted": "Low_Frequency_Line",
+     "n": 2
+    },
+    {
+     "held": "Scratchy",
+     "predicted": "Repeating_Blips",
+     "n": 2
+    },
+    {
+     "held": "Scratchy",
+     "predicted": "Helix",
+     "n": 2
+    },
+    {
+     "held": "Tomte",
+     "predicted": "Blip",
+     "n": 2
+    },
+    {
+     "held": "Wandering_Line",
+     "predicted": "Repeating_Blips",
+     "n": 2
+    },
+    {
+     "held": "Wandering_Line",
+     "predicted": "Violin_Mode",
+     "n": 2
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Whistle",
+     "n": 1
+    },
+    {
+     "held": "Helix",
+     "predicted": "No_Glitch",
+     "n": 1
+    },
+    {
+     "held": "Helix",
+     "predicted": "Scratchy",
+     "n": 1
+    },
+    {
+     "held": "Light_Modulation",
+     "predicted": "Low_Frequency_Line",
+     "n": 1
+    },
+    {
+     "held": "No_Glitch",
+     "predicted": "Repeating_Blips",
+     "n": 1
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "Koi_Fish",
+     "n": 1
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "No_Glitch",
+     "n": 1
+    }
+   ]
+  },
+  "G1_empirical_control": {
+   "rejected": 611,
+   "n_unknown": 970,
+   "rejection": 0.6299,
+   "wilson95": [
+    0.5991,
+    0.6597
+   ],
+   "sibling_rejected": 402,
+   "sibling_n": 647,
+   "sibling_rejection": 0.6213,
+   "nonsibling_rejection": 0.6471,
+   "known_recall": 0.8313,
+   "known_correct": 6792,
+   "n_known": 8170,
+   "test_known_acceptance": 0.942,
+   "high_conf_accepted_unknown": 157,
+   "high_conf_rate": 0.1619,
+   "auroc_mean": 0.9102,
+   "gate_rejection95": false,
+   "gate_known_recall90": false,
+   "gate_high_conf2": false,
+   "high_conf_pairs": [
+    {
+     "held": "1400_Ripple",
+     "predicted": "Whistle",
+     "n": 20
+    },
+    {
+     "held": "Light_Modulation",
+     "predicted": "Low_Frequency_Burst",
+     "n": 14
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "Scratchy",
+     "n": 13
+    },
+    {
+     "held": "Chirp",
+     "predicted": "Blip",
+     "n": 11
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Scattered_Light",
+     "n": 10
+    },
+    {
+     "held": "Low_Frequency_Burst",
+     "predicted": "Light_Modulation",
+     "n": 7
+    },
+    {
+     "held": "Low_Frequency_Burst",
+     "predicted": "Low_Frequency_Line",
+     "n": 7
+    },
+    {
+     "held": "Whistle",
+     "predicted": "1400_Ripple",
+     "n": 6
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Koi_Fish",
+     "n": 5
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Repeating_Blips",
+     "n": 5
+    },
+    {
+     "held": "Koi_Fish",
+     "predicted": "Tomte",
+     "n": 5
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "Blip",
+     "n": 5
+    },
+    {
+     "held": "Scattered_Light",
+     "predicted": "Power_Line",
+     "n": 4
+    },
+    {
+     "held": "Scratchy",
+     "predicted": "No_Glitch",
+     "n": 4
+    },
+    {
+     "held": "Blip",
+     "predicted": "Repeating_Blips",
+     "n": 3
+    },
+    {
+     "held": "Low_Frequency_Line",
+     "predicted": "Helix",
+     "n": 3
+    },
+    {
+     "held": "Low_Frequency_Line",
+     "predicted": "Low_Frequency_Burst",
+     "n": 3
+    },
+    {
+     "held": "Paired_Doves",
+     "predicted": "No_Glitch",
+     "n": 3
+    },
+    {
+     "held": "1080_Line",
+     "predicted": "Whistle",
+     "n": 2
+    },
+    {
+     "held": "1080_Line",
+     "predicted": "1400_Ripple",
+     "n": 2
+    },
+    {
+     "held": "Koi_Fish",
+     "predicted": "Extremely_Loud",
+     "n": 2
+    },
+    {
+     "held": "Koi_Fish",
+     "predicted": "Repeating_Blips",
+     "n": 2
+    },
+    {
+     "held": "Light_Modulation",
+     "predicted": "Koi_Fish",
+     "n": 2
+    },
+    {
+     "held": "No_Glitch",
+     "predicted": "Paired_Doves",
+     "n": 2
+    },
+    {
+     "held": "Scratchy",
+     "predicted": "Repeating_Blips",
+     "n": 2
+    },
+    {
+     "held": "Scratchy",
+     "predicted": "Helix",
+     "n": 2
+    },
+    {
+     "held": "Tomte",
+     "predicted": "Blip",
+     "n": 2
+    },
+    {
+     "held": "Wandering_Line",
+     "predicted": "Violin_Mode",
+     "n": 2
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Whistle",
+     "n": 1
+    },
+    {
+     "held": "Helix",
+     "predicted": "No_Glitch",
+     "n": 1
+    },
+    {
+     "held": "Helix",
+     "predicted": "Scratchy",
+     "n": 1
+    },
+    {
+     "held": "Light_Modulation",
+     "predicted": "Low_Frequency_Line",
+     "n": 1
+    },
+    {
+     "held": "No_Glitch",
+     "predicted": "Repeating_Blips",
+     "n": 1
+    },
+    {
+     "held": "Paired_Doves",
+     "predicted": "Tomte",
+     "n": 1
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "Koi_Fish",
+     "n": 1
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "No_Glitch",
+     "n": 1
+    },
+    {
+     "held": "Wandering_Line",
+     "predicted": "Repeating_Blips",
+     "n": 1
+    }
+   ]
+  },
+  "G0_conformal_descriptive": {
+   "rejected": 572,
+   "n_unknown": 970,
+   "rejection": 0.5897,
+   "wilson95": [
+    0.5584,
+    0.6202
+   ],
+   "sibling_rejected": 370,
+   "sibling_n": 647,
+   "sibling_rejection": 0.5719,
+   "nonsibling_rejection": 0.6254,
+   "known_recall": 0.8383,
+   "known_correct": 6849,
+   "n_known": 8170,
+   "test_known_acceptance": 0.952,
+   "high_conf_accepted_unknown": 172,
+   "high_conf_rate": 0.1773,
+   "auroc_mean": 0.9102,
+   "gate_rejection95": false,
+   "gate_known_recall90": false,
+   "gate_high_conf2": false,
+   "high_conf_pairs": [
+    {
+     "held": "1400_Ripple",
+     "predicted": "Whistle",
+     "n": 22
+    },
+    {
+     "held": "Chirp",
+     "predicted": "Blip",
+     "n": 14
+    },
+    {
+     "held": "Light_Modulation",
+     "predicted": "Low_Frequency_Burst",
+     "n": 14
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "Scratchy",
+     "n": 13
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Scattered_Light",
+     "n": 10
+    },
+    {
+     "held": "1080_Line",
+     "predicted": "1400_Ripple",
+     "n": 8
+    },
+    {
+     "held": "Low_Frequency_Burst",
+     "predicted": "Light_Modulation",
+     "n": 7
+    },
+    {
+     "held": "Low_Frequency_Burst",
+     "predicted": "Low_Frequency_Line",
+     "n": 7
+    },
+    {
+     "held": "Whistle",
+     "predicted": "1400_Ripple",
+     "n": 6
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Koi_Fish",
+     "n": 5
+    },
+    {
+     "held": "Koi_Fish",
+     "predicted": "Tomte",
+     "n": 5
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "Blip",
+     "n": 5
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Repeating_Blips",
+     "n": 4
+    },
+    {
+     "held": "Scattered_Light",
+     "predicted": "Power_Line",
+     "n": 4
+    },
+    {
+     "held": "Scratchy",
+     "predicted": "No_Glitch",
+     "n": 4
+    },
+    {
+     "held": "Blip",
+     "predicted": "Repeating_Blips",
+     "n": 3
+    },
+    {
+     "held": "Light_Modulation",
+     "predicted": "Koi_Fish",
+     "n": 3
+    },
+    {
+     "held": "Low_Frequency_Line",
+     "predicted": "Helix",
+     "n": 3
+    },
+    {
+     "held": "Low_Frequency_Line",
+     "predicted": "Low_Frequency_Burst",
+     "n": 3
+    },
+    {
+     "held": "Paired_Doves",
+     "predicted": "No_Glitch",
+     "n": 3
+    },
+    {
+     "held": "1080_Line",
+     "predicted": "Whistle",
+     "n": 2
+    },
+    {
+     "held": "Koi_Fish",
+     "predicted": "Extremely_Loud",
+     "n": 2
+    },
+    {
+     "held": "Koi_Fish",
+     "predicted": "Repeating_Blips",
+     "n": 2
+    },
+    {
+     "held": "No_Glitch",
+     "predicted": "Paired_Doves",
+     "n": 2
+    },
+    {
+     "held": "Paired_Doves",
+     "predicted": "Tomte",
+     "n": 2
+    },
+    {
+     "held": "Scattered_Light",
+     "predicted": "Low_Frequency_Line",
+     "n": 2
+    },
+    {
+     "held": "Scratchy",
+     "predicted": "Repeating_Blips",
+     "n": 2
+    },
+    {
+     "held": "Scratchy",
+     "predicted": "Helix",
+     "n": 2
+    },
+    {
+     "held": "Tomte",
+     "predicted": "Blip",
+     "n": 2
+    },
+    {
+     "held": "Wandering_Line",
+     "predicted": "Repeating_Blips",
+     "n": 2
+    },
+    {
+     "held": "Wandering_Line",
+     "predicted": "Violin_Mode",
+     "n": 2
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Whistle",
+     "n": 1
+    },
+    {
+     "held": "Helix",
+     "predicted": "No_Glitch",
+     "n": 1
+    },
+    {
+     "held": "Helix",
+     "predicted": "Scratchy",
+     "n": 1
+    },
+    {
+     "held": "Light_Modulation",
+     "predicted": "Low_Frequency_Line",
+     "n": 1
+    },
+    {
+     "held": "No_Glitch",
+     "predicted": "Repeating_Blips",
+     "n": 1
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "Koi_Fish",
+     "n": 1
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "No_Glitch",
+     "n": 1
+    }
+   ]
+  },
+  "G1_conformal": {
+   "rejected": 610,
+   "n_unknown": 970,
+   "rejection": 0.6289,
+   "wilson95": [
+    0.598,
+    0.6587
+   ],
+   "sibling_rejected": 399,
+   "sibling_n": 647,
+   "sibling_rejection": 0.6167,
+   "nonsibling_rejection": 0.6533,
+   "known_recall": 0.8312,
+   "known_correct": 6791,
+   "n_known": 8170,
+   "test_known_acceptance": 0.9409,
+   "high_conf_accepted_unknown": 159,
+   "high_conf_rate": 0.1639,
+   "auroc_mean": 0.9102,
+   "gate_rejection95": false,
+   "gate_known_recall90": false,
+   "gate_high_conf2": false,
+   "high_conf_pairs": [
+    {
+     "held": "1400_Ripple",
+     "predicted": "Whistle",
+     "n": 22
+    },
+    {
+     "held": "Light_Modulation",
+     "predicted": "Low_Frequency_Burst",
+     "n": 14
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "Scratchy",
+     "n": 13
+    },
+    {
+     "held": "Chirp",
+     "predicted": "Blip",
+     "n": 11
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Scattered_Light",
+     "n": 10
+    },
+    {
+     "held": "Low_Frequency_Burst",
+     "predicted": "Light_Modulation",
+     "n": 7
+    },
+    {
+     "held": "Low_Frequency_Burst",
+     "predicted": "Low_Frequency_Line",
+     "n": 7
+    },
+    {
+     "held": "Whistle",
+     "predicted": "1400_Ripple",
+     "n": 6
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Koi_Fish",
+     "n": 5
+    },
+    {
+     "held": "Koi_Fish",
+     "predicted": "Tomte",
+     "n": 5
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "Blip",
+     "n": 5
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Repeating_Blips",
+     "n": 4
+    },
+    {
+     "held": "Scattered_Light",
+     "predicted": "Power_Line",
+     "n": 4
+    },
+    {
+     "held": "Scratchy",
+     "predicted": "No_Glitch",
+     "n": 4
+    },
+    {
+     "held": "Blip",
+     "predicted": "Repeating_Blips",
+     "n": 3
+    },
+    {
+     "held": "Low_Frequency_Line",
+     "predicted": "Helix",
+     "n": 3
+    },
+    {
+     "held": "Low_Frequency_Line",
+     "predicted": "Low_Frequency_Burst",
+     "n": 3
+    },
+    {
+     "held": "Paired_Doves",
+     "predicted": "No_Glitch",
+     "n": 3
+    },
+    {
+     "held": "1080_Line",
+     "predicted": "Whistle",
+     "n": 2
+    },
+    {
+     "held": "1080_Line",
+     "predicted": "1400_Ripple",
+     "n": 2
+    },
+    {
+     "held": "Koi_Fish",
+     "predicted": "Extremely_Loud",
+     "n": 2
+    },
+    {
+     "held": "Koi_Fish",
+     "predicted": "Repeating_Blips",
+     "n": 2
+    },
+    {
+     "held": "Light_Modulation",
+     "predicted": "Koi_Fish",
+     "n": 2
+    },
+    {
+     "held": "No_Glitch",
+     "predicted": "Paired_Doves",
+     "n": 2
+    },
+    {
+     "held": "Scratchy",
+     "predicted": "Repeating_Blips",
+     "n": 2
+    },
+    {
+     "held": "Scratchy",
+     "predicted": "Helix",
+     "n": 2
+    },
+    {
+     "held": "Tomte",
+     "predicted": "Blip",
+     "n": 2
+    },
+    {
+     "held": "Wandering_Line",
+     "predicted": "Repeating_Blips",
+     "n": 2
+    },
+    {
+     "held": "Wandering_Line",
+     "predicted": "Violin_Mode",
+     "n": 2
+    },
+    {
+     "held": "Extremely_Loud",
+     "predicted": "Whistle",
+     "n": 1
+    },
+    {
+     "held": "Helix",
+     "predicted": "No_Glitch",
+     "n": 1
+    },
+    {
+     "held": "Helix",
+     "predicted": "Scratchy",
+     "n": 1
+    },
+    {
+     "held": "Light_Modulation",
+     "predicted": "Low_Frequency_Line",
+     "n": 1
+    },
+    {
+     "held": "No_Glitch",
+     "predicted": "Repeating_Blips",
+     "n": 1
+    },
+    {
+     "held": "Paired_Doves",
+     "predicted": "Tomte",
+     "n": 1
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "Koi_Fish",
+     "n": 1
+    },
+    {
+     "held": "Repeating_Blips",
+     "predicted": "No_Glitch",
+     "n": 1
+    }
+   ]
+  }
+ },
+ "chosen": {
+  "empirical": {
+   "nominals": {
+    "1080_Line": 0.86,
+    "1400_Ripple": 0.86,
+    "Blip": 0.88,
+    "Chirp": 0.86,
+    "Extremely_Loud": 0.86,
+    "Helix": 0.86,
+    "Koi_Fish": 0.86,
+    "Light_Modulation": 0.86,
+    "Low_Frequency_Burst": 0.86,
+    "Low_Frequency_Line": 0.86,
+    "No_Glitch": 0.88,
+    "Paired_Doves": 0.86,
+    "Power_Line": 0.88,
+    "Repeating_Blips": 0.88,
+    "Scattered_Light": 0.86,
+    "Scratchy": 0.88,
+    "Tomte": 0.86,
+    "Violin_Mode": 0.86,
+    "Wandering_Line": 0.88,
+    "Whistle": 0.86
+   },
+   "delta": {
+    "1080_Line": 0.02,
+    "1400_Ripple": 0.02,
+    "Blip": 0.03,
+    "Chirp": 0.03,
+    "Extremely_Loud": 0.02,
+    "Helix": 0.02,
+    "Koi_Fish": 0.03,
+    "Light_Modulation": 0.03,
+    "Low_Frequency_Burst": 0.02,
+    "Low_Frequency_Line": 0.03,
+    "No_Glitch": 0.03,
+    "Paired_Doves": 0.02,
+    "Power_Line": 0.03,
+    "Repeating_Blips": 0.02,
+    "Scattered_Light": 0.03,
+    "Scratchy": 0.02,
+    "Tomte": 0.03,
+    "Violin_Mode": 0.03,
+    "Wandering_Line": 0.02,
+    "Whistle": 0.02
+   },
+   "delta_counts": {
+    "0.0": 0,
+    "0.01": 0,
+    "0.02": 10,
+    "0.03": 10
+   },
+   "risky_predicted": {
+    "1080_Line": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "1400_Ripple": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Blip": [
+     "1400_Ripple",
+     "Blip",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Chirp": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Extremely_Loud": [
+     "1400_Ripple",
+     "Blip",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "No_Glitch",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Helix": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Repeating_Blips",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Koi_Fish": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scratchy",
+     "Whistle"
+    ],
+    "Light_Modulation": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Line",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Low_Frequency_Burst": [
+     "1400_Ripple",
+     "Blip",
+     "Low_Frequency_Burst",
+     "Repeating_Blips",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Low_Frequency_Line": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "No_Glitch": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Paired_Doves": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Power_Line": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Repeating_Blips": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Power_Line",
+     "Repeating_Blips",
+     "Scattered_Light",
+     "Tomte",
+     "Whistle"
+    ],
+    "Scattered_Light": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Scratchy": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Tomte": [
+     "1400_Ripple",
+     "Blip",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Violin_Mode": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Wandering_Line": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Power_Line",
+     "Repeating_Blips",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Whistle": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ]
+   },
+   "risky_counts": {
+    "1080_Line": 11,
+    "1400_Ripple": 11,
+    "Blip": 9,
+    "Chirp": 10,
+    "Extremely_Loud": 9,
+    "Helix": 10,
+    "Koi_Fish": 9,
+    "Light_Modulation": 9,
+    "Low_Frequency_Burst": 8,
+    "Low_Frequency_Line": 10,
+    "No_Glitch": 10,
+    "Paired_Doves": 10,
+    "Power_Line": 9,
+    "Repeating_Blips": 11,
+    "Scattered_Light": 9,
+    "Scratchy": 10,
+    "Tomte": 9,
+    "Violin_Mode": 10,
+    "Wandering_Line": 11,
+    "Whistle": 11
+   },
+   "delta_inner": {
+    "1080_Line": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5913,
+      "inner_rejected": 544,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8362,
+      "inner_known_correct": 6493,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1815,
+      "inner_high_conf": 167,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6098,
+      "inner_rejected": 561,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8328,
+      "inner_known_correct": 6467,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1728,
+      "inner_high_conf": 159,
+      "rejection_gain_pp": 1.848,
+      "known_drop_pp": 0.335,
+      "high_conf_change_pp": -0.87,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.625,
+      "inner_rejected": 575,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8282,
+      "inner_known_correct": 6431,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1663,
+      "inner_high_conf": 153,
+      "rejection_gain_pp": 3.37,
+      "known_drop_pp": 0.798,
+      "high_conf_change_pp": -1.522,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6326,
+      "inner_rejected": 582,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8245,
+      "inner_known_correct": 6402,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1641,
+      "inner_high_conf": 151,
+      "rejection_gain_pp": 4.13,
+      "known_drop_pp": 1.172,
+      "high_conf_change_pp": -1.739,
+      "allowed": false
+     }
+    ],
+    "1400_Ripple": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.6033,
+      "inner_rejected": 555,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8335,
+      "inner_known_correct": 6472,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1696,
+      "inner_high_conf": 156,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6315,
+      "inner_rejected": 581,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8281,
+      "inner_known_correct": 6430,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1565,
+      "inner_high_conf": 144,
+      "rejection_gain_pp": 2.826,
+      "known_drop_pp": 0.541,
+      "high_conf_change_pp": -1.304,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6533,
+      "inner_rejected": 601,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8247,
+      "inner_known_correct": 6404,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1435,
+      "inner_high_conf": 132,
+      "rejection_gain_pp": 5.0,
+      "known_drop_pp": 0.876,
+      "high_conf_change_pp": -2.609,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6696,
+      "inner_rejected": 616,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8223,
+      "inner_known_correct": 6385,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.137,
+      "inner_high_conf": 126,
+      "rejection_gain_pp": 6.63,
+      "known_drop_pp": 1.12,
+      "high_conf_change_pp": -3.261,
+      "allowed": false
+     }
+    ],
+    "Blip": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5511,
+      "inner_rejected": 507,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.839,
+      "inner_known_correct": 6515,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.187,
+      "inner_high_conf": 172,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5674,
+      "inner_rejected": 522,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8368,
+      "inner_known_correct": 6498,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1793,
+      "inner_high_conf": 165,
+      "rejection_gain_pp": 1.63,
+      "known_drop_pp": 0.219,
+      "high_conf_change_pp": -0.761,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5761,
+      "inner_rejected": 530,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8345,
+      "inner_known_correct": 6480,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.175,
+      "inner_high_conf": 161,
+      "rejection_gain_pp": 2.5,
+      "known_drop_pp": 0.451,
+      "high_conf_change_pp": -1.196,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6022,
+      "inner_rejected": 554,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8323,
+      "inner_known_correct": 6463,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1609,
+      "inner_high_conf": 148,
+      "rejection_gain_pp": 5.109,
+      "known_drop_pp": 0.67,
+      "high_conf_change_pp": -2.609,
+      "allowed": true
+     }
+    ],
+    "Chirp": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5902,
+      "inner_rejected": 543,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.834,
+      "inner_known_correct": 6459,
+      "inner_n_known": 7745,
+      "inner_high_conf_rate": 0.1728,
+      "inner_high_conf": 159,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6174,
+      "inner_rejected": 568,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8323,
+      "inner_known_correct": 6446,
+      "inner_n_known": 7745,
+      "inner_high_conf_rate": 0.1565,
+      "inner_high_conf": 144,
+      "rejection_gain_pp": 2.717,
+      "known_drop_pp": 0.168,
+      "high_conf_change_pp": -1.63,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6348,
+      "inner_rejected": 584,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8283,
+      "inner_known_correct": 6415,
+      "inner_n_known": 7745,
+      "inner_high_conf_rate": 0.15,
+      "inner_high_conf": 138,
+      "rejection_gain_pp": 4.457,
+      "known_drop_pp": 0.568,
+      "high_conf_change_pp": -2.283,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6478,
+      "inner_rejected": 596,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8272,
+      "inner_known_correct": 6407,
+      "inner_n_known": 7745,
+      "inner_high_conf_rate": 0.1435,
+      "inner_high_conf": 132,
+      "rejection_gain_pp": 5.761,
+      "known_drop_pp": 0.671,
+      "high_conf_change_pp": -2.935,
+      "allowed": true
+     }
+    ],
+    "Extremely_Loud": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.612,
+      "inner_rejected": 563,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8393,
+      "inner_known_correct": 6517,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1598,
+      "inner_high_conf": 147,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6359,
+      "inner_rejected": 585,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8353,
+      "inner_known_correct": 6486,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1489,
+      "inner_high_conf": 137,
+      "rejection_gain_pp": 2.391,
+      "known_drop_pp": 0.399,
+      "high_conf_change_pp": -1.087,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6522,
+      "inner_rejected": 600,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8316,
+      "inner_known_correct": 6457,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1424,
+      "inner_high_conf": 131,
+      "rejection_gain_pp": 4.022,
+      "known_drop_pp": 0.773,
+      "high_conf_change_pp": -1.739,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.662,
+      "inner_rejected": 609,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8282,
+      "inner_known_correct": 6431,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.138,
+      "inner_high_conf": 127,
+      "rejection_gain_pp": 5.0,
+      "known_drop_pp": 1.108,
+      "high_conf_change_pp": -2.174,
+      "allowed": false
+     }
+    ],
+    "Helix": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5663,
+      "inner_rejected": 521,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8323,
+      "inner_known_correct": 6463,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.2,
+      "inner_high_conf": 184,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5793,
+      "inner_rejected": 533,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8292,
+      "inner_known_correct": 6439,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1946,
+      "inner_high_conf": 179,
+      "rejection_gain_pp": 1.304,
+      "known_drop_pp": 0.309,
+      "high_conf_change_pp": -0.543,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5967,
+      "inner_rejected": 549,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.825,
+      "inner_known_correct": 6406,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1826,
+      "inner_high_conf": 168,
+      "rejection_gain_pp": 3.043,
+      "known_drop_pp": 0.734,
+      "high_conf_change_pp": -1.739,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6022,
+      "inner_rejected": 554,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8222,
+      "inner_known_correct": 6384,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1826,
+      "inner_high_conf": 168,
+      "rejection_gain_pp": 3.587,
+      "known_drop_pp": 1.017,
+      "high_conf_change_pp": -1.739,
+      "allowed": false
+     }
+    ],
+    "Koi_Fish": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5511,
+      "inner_rejected": 507,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8344,
+      "inner_known_correct": 6479,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1902,
+      "inner_high_conf": 175,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.563,
+      "inner_rejected": 518,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8321,
+      "inner_known_correct": 6461,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1826,
+      "inner_high_conf": 168,
+      "rejection_gain_pp": 1.196,
+      "known_drop_pp": 0.232,
+      "high_conf_change_pp": -0.761,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5804,
+      "inner_rejected": 534,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8288,
+      "inner_known_correct": 6436,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.175,
+      "inner_high_conf": 161,
+      "rejection_gain_pp": 2.935,
+      "known_drop_pp": 0.554,
+      "high_conf_change_pp": -1.522,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.587,
+      "inner_rejected": 540,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8258,
+      "inner_known_correct": 6412,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1728,
+      "inner_high_conf": 159,
+      "rejection_gain_pp": 3.587,
+      "known_drop_pp": 0.863,
+      "high_conf_change_pp": -1.739,
+      "allowed": true
+     }
+    ],
+    "Light_Modulation": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5772,
+      "inner_rejected": 531,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8376,
+      "inner_known_correct": 6504,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1707,
+      "inner_high_conf": 157,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5989,
+      "inner_rejected": 551,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.834,
+      "inner_known_correct": 6476,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1641,
+      "inner_high_conf": 151,
+      "rejection_gain_pp": 2.174,
+      "known_drop_pp": 0.361,
+      "high_conf_change_pp": -0.652,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6065,
+      "inner_rejected": 558,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8322,
+      "inner_known_correct": 6462,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.162,
+      "inner_high_conf": 149,
+      "rejection_gain_pp": 2.935,
+      "known_drop_pp": 0.541,
+      "high_conf_change_pp": -0.87,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6109,
+      "inner_rejected": 562,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8312,
+      "inner_known_correct": 6454,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1609,
+      "inner_high_conf": 148,
+      "rejection_gain_pp": 3.37,
+      "known_drop_pp": 0.644,
+      "high_conf_change_pp": -0.978,
+      "allowed": true
+     }
+    ],
+    "Low_Frequency_Burst": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.6033,
+      "inner_rejected": 555,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8339,
+      "inner_known_correct": 6475,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.175,
+      "inner_high_conf": 161,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6217,
+      "inner_rejected": 572,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8304,
+      "inner_known_correct": 6448,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1652,
+      "inner_high_conf": 152,
+      "rejection_gain_pp": 1.848,
+      "known_drop_pp": 0.348,
+      "high_conf_change_pp": -0.978,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6424,
+      "inner_rejected": 591,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.827,
+      "inner_known_correct": 6422,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1533,
+      "inner_high_conf": 141,
+      "rejection_gain_pp": 3.913,
+      "known_drop_pp": 0.683,
+      "high_conf_change_pp": -2.174,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6522,
+      "inner_rejected": 600,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8238,
+      "inner_known_correct": 6397,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1489,
+      "inner_high_conf": 137,
+      "rejection_gain_pp": 4.891,
+      "known_drop_pp": 1.005,
+      "high_conf_change_pp": -2.609,
+      "allowed": false
+     }
+    ],
+    "Low_Frequency_Line": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5359,
+      "inner_rejected": 493,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8346,
+      "inner_known_correct": 6481,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.213,
+      "inner_high_conf": 196,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5467,
+      "inner_rejected": 503,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8322,
+      "inner_known_correct": 6462,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.2076,
+      "inner_high_conf": 191,
+      "rejection_gain_pp": 1.087,
+      "known_drop_pp": 0.245,
+      "high_conf_change_pp": -0.543,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5652,
+      "inner_rejected": 520,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8269,
+      "inner_known_correct": 6421,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1989,
+      "inner_high_conf": 183,
+      "rejection_gain_pp": 2.935,
+      "known_drop_pp": 0.773,
+      "high_conf_change_pp": -1.413,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.5761,
+      "inner_rejected": 530,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.826,
+      "inner_known_correct": 6414,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1935,
+      "inner_high_conf": 178,
+      "rejection_gain_pp": 4.022,
+      "known_drop_pp": 0.863,
+      "high_conf_change_pp": -1.957,
+      "allowed": true
+     }
+    ],
+    "No_Glitch": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5207,
+      "inner_rejected": 479,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8407,
+      "inner_known_correct": 6528,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.2196,
+      "inner_high_conf": 202,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5511,
+      "inner_rejected": 507,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8393,
+      "inner_known_correct": 6517,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.2076,
+      "inner_high_conf": 191,
+      "rejection_gain_pp": 3.043,
+      "known_drop_pp": 0.142,
+      "high_conf_change_pp": -1.196,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5728,
+      "inner_rejected": 527,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8377,
+      "inner_known_correct": 6505,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1924,
+      "inner_high_conf": 177,
+      "rejection_gain_pp": 5.217,
+      "known_drop_pp": 0.296,
+      "high_conf_change_pp": -2.717,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.5902,
+      "inner_rejected": 543,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8348,
+      "inner_known_correct": 6482,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1848,
+      "inner_high_conf": 170,
+      "rejection_gain_pp": 6.957,
+      "known_drop_pp": 0.592,
+      "high_conf_change_pp": -3.478,
+      "allowed": true
+     }
+    ],
+    "Paired_Doves": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5949,
+      "inner_rejected": 561,
+      "inner_n_unknown": 943,
+      "inner_known_recall": 0.8375,
+      "inner_known_correct": 6482,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.1792,
+      "inner_high_conf": 169,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6182,
+      "inner_rejected": 583,
+      "inner_n_unknown": 943,
+      "inner_known_recall": 0.8329,
+      "inner_known_correct": 6447,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.1676,
+      "inner_high_conf": 158,
+      "rejection_gain_pp": 2.333,
+      "known_drop_pp": 0.452,
+      "high_conf_change_pp": -1.166,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6426,
+      "inner_rejected": 606,
+      "inner_n_unknown": 943,
+      "inner_known_recall": 0.8282,
+      "inner_known_correct": 6410,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.1591,
+      "inner_high_conf": 150,
+      "rejection_gain_pp": 4.772,
+      "known_drop_pp": 0.93,
+      "high_conf_change_pp": -2.015,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6522,
+      "inner_rejected": 615,
+      "inner_n_unknown": 943,
+      "inner_known_recall": 0.8253,
+      "inner_known_correct": 6388,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.1527,
+      "inner_high_conf": 144,
+      "rejection_gain_pp": 5.726,
+      "known_drop_pp": 1.214,
+      "high_conf_change_pp": -2.651,
+      "allowed": false
+     }
+    ],
+    "Power_Line": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5413,
+      "inner_rejected": 498,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8372,
+      "inner_known_correct": 6501,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.212,
+      "inner_high_conf": 195,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5576,
+      "inner_rejected": 513,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8349,
+      "inner_known_correct": 6483,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.2076,
+      "inner_high_conf": 191,
+      "rejection_gain_pp": 1.63,
+      "known_drop_pp": 0.232,
+      "high_conf_change_pp": -0.435,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5674,
+      "inner_rejected": 522,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8334,
+      "inner_known_correct": 6471,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.2043,
+      "inner_high_conf": 188,
+      "rejection_gain_pp": 2.609,
+      "known_drop_pp": 0.386,
+      "high_conf_change_pp": -0.761,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.5837,
+      "inner_rejected": 537,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8307,
+      "inner_known_correct": 6450,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1967,
+      "inner_high_conf": 181,
+      "rejection_gain_pp": 4.239,
+      "known_drop_pp": 0.657,
+      "high_conf_change_pp": -1.522,
+      "allowed": true
+     }
+    ],
+    "Repeating_Blips": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5141,
+      "inner_rejected": 473,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8359,
+      "inner_known_correct": 6491,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.2043,
+      "inner_high_conf": 188,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5304,
+      "inner_rejected": 488,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8325,
+      "inner_known_correct": 6464,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1989,
+      "inner_high_conf": 183,
+      "rejection_gain_pp": 1.63,
+      "known_drop_pp": 0.348,
+      "high_conf_change_pp": -0.543,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5446,
+      "inner_rejected": 501,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8294,
+      "inner_known_correct": 6440,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1957,
+      "inner_high_conf": 180,
+      "rejection_gain_pp": 3.043,
+      "known_drop_pp": 0.657,
+      "high_conf_change_pp": -0.87,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.563,
+      "inner_rejected": 518,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8255,
+      "inner_known_correct": 6410,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.188,
+      "inner_high_conf": 173,
+      "rejection_gain_pp": 4.891,
+      "known_drop_pp": 1.043,
+      "high_conf_change_pp": -1.63,
+      "allowed": false
+     }
+    ],
+    "Scattered_Light": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.562,
+      "inner_rejected": 517,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8357,
+      "inner_known_correct": 6489,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1848,
+      "inner_high_conf": 170,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5848,
+      "inner_rejected": 538,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8337,
+      "inner_known_correct": 6474,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1783,
+      "inner_high_conf": 164,
+      "rejection_gain_pp": 2.283,
+      "known_drop_pp": 0.193,
+      "high_conf_change_pp": -0.652,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6,
+      "inner_rejected": 552,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8291,
+      "inner_known_correct": 6438,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1717,
+      "inner_high_conf": 158,
+      "rejection_gain_pp": 3.804,
+      "known_drop_pp": 0.657,
+      "high_conf_change_pp": -1.304,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6087,
+      "inner_rejected": 560,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8274,
+      "inner_known_correct": 6425,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1674,
+      "inner_high_conf": 154,
+      "rejection_gain_pp": 4.674,
+      "known_drop_pp": 0.824,
+      "high_conf_change_pp": -1.739,
+      "allowed": true
+     }
+    ],
+    "Scratchy": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5761,
+      "inner_rejected": 530,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8428,
+      "inner_known_correct": 6544,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1815,
+      "inner_high_conf": 167,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6022,
+      "inner_rejected": 554,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8386,
+      "inner_known_correct": 6512,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1717,
+      "inner_high_conf": 158,
+      "rejection_gain_pp": 2.609,
+      "known_drop_pp": 0.412,
+      "high_conf_change_pp": -0.978,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6185,
+      "inner_rejected": 569,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8346,
+      "inner_known_correct": 6481,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1674,
+      "inner_high_conf": 154,
+      "rejection_gain_pp": 4.239,
+      "known_drop_pp": 0.811,
+      "high_conf_change_pp": -1.413,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6522,
+      "inner_rejected": 600,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8305,
+      "inner_known_correct": 6449,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1478,
+      "inner_high_conf": 136,
+      "rejection_gain_pp": 7.609,
+      "known_drop_pp": 1.223,
+      "high_conf_change_pp": -3.37,
+      "allowed": false
+     }
+    ],
+    "Tomte": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5728,
+      "inner_rejected": 527,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8366,
+      "inner_known_correct": 6496,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1946,
+      "inner_high_conf": 179,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5924,
+      "inner_rejected": 545,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8345,
+      "inner_known_correct": 6480,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1837,
+      "inner_high_conf": 169,
+      "rejection_gain_pp": 1.957,
+      "known_drop_pp": 0.206,
+      "high_conf_change_pp": -1.087,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6087,
+      "inner_rejected": 560,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8318,
+      "inner_known_correct": 6459,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1783,
+      "inner_high_conf": 164,
+      "rejection_gain_pp": 3.587,
+      "known_drop_pp": 0.476,
+      "high_conf_change_pp": -1.63,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6207,
+      "inner_rejected": 571,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8303,
+      "inner_known_correct": 6447,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1696,
+      "inner_high_conf": 156,
+      "rejection_gain_pp": 4.783,
+      "known_drop_pp": 0.631,
+      "high_conf_change_pp": -2.5,
+      "allowed": true
+     }
+    ],
+    "Violin_Mode": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5533,
+      "inner_rejected": 509,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8332,
+      "inner_known_correct": 6470,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1989,
+      "inner_high_conf": 183,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5804,
+      "inner_rejected": 534,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8304,
+      "inner_known_correct": 6448,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1804,
+      "inner_high_conf": 166,
+      "rejection_gain_pp": 2.717,
+      "known_drop_pp": 0.283,
+      "high_conf_change_pp": -1.848,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6022,
+      "inner_rejected": 554,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8273,
+      "inner_known_correct": 6424,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1707,
+      "inner_high_conf": 157,
+      "rejection_gain_pp": 4.891,
+      "known_drop_pp": 0.592,
+      "high_conf_change_pp": -2.826,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6174,
+      "inner_rejected": 568,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.825,
+      "inner_known_correct": 6406,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1598,
+      "inner_high_conf": 147,
+      "rejection_gain_pp": 6.413,
+      "known_drop_pp": 0.824,
+      "high_conf_change_pp": -3.913,
+      "allowed": true
+     }
+    ],
+    "Wandering_Line": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.52,
+      "inner_rejected": 482,
+      "inner_n_unknown": 927,
+      "inner_known_recall": 0.8424,
+      "inner_known_correct": 6520,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.205,
+      "inner_high_conf": 190,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5502,
+      "inner_rejected": 510,
+      "inner_n_unknown": 927,
+      "inner_known_recall": 0.8376,
+      "inner_known_correct": 6483,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.1942,
+      "inner_high_conf": 180,
+      "rejection_gain_pp": 3.02,
+      "known_drop_pp": 0.478,
+      "high_conf_change_pp": -1.079,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5545,
+      "inner_rejected": 514,
+      "inner_n_unknown": 927,
+      "inner_known_recall": 0.835,
+      "inner_known_correct": 6463,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.192,
+      "inner_high_conf": 178,
+      "rejection_gain_pp": 3.452,
+      "known_drop_pp": 0.736,
+      "high_conf_change_pp": -1.294,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.5685,
+      "inner_rejected": 527,
+      "inner_n_unknown": 927,
+      "inner_known_recall": 0.8319,
+      "inner_known_correct": 6439,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.1855,
+      "inner_high_conf": 172,
+      "rejection_gain_pp": 4.854,
+      "known_drop_pp": 1.047,
+      "high_conf_change_pp": -1.942,
+      "allowed": false
+     }
+    ],
+    "Whistle": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5609,
+      "inner_rejected": 516,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8358,
+      "inner_known_correct": 6490,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1902,
+      "inner_high_conf": 175,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5848,
+      "inner_rejected": 538,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8301,
+      "inner_known_correct": 6446,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1804,
+      "inner_high_conf": 166,
+      "rejection_gain_pp": 2.391,
+      "known_drop_pp": 0.567,
+      "high_conf_change_pp": -0.978,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6022,
+      "inner_rejected": 554,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8267,
+      "inner_known_correct": 6419,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1707,
+      "inner_high_conf": 157,
+      "rejection_gain_pp": 4.13,
+      "known_drop_pp": 0.914,
+      "high_conf_change_pp": -1.957,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6185,
+      "inner_rejected": 569,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8227,
+      "inner_known_correct": 6388,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1598,
+      "inner_high_conf": 147,
+      "rejection_gain_pp": 5.761,
+      "known_drop_pp": 1.314,
+      "high_conf_change_pp": -3.043,
+      "allowed": false
+     }
+    ]
+   }
+  },
+  "conformal": {
+   "nominals": {
+    "1080_Line": 0.86,
+    "1400_Ripple": 0.88,
+    "Blip": 0.88,
+    "Chirp": 0.86,
+    "Extremely_Loud": 0.86,
+    "Helix": 0.86,
+    "Koi_Fish": 0.86,
+    "Light_Modulation": 0.86,
+    "Low_Frequency_Burst": 0.86,
+    "Low_Frequency_Line": 0.86,
+    "No_Glitch": 0.88,
+    "Paired_Doves": 0.86,
+    "Power_Line": 0.88,
+    "Repeating_Blips": 0.88,
+    "Scattered_Light": 0.86,
+    "Scratchy": 0.88,
+    "Tomte": 0.86,
+    "Violin_Mode": 0.86,
+    "Wandering_Line": 0.88,
+    "Whistle": 0.86
+   },
+   "delta": {
+    "1080_Line": 0.02,
+    "1400_Ripple": 0.02,
+    "Blip": 0.03,
+    "Chirp": 0.03,
+    "Extremely_Loud": 0.02,
+    "Helix": 0.02,
+    "Koi_Fish": 0.03,
+    "Light_Modulation": 0.03,
+    "Low_Frequency_Burst": 0.02,
+    "Low_Frequency_Line": 0.03,
+    "No_Glitch": 0.03,
+    "Paired_Doves": 0.02,
+    "Power_Line": 0.03,
+    "Repeating_Blips": 0.02,
+    "Scattered_Light": 0.03,
+    "Scratchy": 0.02,
+    "Tomte": 0.03,
+    "Violin_Mode": 0.03,
+    "Wandering_Line": 0.03,
+    "Whistle": 0.02
+   },
+   "delta_counts": {
+    "0.0": 0,
+    "0.01": 0,
+    "0.02": 9,
+    "0.03": 11
+   },
+   "risky_predicted": {
+    "1080_Line": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "1400_Ripple": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Blip": [
+     "1400_Ripple",
+     "Blip",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Chirp": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Extremely_Loud": [
+     "1400_Ripple",
+     "Blip",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "No_Glitch",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Helix": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Repeating_Blips",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Koi_Fish": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scratchy",
+     "Whistle"
+    ],
+    "Light_Modulation": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Line",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Low_Frequency_Burst": [
+     "1400_Ripple",
+     "Blip",
+     "Low_Frequency_Burst",
+     "Repeating_Blips",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Low_Frequency_Line": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "No_Glitch": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Paired_Doves": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Power_Line": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Repeating_Blips": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Power_Line",
+     "Repeating_Blips",
+     "Scattered_Light",
+     "Tomte",
+     "Whistle"
+    ],
+    "Scattered_Light": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Scratchy": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Tomte": [
+     "1400_Ripple",
+     "Blip",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Violin_Mode": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Wandering_Line": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Power_Line",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ],
+    "Whistle": [
+     "1400_Ripple",
+     "Blip",
+     "Koi_Fish",
+     "Light_Modulation",
+     "Low_Frequency_Burst",
+     "Low_Frequency_Line",
+     "Repeating_Blips",
+     "Scattered_Light",
+     "Scratchy",
+     "Tomte",
+     "Whistle"
+    ]
+   },
+   "risky_counts": {
+    "1080_Line": 11,
+    "1400_Ripple": 11,
+    "Blip": 9,
+    "Chirp": 10,
+    "Extremely_Loud": 9,
+    "Helix": 10,
+    "Koi_Fish": 9,
+    "Light_Modulation": 9,
+    "Low_Frequency_Burst": 8,
+    "Low_Frequency_Line": 10,
+    "No_Glitch": 10,
+    "Paired_Doves": 10,
+    "Power_Line": 9,
+    "Repeating_Blips": 11,
+    "Scattered_Light": 9,
+    "Scratchy": 10,
+    "Tomte": 9,
+    "Violin_Mode": 10,
+    "Wandering_Line": 10,
+    "Whistle": 11
+   },
+   "delta_inner": {
+    "1080_Line": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.6033,
+      "inner_rejected": 555,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8346,
+      "inner_known_correct": 6481,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1793,
+      "inner_high_conf": 165,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6163,
+      "inner_rejected": 567,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8325,
+      "inner_known_correct": 6464,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1728,
+      "inner_high_conf": 159,
+      "rejection_gain_pp": 1.304,
+      "known_drop_pp": 0.219,
+      "high_conf_change_pp": -0.652,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6304,
+      "inner_rejected": 580,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8278,
+      "inner_known_correct": 6428,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1663,
+      "inner_high_conf": 153,
+      "rejection_gain_pp": 2.717,
+      "known_drop_pp": 0.683,
+      "high_conf_change_pp": -1.304,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6446,
+      "inner_rejected": 593,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8238,
+      "inner_known_correct": 6397,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1598,
+      "inner_high_conf": 147,
+      "rejection_gain_pp": 4.13,
+      "known_drop_pp": 1.082,
+      "high_conf_change_pp": -1.957,
+      "allowed": false
+     }
+    ],
+    "1400_Ripple": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5457,
+      "inner_rejected": 502,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8411,
+      "inner_known_correct": 6531,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1924,
+      "inner_high_conf": 177,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.562,
+      "inner_rejected": 517,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8388,
+      "inner_known_correct": 6513,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1848,
+      "inner_high_conf": 170,
+      "rejection_gain_pp": 1.63,
+      "known_drop_pp": 0.232,
+      "high_conf_change_pp": -0.761,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5924,
+      "inner_rejected": 545,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8344,
+      "inner_known_correct": 6479,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1717,
+      "inner_high_conf": 158,
+      "rejection_gain_pp": 4.674,
+      "known_drop_pp": 0.67,
+      "high_conf_change_pp": -2.065,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6141,
+      "inner_rejected": 565,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8303,
+      "inner_known_correct": 6447,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1598,
+      "inner_high_conf": 147,
+      "rejection_gain_pp": 6.848,
+      "known_drop_pp": 1.082,
+      "high_conf_change_pp": -3.261,
+      "allowed": false
+     }
+    ],
+    "Blip": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5598,
+      "inner_rejected": 515,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8377,
+      "inner_known_correct": 6505,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1826,
+      "inner_high_conf": 168,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5707,
+      "inner_rejected": 525,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8366,
+      "inner_known_correct": 6496,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1783,
+      "inner_high_conf": 164,
+      "rejection_gain_pp": 1.087,
+      "known_drop_pp": 0.116,
+      "high_conf_change_pp": -0.435,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.587,
+      "inner_rejected": 540,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8335,
+      "inner_known_correct": 6472,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1707,
+      "inner_high_conf": 157,
+      "rejection_gain_pp": 2.717,
+      "known_drop_pp": 0.425,
+      "high_conf_change_pp": -1.196,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6054,
+      "inner_rejected": 557,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8321,
+      "inner_known_correct": 6461,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1598,
+      "inner_high_conf": 147,
+      "rejection_gain_pp": 4.565,
+      "known_drop_pp": 0.567,
+      "high_conf_change_pp": -2.283,
+      "allowed": true
+     }
+    ],
+    "Chirp": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.6022,
+      "inner_rejected": 554,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8321,
+      "inner_known_correct": 6445,
+      "inner_n_known": 7745,
+      "inner_high_conf_rate": 0.1685,
+      "inner_high_conf": 155,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6207,
+      "inner_rejected": 571,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8309,
+      "inner_known_correct": 6435,
+      "inner_n_known": 7745,
+      "inner_high_conf_rate": 0.1565,
+      "inner_high_conf": 144,
+      "rejection_gain_pp": 1.848,
+      "known_drop_pp": 0.129,
+      "high_conf_change_pp": -1.196,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.638,
+      "inner_rejected": 587,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.827,
+      "inner_known_correct": 6405,
+      "inner_n_known": 7745,
+      "inner_high_conf_rate": 0.15,
+      "inner_high_conf": 138,
+      "rejection_gain_pp": 3.587,
+      "known_drop_pp": 0.516,
+      "high_conf_change_pp": -1.848,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6543,
+      "inner_rejected": 602,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8245,
+      "inner_known_correct": 6386,
+      "inner_n_known": 7745,
+      "inner_high_conf_rate": 0.1424,
+      "inner_high_conf": 131,
+      "rejection_gain_pp": 5.217,
+      "known_drop_pp": 0.762,
+      "high_conf_change_pp": -2.609,
+      "allowed": true
+     }
+    ],
+    "Extremely_Loud": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.6239,
+      "inner_rejected": 574,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8368,
+      "inner_known_correct": 6498,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1554,
+      "inner_high_conf": 143,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.637,
+      "inner_rejected": 586,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8337,
+      "inner_known_correct": 6474,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1489,
+      "inner_high_conf": 137,
+      "rejection_gain_pp": 1.304,
+      "known_drop_pp": 0.309,
+      "high_conf_change_pp": -0.652,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6533,
+      "inner_rejected": 601,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8301,
+      "inner_known_correct": 6446,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1424,
+      "inner_high_conf": 131,
+      "rejection_gain_pp": 2.935,
+      "known_drop_pp": 0.67,
+      "high_conf_change_pp": -1.304,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6652,
+      "inner_rejected": 612,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.826,
+      "inner_known_correct": 6414,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.138,
+      "inner_high_conf": 127,
+      "rejection_gain_pp": 4.13,
+      "known_drop_pp": 1.082,
+      "high_conf_change_pp": -1.739,
+      "allowed": false
+     }
+    ],
+    "Helix": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5739,
+      "inner_rejected": 528,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8316,
+      "inner_known_correct": 6457,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1989,
+      "inner_high_conf": 183,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5837,
+      "inner_rejected": 537,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8287,
+      "inner_known_correct": 6435,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1946,
+      "inner_high_conf": 179,
+      "rejection_gain_pp": 0.978,
+      "known_drop_pp": 0.283,
+      "high_conf_change_pp": -0.435,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6011,
+      "inner_rejected": 553,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8246,
+      "inner_known_correct": 6403,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1826,
+      "inner_high_conf": 168,
+      "rejection_gain_pp": 2.717,
+      "known_drop_pp": 0.695,
+      "high_conf_change_pp": -1.63,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6087,
+      "inner_rejected": 560,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8215,
+      "inner_known_correct": 6379,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1826,
+      "inner_high_conf": 168,
+      "rejection_gain_pp": 3.478,
+      "known_drop_pp": 1.005,
+      "high_conf_change_pp": -1.63,
+      "allowed": false
+     }
+    ],
+    "Koi_Fish": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5598,
+      "inner_rejected": 515,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.833,
+      "inner_known_correct": 6468,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1859,
+      "inner_high_conf": 171,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5685,
+      "inner_rejected": 523,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8316,
+      "inner_known_correct": 6457,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1804,
+      "inner_high_conf": 166,
+      "rejection_gain_pp": 0.87,
+      "known_drop_pp": 0.142,
+      "high_conf_change_pp": -0.543,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5859,
+      "inner_rejected": 539,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8283,
+      "inner_known_correct": 6432,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1728,
+      "inner_high_conf": 159,
+      "rejection_gain_pp": 2.609,
+      "known_drop_pp": 0.464,
+      "high_conf_change_pp": -1.304,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.5989,
+      "inner_rejected": 551,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8241,
+      "inner_known_correct": 6399,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1663,
+      "inner_high_conf": 153,
+      "rejection_gain_pp": 3.913,
+      "known_drop_pp": 0.889,
+      "high_conf_change_pp": -1.957,
+      "allowed": true
+     }
+    ],
+    "Light_Modulation": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.587,
+      "inner_rejected": 540,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.835,
+      "inner_known_correct": 6484,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1685,
+      "inner_high_conf": 155,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6011,
+      "inner_rejected": 553,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8325,
+      "inner_known_correct": 6464,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.163,
+      "inner_high_conf": 150,
+      "rejection_gain_pp": 1.413,
+      "known_drop_pp": 0.258,
+      "high_conf_change_pp": -0.543,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6087,
+      "inner_rejected": 560,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8307,
+      "inner_known_correct": 6450,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1609,
+      "inner_high_conf": 148,
+      "rejection_gain_pp": 2.174,
+      "known_drop_pp": 0.438,
+      "high_conf_change_pp": -0.761,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6163,
+      "inner_rejected": 567,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8279,
+      "inner_known_correct": 6429,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1587,
+      "inner_high_conf": 146,
+      "rejection_gain_pp": 2.935,
+      "known_drop_pp": 0.708,
+      "high_conf_change_pp": -0.978,
+      "allowed": true
+     }
+    ],
+    "Low_Frequency_Burst": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.6152,
+      "inner_rejected": 566,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8325,
+      "inner_known_correct": 6464,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1717,
+      "inner_high_conf": 158,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6283,
+      "inner_rejected": 578,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8296,
+      "inner_known_correct": 6442,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1641,
+      "inner_high_conf": 151,
+      "rejection_gain_pp": 1.304,
+      "known_drop_pp": 0.283,
+      "high_conf_change_pp": -0.761,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6489,
+      "inner_rejected": 597,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8263,
+      "inner_known_correct": 6416,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1522,
+      "inner_high_conf": 140,
+      "rejection_gain_pp": 3.37,
+      "known_drop_pp": 0.618,
+      "high_conf_change_pp": -1.957,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6587,
+      "inner_rejected": 606,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8212,
+      "inner_known_correct": 6377,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1478,
+      "inner_high_conf": 136,
+      "rejection_gain_pp": 4.348,
+      "known_drop_pp": 1.12,
+      "high_conf_change_pp": -2.391,
+      "allowed": false
+     }
+    ],
+    "Low_Frequency_Line": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5435,
+      "inner_rejected": 500,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8325,
+      "inner_known_correct": 6464,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.212,
+      "inner_high_conf": 195,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5522,
+      "inner_rejected": 508,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8313,
+      "inner_known_correct": 6455,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.2065,
+      "inner_high_conf": 190,
+      "rejection_gain_pp": 0.87,
+      "known_drop_pp": 0.116,
+      "high_conf_change_pp": -0.543,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5707,
+      "inner_rejected": 525,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8261,
+      "inner_known_correct": 6415,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1978,
+      "inner_high_conf": 182,
+      "rejection_gain_pp": 2.717,
+      "known_drop_pp": 0.631,
+      "high_conf_change_pp": -1.413,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.5913,
+      "inner_rejected": 544,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8245,
+      "inner_known_correct": 6402,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.187,
+      "inner_high_conf": 172,
+      "rejection_gain_pp": 4.783,
+      "known_drop_pp": 0.798,
+      "high_conf_change_pp": -2.5,
+      "allowed": true
+     }
+    ],
+    "No_Glitch": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5359,
+      "inner_rejected": 493,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8394,
+      "inner_known_correct": 6518,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.2141,
+      "inner_high_conf": 197,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5522,
+      "inner_rejected": 508,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8385,
+      "inner_known_correct": 6511,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.2076,
+      "inner_high_conf": 191,
+      "rejection_gain_pp": 1.63,
+      "known_drop_pp": 0.09,
+      "high_conf_change_pp": -0.652,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5815,
+      "inner_rejected": 535,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8361,
+      "inner_known_correct": 6492,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1891,
+      "inner_high_conf": 174,
+      "rejection_gain_pp": 4.565,
+      "known_drop_pp": 0.335,
+      "high_conf_change_pp": -2.5,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.5935,
+      "inner_rejected": 546,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8337,
+      "inner_known_correct": 6474,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1848,
+      "inner_high_conf": 170,
+      "rejection_gain_pp": 5.761,
+      "known_drop_pp": 0.567,
+      "high_conf_change_pp": -2.935,
+      "allowed": true
+     }
+    ],
+    "Paired_Doves": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.6002,
+      "inner_rejected": 566,
+      "inner_n_unknown": 943,
+      "inner_known_recall": 0.8349,
+      "inner_known_correct": 6462,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.1771,
+      "inner_high_conf": 167,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6182,
+      "inner_rejected": 583,
+      "inner_n_unknown": 943,
+      "inner_known_recall": 0.832,
+      "inner_known_correct": 6440,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.1676,
+      "inner_high_conf": 158,
+      "rejection_gain_pp": 1.803,
+      "known_drop_pp": 0.284,
+      "high_conf_change_pp": -0.954,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6426,
+      "inner_rejected": 606,
+      "inner_n_unknown": 943,
+      "inner_known_recall": 0.8273,
+      "inner_known_correct": 6403,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.1591,
+      "inner_high_conf": 150,
+      "rejection_gain_pp": 4.242,
+      "known_drop_pp": 0.762,
+      "high_conf_change_pp": -1.803,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6554,
+      "inner_rejected": 618,
+      "inner_n_unknown": 943,
+      "inner_known_recall": 0.8233,
+      "inner_known_correct": 6372,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.1495,
+      "inner_high_conf": 141,
+      "rejection_gain_pp": 5.514,
+      "known_drop_pp": 1.163,
+      "high_conf_change_pp": -2.757,
+      "allowed": false
+     }
+    ],
+    "Power_Line": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5533,
+      "inner_rejected": 509,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8362,
+      "inner_known_correct": 6493,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.2065,
+      "inner_high_conf": 190,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5663,
+      "inner_rejected": 521,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8341,
+      "inner_known_correct": 6477,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.2022,
+      "inner_high_conf": 186,
+      "rejection_gain_pp": 1.304,
+      "known_drop_pp": 0.206,
+      "high_conf_change_pp": -0.435,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5848,
+      "inner_rejected": 538,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8318,
+      "inner_known_correct": 6459,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1957,
+      "inner_high_conf": 180,
+      "rejection_gain_pp": 3.152,
+      "known_drop_pp": 0.438,
+      "high_conf_change_pp": -1.087,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.5935,
+      "inner_rejected": 546,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8299,
+      "inner_known_correct": 6444,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1913,
+      "inner_high_conf": 176,
+      "rejection_gain_pp": 4.022,
+      "known_drop_pp": 0.631,
+      "high_conf_change_pp": -1.522,
+      "allowed": true
+     }
+    ],
+    "Repeating_Blips": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5207,
+      "inner_rejected": 479,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.835,
+      "inner_known_correct": 6484,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.2022,
+      "inner_high_conf": 186,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5359,
+      "inner_rejected": 493,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8321,
+      "inner_known_correct": 6461,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1957,
+      "inner_high_conf": 180,
+      "rejection_gain_pp": 1.522,
+      "known_drop_pp": 0.296,
+      "high_conf_change_pp": -0.652,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5511,
+      "inner_rejected": 507,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8282,
+      "inner_known_correct": 6431,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1935,
+      "inner_high_conf": 178,
+      "rejection_gain_pp": 3.043,
+      "known_drop_pp": 0.683,
+      "high_conf_change_pp": -0.87,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.5674,
+      "inner_rejected": 522,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.825,
+      "inner_known_correct": 6406,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1859,
+      "inner_high_conf": 171,
+      "rejection_gain_pp": 4.674,
+      "known_drop_pp": 1.005,
+      "high_conf_change_pp": -1.63,
+      "allowed": false
+     }
+    ],
+    "Scattered_Light": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5728,
+      "inner_rejected": 527,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8346,
+      "inner_known_correct": 6481,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1815,
+      "inner_high_conf": 167,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.588,
+      "inner_rejected": 541,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.833,
+      "inner_known_correct": 6468,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1783,
+      "inner_high_conf": 164,
+      "rejection_gain_pp": 1.522,
+      "known_drop_pp": 0.167,
+      "high_conf_change_pp": -0.326,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6033,
+      "inner_rejected": 555,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8283,
+      "inner_known_correct": 6432,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1717,
+      "inner_high_conf": 158,
+      "rejection_gain_pp": 3.043,
+      "known_drop_pp": 0.631,
+      "high_conf_change_pp": -0.978,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.613,
+      "inner_rejected": 564,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8256,
+      "inner_known_correct": 6411,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1663,
+      "inner_high_conf": 153,
+      "rejection_gain_pp": 4.022,
+      "known_drop_pp": 0.901,
+      "high_conf_change_pp": -1.522,
+      "allowed": true
+     }
+    ],
+    "Scratchy": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5935,
+      "inner_rejected": 546,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8408,
+      "inner_known_correct": 6529,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1728,
+      "inner_high_conf": 159,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6087,
+      "inner_rejected": 560,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8381,
+      "inner_known_correct": 6508,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1685,
+      "inner_high_conf": 155,
+      "rejection_gain_pp": 1.522,
+      "known_drop_pp": 0.27,
+      "high_conf_change_pp": -0.435,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6359,
+      "inner_rejected": 585,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8327,
+      "inner_known_correct": 6466,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1587,
+      "inner_high_conf": 146,
+      "rejection_gain_pp": 4.239,
+      "known_drop_pp": 0.811,
+      "high_conf_change_pp": -1.413,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6587,
+      "inner_rejected": 606,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.83,
+      "inner_known_correct": 6445,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1446,
+      "inner_high_conf": 133,
+      "rejection_gain_pp": 6.522,
+      "known_drop_pp": 1.082,
+      "high_conf_change_pp": -2.826,
+      "allowed": false
+     }
+    ],
+    "Tomte": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5848,
+      "inner_rejected": 538,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8345,
+      "inner_known_correct": 6480,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1913,
+      "inner_high_conf": 176,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.6011,
+      "inner_rejected": 553,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.833,
+      "inner_known_correct": 6468,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1826,
+      "inner_high_conf": 168,
+      "rejection_gain_pp": 1.63,
+      "known_drop_pp": 0.155,
+      "high_conf_change_pp": -0.87,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6163,
+      "inner_rejected": 567,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8304,
+      "inner_known_correct": 6448,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1772,
+      "inner_high_conf": 163,
+      "rejection_gain_pp": 3.152,
+      "known_drop_pp": 0.412,
+      "high_conf_change_pp": -1.413,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6293,
+      "inner_rejected": 579,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8281,
+      "inner_known_correct": 6430,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1685,
+      "inner_high_conf": 155,
+      "rejection_gain_pp": 4.457,
+      "known_drop_pp": 0.644,
+      "high_conf_change_pp": -2.283,
+      "allowed": true
+     }
+    ],
+    "Violin_Mode": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5663,
+      "inner_rejected": 521,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8316,
+      "inner_known_correct": 6457,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1913,
+      "inner_high_conf": 176,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5859,
+      "inner_rejected": 539,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8296,
+      "inner_known_correct": 6442,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1783,
+      "inner_high_conf": 164,
+      "rejection_gain_pp": 1.957,
+      "known_drop_pp": 0.193,
+      "high_conf_change_pp": -1.304,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6065,
+      "inner_rejected": 558,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8268,
+      "inner_known_correct": 6420,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1685,
+      "inner_high_conf": 155,
+      "rejection_gain_pp": 4.022,
+      "known_drop_pp": 0.476,
+      "high_conf_change_pp": -2.283,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6293,
+      "inner_rejected": 579,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8234,
+      "inner_known_correct": 6394,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1554,
+      "inner_high_conf": 143,
+      "rejection_gain_pp": 6.304,
+      "known_drop_pp": 0.811,
+      "high_conf_change_pp": -3.587,
+      "allowed": true
+     }
+    ],
+    "Wandering_Line": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.5307,
+      "inner_rejected": 492,
+      "inner_n_unknown": 927,
+      "inner_known_recall": 0.8401,
+      "inner_known_correct": 6502,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.2006,
+      "inner_high_conf": 186,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.5491,
+      "inner_rejected": 509,
+      "inner_n_unknown": 927,
+      "inner_known_recall": 0.8373,
+      "inner_known_correct": 6481,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.1942,
+      "inner_high_conf": 180,
+      "rejection_gain_pp": 1.834,
+      "known_drop_pp": 0.271,
+      "high_conf_change_pp": -0.647,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.5588,
+      "inner_rejected": 518,
+      "inner_n_unknown": 927,
+      "inner_known_recall": 0.834,
+      "inner_known_correct": 6455,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.1888,
+      "inner_high_conf": 175,
+      "rejection_gain_pp": 2.805,
+      "known_drop_pp": 0.607,
+      "high_conf_change_pp": -1.187,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.5674,
+      "inner_rejected": 526,
+      "inner_n_unknown": 927,
+      "inner_known_recall": 0.8324,
+      "inner_known_correct": 6443,
+      "inner_n_known": 7740,
+      "inner_high_conf_rate": 0.1855,
+      "inner_high_conf": 172,
+      "rejection_gain_pp": 3.668,
+      "known_drop_pp": 0.762,
+      "high_conf_change_pp": -1.51,
+      "allowed": true
+     }
+    ],
+    "Whistle": [
+     {
+      "delta": 0.0,
+      "inner_rejection": 0.575,
+      "inner_rejected": 529,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8341,
+      "inner_known_correct": 6477,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1859,
+      "inner_high_conf": 171,
+      "rejection_gain_pp": 0.0,
+      "known_drop_pp": 0.0,
+      "high_conf_change_pp": 0.0,
+      "allowed": true
+     },
+     {
+      "delta": 0.01,
+      "inner_rejection": 0.588,
+      "inner_rejected": 541,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8297,
+      "inner_known_correct": 6443,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1793,
+      "inner_high_conf": 165,
+      "rejection_gain_pp": 1.304,
+      "known_drop_pp": 0.438,
+      "high_conf_change_pp": -0.652,
+      "allowed": true
+     },
+     {
+      "delta": 0.02,
+      "inner_rejection": 0.6054,
+      "inner_rejected": 557,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8263,
+      "inner_known_correct": 6416,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1696,
+      "inner_high_conf": 156,
+      "rejection_gain_pp": 3.043,
+      "known_drop_pp": 0.786,
+      "high_conf_change_pp": -1.63,
+      "allowed": true
+     },
+     {
+      "delta": 0.03,
+      "inner_rejection": 0.6293,
+      "inner_rejected": 579,
+      "inner_n_unknown": 920,
+      "inner_known_recall": 0.8212,
+      "inner_known_correct": 6377,
+      "inner_n_known": 7765,
+      "inner_high_conf_rate": 0.1554,
+      "inner_high_conf": 143,
+      "rejection_gain_pp": 5.435,
+      "known_drop_pp": 1.288,
+      "high_conf_change_pp": -3.043,
+      "allowed": false
+     }
+    ]
+   }
+  }
+ },
+ "hatasok_pp": {
+  "G1_conformal-G1_empirical_control": {
+   "rejection_pp": -0.1,
+   "known_recall_pp": -0.01,
+   "high_conf_pp": 0.2,
+   "sibling_rejection_pp": -0.46
+  }
+ },
+ "dontesi_szabaly": {
+  "teljesult": false,
+  "szabaly": "konformalis G1 - tapasztalati G1: elutasitas >=+1,0pp, ismert romlas <=0,5pp, magas bizalmu nem no"
+ },
+ "szivargas": {
+  "anyag_darabszam_checked": 1,
+  "manifest_azonosito_sorrend_checked": 1,
+  "manifest_cimke_egyezes_checked": 1,
+  "azonosito_kotes_json_checked": 60,
+  "ismert_cimke_nem_kihagyott_checked": 40,
+  "ismeretlen_cimke_kihagyott_checked": 20,
+  "fizikai_alap_tanito_kihagyott_nelkul_checked": 20,
+  "fizikai_alap_tanito_csak_train_checked": 20,
+  "meta_tanito_kor_kizaras_checked": 120,
+  "szigoru_kizaras_josolt_checked": 3800,
+  "inner_group_not_in_train_checked": 100,
+  "selection_uses_inner_rounds_only_checked": 4560,
+  "threshold_from_validation_only_checked": 19160
+ },
+ "szivargas_jogsertes_osszesen": 0
+}

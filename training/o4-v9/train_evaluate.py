@@ -5,8 +5,6 @@ kivalasztott modell; masik ket seed csak szorasra).
 Protokoll: protokoll-9-szakasz.md."""
 import json, os, sys, csv, collections, time, random, shutil
 import numpy as np
-sys.path.insert(0, '<local-path>'
-                   'trainingset/external-v4/pylibs')
 import torch, torch.nn as nn
 BASE = os.path.dirname(os.path.abspath(__file__))
 RESULT = os.path.join(BASE, 'test-result.json')
@@ -24,6 +22,38 @@ assert leak['kept_hash_overlap_stage7'] == 0
 assert leak['kept_duplicate_hashes'] == 0
 cache = np.load(os.path.join(BASE, 'cache.uint8.npy'), mmap_mode='r')
 keep = [i for i in range(len(events)) if i not in excluded]
+
+# Kept-overlap proof computed from the data itself (not only read from
+# leakage_checks.json): event-ID (gravityspy_id, which encodes the
+# GPS time) and image-hash intersections between every pair of kept
+# splits, secondary included. Any non-zero overlap, or a missing
+# hash source, stops the run before training.
+def _split_sets(indices, values):
+    out = {}
+    for i in indices:
+        out.setdefault(events[i]['split'], set()).update(values(i))
+    return out
+
+_id_sets = _split_sets(keep, lambda i: [str(events[i]['gravityspy_id'])])
+_meta_path = os.path.join(BASE, 'cache_meta.json')
+if not os.path.exists(_meta_path):
+    raise SystemExit('MISSING_SOURCE: cache_meta.json (image hashes) '
+                     'not found; kept hash overlap cannot be proven')
+_hashes = json.load(open(_meta_path))['image_sha256']
+_hash_sets = _split_sets(keep, lambda i: [h for h in (_hashes[i] or [])
+                                          if h])
+_splits = sorted(set(_id_sets) | set(_hash_sets))
+for _a in range(len(_splits)):
+    for _b in range(_a + 1, len(_splits)):
+        _sa, _sb = _splits[_a], _splits[_b]
+        _id_ov = len(_id_sets.get(_sa, set()) & _id_sets.get(_sb, set()))
+        _hash_ov = len(_hash_sets.get(_sa, set())
+                       & _hash_sets.get(_sb, set()))
+        print('kept overlap', _sa, _sb, 'id', _id_ov, 'hash', _hash_ov,
+              flush=True)
+        if _id_ov or _hash_ov:
+            raise SystemExit(f'LEAKAGE: kept overlap {_sa}/{_sb} '
+                             f'id={_id_ov} hash={_hash_ov}')
 
 class Block(nn.Module):
     def __init__(self, cin, cout, stride=1):
