@@ -8,6 +8,18 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- Experimental branch `exp/ablation-ood`: disputed-28 analysis
+  of the blind expert labelling (88/88 Power_Line expert labels,
+  model agreement 60/88; Scattered_Light 20, No_Glitch 8
+  disputes documented as a disputed zone, not proof of model
+  error), frozen per-detector calibration gate on a disjoint
+  split (prepared, not run: no qualifying disjoint material),
+  and 13-item retest status
+  (`audit_log/2026-12-27-disputed28-calibration-retest.md`,
+  `exp/disputed28-summary.json`). Published archive and
+  recorded numbers untouched.
+
+### Added
 - Experimental branch `exp/ablation-ood`: H1 Power_Line sample
   conditions and material search (no qualifying unused H1
   consensus material; 33 already used, 88 below threshold, 190

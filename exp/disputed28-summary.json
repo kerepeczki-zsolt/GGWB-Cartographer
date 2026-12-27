@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-27",
+  "band": "blind expert band 0.50-0.69 volunteer majority; not consensus ground truth",
+  "expert_labels": {
+    "Power_Line": 88,
+    "Scattered_Light": 0,
+    "No_Glitch": 0,
+    "other": 0,
+    "uncertain": 0,
+    "total": 88,
+    "detector": "H1",
+    "era": {
+      "O4a": 84,
+      "O4b": 4
+    }
+  },
+  "model_agreement": {
+    "agree_power_line": 60,
+    "total": 88,
+    "rate": 0.6818
+  },
+  "disputed": {
+    "total": 28,
+    "era": {
+      "O4a": 28,
+      "O4b": 0
+    },
+    "by_model_top1": {
+      "Scattered_Light": 20,
+      "No_Glitch": 8
+    },
+    "model_top1_prob_bands": {
+      "<0.50": 1,
+      "0.50-0.90": 10,
+      "0.90-0.99": 8,
+      ">=0.99": 9
+    },
+    "power_line_prob_bands": {
+      "<0.50": 28,
+      "0.50-0.90": 0,
+      "0.90-0.99": 0,
+      ">=0.99": 0
+    },
+    "high_confidence_top1_ge_0.90": 17,
+    "scattered_light": {
+      "n": 20,
+      "top1_bands": {
+        "<0.50": 0,
+        "0.50-0.90": 4,
+        "0.90-0.99": 7,
+        ">=0.99": 9
+      },
+      "power_line_prob_median": 0.0011,
+      "power_line_in_top3": 10
+    },
+    "no_glitch": {
+      "n": 8,
+      "top1_bands": {
+        "<0.50": 1,
+        "0.50-0.90": 6,
+        "0.90-0.99": 1,
+        ">=0.99": 0
+      },
+      "power_line_prob_median": 0.0714,
+      "power_line_in_top3": 8
+    },
+    "rows": [
+      {
+        "n": 4,
+        "gravityspy_id": "tr4YhUiyTk",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9945,
+        "power_line_prob": 0.0002
+      },
+      {
+        "n": 5,
+        "gravityspy_id": "0rEDyGiTpN",
+        "era": "O4a",
+        "model_top1": "No_Glitch",
+        "model_top1_prob": 0.8238,
+        "power_line_prob": 0.0898
+      },
+      {
+        "n": 7,
+        "gravityspy_id": "rCqD01xfpD",
+        "era": "O4a",
+        "model_top1": "No_Glitch",
+        "model_top1_prob": 0.5546,
+        "power_line_prob": 0.2134
+      },
+      {
+        "n": 8,
+        "gravityspy_id": "vRRjVKNyRF",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.8632,
+        "power_line_prob": 0.0433
+      },
+      {
+        "n": 18,
+        "gravityspy_id": "lL9SmHKX8t",
+        "era": "O4a",
+        "model_top1": "No_Glitch",
+        "model_top1_prob": 0.8259,
+        "power_line_prob": 0.0537
+      },
+      {
+        "n": 20,
+        "gravityspy_id": "bPlZDzx2Qs",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9933,
+        "power_line_prob": 0.0003
+      },
+      {
+        "n": 21,
+        "gravityspy_id": "zq6cBkB4uJ",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9863,
+        "power_line_prob": 0.0022
+      },
+      {
+        "n": 26,
+        "gravityspy_id": "MhqgOEoP7I",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.5205,
+        "power_line_prob": 0.0763
+      },
+      {
+        "n": 27,
+        "gravityspy_id": "sFmQzReJBr",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9735,
+        "power_line_prob": 0.0023
+      },
+      {
+        "n": 33,
+        "gravityspy_id": "ftkKYcf2T9",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9959,
+        "power_line_prob": 0.0002
+      },
+      {
+        "n": 36,
+        "gravityspy_id": "yNCRRQ5Vm8",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9975,
+        "power_line_prob": 0.0001
+      },
+      {
+        "n": 40,
+        "gravityspy_id": "2pgqJtTFfn",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.7809,
+        "power_line_prob": 0.0496
+      },
+      {
+        "n": 48,
+        "gravityspy_id": "yd1a8FsbA8",
+        "era": "O4a",
+        "model_top1": "No_Glitch",
+        "model_top1_prob": 0.2829,
+        "power_line_prob": 0.2048
+      },
+      {
+        "n": 51,
+        "gravityspy_id": "JLQAO18N2E",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9651,
+        "power_line_prob": 0.0051
+      },
+      {
+        "n": 52,
+        "gravityspy_id": "LGME7WeKKk",
+        "era": "O4a",
+        "model_top1": "No_Glitch",
+        "model_top1_prob": 0.8225,
+        "power_line_prob": 0.0211
+      },
+      {
+        "n": 61,
+        "gravityspy_id": "Vn6vCgabwI",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9934,
+        "power_line_prob": 0.0003
+      },
+      {
+        "n": 64,
+        "gravityspy_id": "fwYOahaw3v",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9296,
+        "power_line_prob": 0.0211
+      },
+      {
+        "n": 66,
+        "gravityspy_id": "UTZDiumQP6",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9309,
+        "power_line_prob": 0.0096
+      },
+      {
+        "n": 68,
+        "gravityspy_id": "EjFP7wCf9q",
+        "era": "O4a",
+        "model_top1": "No_Glitch",
+        "model_top1_prob": 0.9277,
+        "power_line_prob": 0.0143
+      },
+      {
+        "n": 71,
+        "gravityspy_id": "VwyTNuRsXu",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9926,
+        "power_line_prob": 0.0003
+      },
+      {
+        "n": 75,
+        "gravityspy_id": "UrAYRsrelw",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9897,
+        "power_line_prob": 0.0005
+      },
+      {
+        "n": 76,
+        "gravityspy_id": "j5dEGdeiN2",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.992,
+        "power_line_prob": 0.0003
+      },
+      {
+        "n": 79,
+        "gravityspy_id": "2TmKWAHkjV",
+        "era": "O4a",
+        "model_top1": "No_Glitch",
+        "model_top1_prob": 0.6426,
+        "power_line_prob": 0.0843
+      },
+      {
+        "n": 81,
+        "gravityspy_id": "cXrTebU6U9",
+        "era": "O4a",
+        "model_top1": "No_Glitch",
+        "model_top1_prob": 0.8723,
+        "power_line_prob": 0.0585
+      },
+      {
+        "n": 83,
+        "gravityspy_id": "ICdgTbF31q",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.8481,
+        "power_line_prob": 0.0041
+      },
+      {
+        "n": 86,
+        "gravityspy_id": "TVI7dKCNab",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9952,
+        "power_line_prob": 0.0005
+      },
+      {
+        "n": 87,
+        "gravityspy_id": "zXV4xvNlUK",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9959,
+        "power_line_prob": 0.0001
+      },
+      {
+        "n": 88,
+        "gravityspy_id": "QrzTT62Ay0",
+        "era": "O4a",
+        "model_top1": "Scattered_Light",
+        "model_top1_prob": 0.9761,
+        "power_line_prob": 0.0016
+      }
+    ]
+  },
+  "preprocessing_caveat": "sheet JPEG 420x315, training crop (120,70,680,545)@800x600 scaled by 0.525, resize 56x48 BILINEAR, 4 views x RGB = 12 channels; caveat: downscaled sheet images, not original 800x600",
+  "verdict": "Disputed zone, not proof of model error: degenerate 88/88 expert labels cannot measure discrimination; 70 Hz line and mixed noise cannot be separated reliably from the sheet image alone."
+}
