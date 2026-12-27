@@ -8,6 +8,17 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- Stage manifests committed for o4-v8, o4-v9 and o4-masodlagos
+  (`dataset_manifest.json`, `cache_meta.json`, byte-identical to the
+  hash-identified inventory), so kept-overlap checks rerun from the
+  repository alone; o3-v5 manifests remain in the release archive
+  package (size limit), kept overlap still `MISSING_SOURCE`.
+- `audit_log/2026-12-27-manifests-archive-sample.md`: release archive
+  package record (22 items, digest-verified, built locally, not
+  published) and a 20-event eye-check sample from the already-measured
+  o4-v9 test split (20/20 in sample; not a blind test, not a
+  performance measurement).
+### Added
 - `audit_log/2026-12-27-score-and-manifest-archive.json`:
   hash-identified inventory (byte length, SHA-256, schema version)
   of the open-set score inputs behind 63.0% / 16.2% and of every

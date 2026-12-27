@@ -50,3 +50,19 @@ Every saved checkpoint records, in `models/manifest.json` under
 run/stage/seed/provenance, and the mean/std normalisation values.
 Unrecorded fields are null and are reported as unverified by
 `models/restore_models.py`; they must not be presented as checked.
+
+## Committed manifests (2026-12-27)
+
+`dataset_manifest.json` and `cache_meta.json` are committed for
+o4-v8, o4-v9 and o4-masodlagos (byte-identical to the hash-identified
+inventory in `audit_log/2026-12-27-score-and-manifest-archive.json`),
+so their kept-overlap checks rerun from this repository alone:
+load the manifest events and `cache_meta.json` image hashes, drop the
+`excluded_indices` from `leakage_checks.json`, and intersect kept
+splits by `gravityspy_id` and image SHA-256 (see
+`training/audit_leakage.py` and
+`audit_log/2026-12-27-manifest-cross-check.json`). The o3-v5
+manifests exceed the per-file size limit and live in the release
+archive package instead (see
+`audit_log/2026-12-27-manifests-archive-sample.md`); o3-v5 kept
+overlap remains `MISSING_SOURCE`.
