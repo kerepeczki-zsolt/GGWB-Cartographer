@@ -8,6 +8,20 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- `tests/test_golden_inference.py` + `tests/golden_inference.json`:
+  golden-inference regression test (4 fixed spectrograms, top-1/
+  top-3/logit tolerance, verified restore, fixed seed); skips
+  honestly in CI without torch, passes locally with torch.
+- `audit_log/2026-12-27-golden-random-ablation-plan.md`: random
+  unfiltered calibration sample (40 events, seed 20261229, 39/40,
+  confidence distribution; already-measured material, not a blind
+  test), exact class-list consistency check (measurement 0/75 is
+  unseen-class open-set), and a controlled OOD-head ablation
+  protocol (planned, not run).
+- `docs/DISSERTATION_BLOCKS.md`: fixed reporting blocks —
+  measurement 0/75 under out-of-scope/unseen classes (open-set),
+  the 45-event pack as selected error and uncertainty gallery
+  (not representative).
 - Score and manifest archive published as GitHub Release
   `archive-2026-12-27`
   (https://github.com/kerepeczki-zsolt/GGWB-Cartographer/releases/tag/archive-2026-12-27):

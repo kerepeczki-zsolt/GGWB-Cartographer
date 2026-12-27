@@ -4,7 +4,10 @@
 
 ```bash
 python -m pip install -r requirements.txt
-python -m pytest -q   # pyproject.toml selects the real test files (36 tests)
+python -m pytest -q   # pyproject.toml selects the real test files
+                      # (37 tests; the golden-inference test skips
+                      # without torch, an optional extra, and runs
+                      # locally where torch is installed)
 ```
 
 Environment: Python 3.11 or 3.12 (CI matrix), dependencies pinned by

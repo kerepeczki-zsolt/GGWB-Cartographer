@@ -50,4 +50,5 @@ testpaths = [
     "tests/test_spectrogram.py",
     "tests/test_technosignature.py",
     "tests/test_unknown_rejection.py",
+    "tests/test_golden_inference.py",
 ]
