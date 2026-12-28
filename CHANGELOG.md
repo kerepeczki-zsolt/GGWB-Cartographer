@@ -8,6 +8,18 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- Experimental branch `exp/ablation-ood`: isolated 70 Hz line
+  experiment (fine-tuned copy, 24th class `70Hz_Line`, original
+  weights untouched) on the checked reference selection with
+  No_Glitch H1 O4 and Power_Line H1 O3 supplement. Blind 105:
+  99/105, 70Hz_Line 23/25, Power_Line L1 25/25; measurement
+  unseen-class slice still 0/75; disputed 88 agreement 59/88
+  (baseline 60/88 reproduced exactly). Not adopted
+  (`exp/experiment_70hz.py`, `exp/experiment-70hz-result.json`,
+  `audit_log/2026-12-27-experiment-70hz.md`). Published archive
+  and recorded numbers untouched.
+
+### Added
 - Experimental branch `exp/ablation-ood`: disputed-28 analysis
   of the blind expert labelling (88/88 Power_Line expert labels,
   model agreement 60/88; Scattered_Light 20, No_Glitch 8

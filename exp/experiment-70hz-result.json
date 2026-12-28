@@ -1,0 +1,367 @@
+{
+ "seed": 20261234,
+ "overlap": {
+  "ref_blind": 0,
+  "ref_measurement": 0,
+  "blind_measurement": 0
+ },
+ "reference_counts": {
+  "Power_Line": 40,
+  "70Hz_Line": 40,
+  "Scattered_Light": 30,
+  "No_Glitch": 30,
+  "Power_Line_H1_O3": 20
+ },
+ "blind_counts": {
+  "Power_Line": 25,
+  "70Hz_Line": 25,
+  "Scattered_Light": 20,
+  "No_Glitch": 20,
+  "Power_Line_H1_O3": 15
+ },
+ "baseline_o4v9": {
+  "blind105": {
+   "per_class": {
+    "70Hz_Line": {
+     "n": 25,
+     "correct": 0,
+     "pred_counts": {
+      "Power_Line": 22,
+      "No_Glitch": 3
+     }
+    },
+    "No_Glitch": {
+     "n": 20,
+     "correct": 20,
+     "pred_counts": {
+      "No_Glitch": 20
+     }
+    },
+    "Power_Line": {
+     "n": 25,
+     "correct": 21,
+     "pred_counts": {
+      "Power_Line": 21,
+      "Koi_Fish": 2,
+      "Extremely_Loud": 2
+     }
+    },
+    "Power_Line_H1_O3": {
+     "n": 15,
+     "correct": 15,
+     "pred_counts": {
+      "Power_Line": 15
+     }
+    },
+    "Scattered_Light": {
+     "n": 20,
+     "correct": 18,
+     "pred_counts": {
+      "Scattered_Light": 18,
+      "Power_Line": 2
+     }
+    }
+   },
+   "known_class_accuracy": 0.925,
+   "known_n": 80,
+   "overall_accuracy_counting_unseen_as_wrong": 0.7047619047619048
+  },
+  "measurement75": {
+   "true_labels": {
+    "1080Lines": 34,
+    "1400Ripples": 1,
+    "Air_Compressor": 11,
+    "Light_Modulation": 1,
+    "Scratchy": 18,
+    "Violin_Mode": 8,
+    "Wandering_Line": 2
+   },
+   "top1_in_true_label": 0,
+   "mean_max_prob": 0.8275777101516724,
+   "frac_max_prob_ge_0.90": 0.5333333333333333,
+   "frac_max_prob_lt_0.50": 0.10666666666666667,
+   "pred_counts": {
+    "No_Glitch": 38,
+    "Scattered_Light": 13,
+    "Repeating_Blips": 13,
+    "Power_Line": 3,
+    "Koi_Fish": 2,
+    "Extremely_Loud": 6
+   }
+  },
+  "disputed88": {
+   "agree_power_line": 60,
+   "n": 88,
+   "pred_counts": {
+    "Power_Line": 60,
+    "Scattered_Light": 20,
+    "No_Glitch": 8
+   },
+   "high_conf_ge_0.90_not_power_line": 17
+  }
+ },
+ "training": {
+  "epochs": 25,
+  "history": [
+   {
+    "epoch": 1,
+    "train_loss": 1.2052735924720763,
+    "reference_accuracy": 0.675
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.3055180966854095,
+    "reference_accuracy": 0.95625
+   },
+   {
+    "epoch": 11,
+    "train_loss": 0.13913143575191497,
+    "reference_accuracy": 0.98125
+   },
+   {
+    "epoch": 16,
+    "train_loss": 0.0920261099934578,
+    "reference_accuracy": 0.9875
+   },
+   {
+    "epoch": 21,
+    "train_loss": 0.06965621262788772,
+    "reference_accuracy": 1.0
+   },
+   {
+    "epoch": 25,
+    "train_loss": 0.06053785979747772,
+    "reference_accuracy": 1.0
+   }
+  ],
+  "note": "fine-tune copy, 24th class 70Hz_Line appended; original weights untouched"
+ },
+ "experiment": {
+  "blind105": {
+   "per_class": {
+    "70Hz_Line": {
+     "n": 25,
+     "correct": 23,
+     "pred_counts": {
+      "70Hz_Line": 23,
+      "No_Glitch": 1,
+      "Power_Line": 1
+     }
+    },
+    "No_Glitch": {
+     "n": 20,
+     "correct": 19,
+     "pred_counts": {
+      "No_Glitch": 19,
+      "70Hz_Line": 1
+     }
+    },
+    "Power_Line": {
+     "n": 25,
+     "correct": 25,
+     "pred_counts": {
+      "Power_Line": 25
+     }
+    },
+    "Power_Line_H1_O3": {
+     "n": 15,
+     "correct": 14,
+     "pred_counts": {
+      "70Hz_Line": 1,
+      "Power_Line": 14
+     }
+    },
+    "Scattered_Light": {
+     "n": 20,
+     "correct": 18,
+     "pred_counts": {
+      "Scattered_Light": 18,
+      "Power_Line": 2
+     }
+    }
+   },
+   "known_class_accuracy": 0.9428571428571428,
+   "known_n": 105,
+   "overall_accuracy_counting_unseen_as_wrong": 0.9428571428571428
+  },
+  "measurement75": {
+   "true_labels": {
+    "1080Lines": 34,
+    "1400Ripples": 1,
+    "Air_Compressor": 11,
+    "Light_Modulation": 1,
+    "Scratchy": 18,
+    "Violin_Mode": 8,
+    "Wandering_Line": 2
+   },
+   "top1_in_true_label": 0,
+   "mean_max_prob": 0.8430823087692261,
+   "frac_max_prob_ge_0.90": 0.49333333333333335,
+   "frac_max_prob_lt_0.50": 0.06666666666666667,
+   "pred_counts": {
+    "70Hz_Line": 22,
+    "No_Glitch": 26,
+    "Scattered_Light": 12,
+    "Power_Line": 15
+   }
+  },
+  "disputed88": {
+   "agree_power_line": 59,
+   "n": 88,
+   "pred_counts": {
+    "Power_Line": 59,
+    "Scattered_Light": 21,
+    "70Hz_Line": 5,
+    "No_Glitch": 3
+   },
+   "high_conf_ge_0.90_not_power_line": 23
+  }
+ },
+ "experiment_weights_sha256": "8c64045974609ac07b6e893446941baf0c80d384156ed5562c3c4243879b8419",
+ "experiment_weights_bytes": 998265,
+ "era_detector_q_table": {
+  "Power_Line": {
+   "reference": {
+    "n": 40,
+    "ifo": {
+     "L1": 40
+    },
+    "q": {
+     "45.25": 17,
+     "22.63": 16,
+     "11.31": 5,
+     "5.66": 2
+    }
+   },
+   "blind_test": {
+    "n": 25,
+    "ifo": {
+     "L1": 25
+    },
+    "q": {
+     "45.25": 14,
+     "22.63": 8,
+     "11.31": 3
+    }
+   }
+  },
+  "70Hz_Line": {
+   "reference": {
+    "n": 40,
+    "ifo": {
+     "L1": 32,
+     "H1": 8
+    },
+    "q": {
+     "22.63": 18,
+     "45.25": 22
+    }
+   },
+   "blind_test": {
+    "n": 25,
+    "ifo": {
+     "L1": 20,
+     "H1": 5
+    },
+    "q": {
+     "22.63": 7,
+     "45.25": 18
+    }
+   }
+  },
+  "Scattered_Light": {
+   "reference": {
+    "n": 30,
+    "ifo": {
+     "H1": 30
+    },
+    "q": {
+     "45.25": 27,
+     "22.63": 3
+    }
+   },
+   "blind_test": {
+    "n": 20,
+    "ifo": {
+     "H1": 20
+    },
+    "q": {
+     "45.25": 18,
+     "22.63": 2
+    }
+   }
+  },
+  "No_Glitch": {
+   "reference": {
+    "n": 30,
+    "ifo": {
+     "H1": 30
+    },
+    "q": {
+     "45.25": 1,
+     "22.63": 15,
+     "11.31": 8,
+     "5.66": 6
+    }
+   },
+   "blind_test": {
+    "n": 20,
+    "ifo": {
+     "H1": 20
+    },
+    "q": {
+     "5.66": 5,
+     "45.25": 2,
+     "11.31": 10,
+     "22.63": 3
+    }
+   }
+  },
+  "Power_Line_H1_O3": {
+   "reference": {
+    "n": 20,
+    "ifo": {
+     "H1": 20
+    },
+    "q": {
+     "45.25": 19,
+     "22.63": 1
+    }
+   },
+   "blind_test": {
+    "n": 15,
+    "ifo": {
+     "H1": 15
+    },
+    "q": {
+     "45.25": 15
+    }
+   }
+  }
+ },
+ "baseline_open_set_recorded": {
+  "unknown_rejection": 0.63,
+  "known_recognition": 0.831,
+  "high_confidence_error": 0.162,
+  "gate": {
+   "rejection": 0.95,
+   "recognition": 0.9,
+   "high_confidence_error_max": 0.02
+  },
+  "gate_met": false,
+  "note": "recorded directing numbers, not recomputed in this experiment; calibration thresholds not retuned"
+ },
+ "detector_era_bias": [
+  "Power_Line reference/blind all L1; Scattered_Light control all H1",
+  "Power_Line H1 supplement is O3 era, not O4 evidence",
+  "O4 H1 Power_Line disjoint consensus material = 0",
+  "No_Glitch control H1 O4a/ER15, no O4b in selection"
+ ],
+ "not_closable_from_image": [
+  "O4 H1 Power_Line = 0 disjoint consensus material",
+  "GPS time N/A with reason code missing_in_source (no public O4 GPS field)",
+  "60 Hz vs 70 Hz and mixed/overlapping line noise without auxiliary channels",
+  "frequency-window and whitening identity not proven from metadata"
+ ],
+ "verdict": "Line separation learned on the checked reference/blind material (70Hz_Line 23/25, Power_Line L1 25/25 on blind105), but disputed H1 O4 agreement did not improve (59/88 vs 60/88 baseline, high-confidence disagreement 23 vs 17) and measurement unseen-class behaviour remains 0/75 with 49.3% high-confidence forced labels. Not adopted; main model and published archive untouched."
+}
