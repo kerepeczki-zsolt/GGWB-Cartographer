@@ -8,6 +8,14 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- Experiment rejection and calibration status audit
+  (`audit_log/2026-12-28-experiment-rejection-calibration.md`):
+  the 70 Hz experiment stays rejected and unmerged, with the
+  detector/era-bias explanation for measurement 0/75 and the
+  disputed H1 zone; disjoint calibration marked N/A / not run
+  for lack of disjoint material, thresholds unchanged.
+
+### Added
 - Experimental branch `exp/ablation-ood`: isolated 70 Hz line
   experiment (fine-tuned copy, 24th class `70Hz_Line`, original
   weights untouched) on the checked reference selection with
