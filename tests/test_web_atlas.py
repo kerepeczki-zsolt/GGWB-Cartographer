@@ -116,3 +116,16 @@ def test_stop_banner_filters_classifier_comparison():
     pages = (ROOT / "web/PAGES_DECISION.md").read_text("utf-8")
     assert "Pages NOT enabled" in pages
     assert "CC BY-NC-ND 4.0" in pages and "CC BY 4.0" in pages
+
+
+def test_classifier_gates_locked_verified_export():
+    # blind-test locked slices are excluded from free labelling
+    assert "clLockedSlices" in HTML
+    assert "selected_gallery" in HTML and "measurement_open_set" in HTML
+    # new annotations default to unverified
+    assert "verified: false" in HTML
+    # annotation export carries GPS N/A reason code and manifest reference
+    for text in ("gps_time: c.gps_time", "gps_reason_code",
+                 "source_manifest_digest: c.source_manifest_digest",
+                 "release_tag: c.release_tag"):
+        assert text in HTML, text

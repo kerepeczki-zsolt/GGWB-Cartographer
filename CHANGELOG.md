@@ -7,6 +7,16 @@ with an `-experimental` suffix while the system is not finished.
 
 ## [Unreleased]
 
+### Fixed
+- Web atlas classifier gates: blind-test locked slices
+  (`selected_gallery`, `measurement_open_set`) are excluded from
+  free labelling in the instant classifier; annotation export now
+  carries `gps_time`, `gps_reason_code`,
+  `source_manifest_digest` and `release_tag` beside
+  `verified=false`. Pages decision sheet closed with preview-image
+  licence explicit N/A (105/105), public image hosting prohibited
+  until licence clarification, Pages not enabled.
+
 ### Added
 - Web atlas interface round on `feat/web-atlas-v2`: visible stop
   banner (no auxiliary-channel/GPS binding, physical

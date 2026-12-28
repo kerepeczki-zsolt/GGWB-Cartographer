@@ -28,3 +28,12 @@ Until then: no Pages, no public hosting of the card images.
 Static hosting also has no server-side authentication; owner
 login/registration would require a separate auth/backend layer
 and is not claimed by this static atlas.
+
+## Closure (2026-12-28)
+
+Decision sheet closed with the preview-image licence at explicit
+N/A on 105/105 cards. Recommendation: public hosting of the card
+images stays prohibited until condition 1 or 2 above is met;
+Pages remains NOT enabled. This is a conditional-permission path,
+not a permanent ban on publishing own code, text and aggregate
+numbers.

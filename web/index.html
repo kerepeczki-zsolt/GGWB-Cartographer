@@ -288,7 +288,10 @@ render();
 // instant classifier, blind-locked
 const annotations = [];
 const clCard = document.getElementById("cl-card");
-clCard.innerHTML = idx.cards.map((c, i) =>
+const clLockedSlices = new Set(["selected_gallery","measurement_open_set"]);
+clCard.innerHTML = idx.cards.map((c, i) => [c, i])
+  .filter(([c]) => !clLockedSlices.has(c.slice))
+  .map(([c, i]) =>
   `<option value="${i}">card ${i + 1} · ${esc(c.detector)} · ` +
   `${esc(c.slice)}</option>`).join("");
 const clLabels = [...new Set(idx.cards.flatMap(c =>
@@ -317,7 +320,11 @@ function clRender() {
         reason_code: b.dataset.label === "Mixed/70Hz-suspect"
           ? "mixed_or_70hz_suspect" : null,
         commit_sha: c.commit_sha, verified: false,
-        blind_locked: true
+        blind_locked: true,
+        gps_time: c.gps_time,
+        gps_reason_code: (c.provenance_gaps || {}).gps_time || null,
+        source_manifest_digest: c.source_manifest_digest,
+        release_tag: c.release_tag
       };
       annotations.push(ann);
       document.getElementById("cl-status").textContent =
