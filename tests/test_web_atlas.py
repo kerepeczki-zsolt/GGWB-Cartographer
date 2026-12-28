@@ -99,3 +99,20 @@ def test_exports_and_checksums():
     assert listed == card_digests
     assert INDEX["atlas_commit"] in HTML
     assert "52134297454" in INDEX["ci_status"]
+
+
+def test_stop_banner_filters_classifier_comparison():
+    for text in ("Csatorna- és GPS-kapcsolat nélkül itt megáll a fizikai",
+                 "f-epoch", "f-disputed", "f-gps", "f-licence",
+                 "f-locked", "f-q-min", "f-q-max", "f-reset",
+                 "Instant Gravity Spy classifier view",
+                 "blind-test lock", "verified=false",
+                 "Mixed/70Hz-suspect", "annotator_id",
+                 "Comparison: model vs human vs previous run",
+                 "99/105", "59/88", "Live coverage",
+                 "no server-side authentication",
+                 "No fake protection is claimed"):
+        assert text in HTML, text
+    pages = (ROOT / "web/PAGES_DECISION.md").read_text("utf-8")
+    assert "Pages NOT enabled" in pages
+    assert "CC BY-NC-ND 4.0" in pages and "CC BY 4.0" in pages

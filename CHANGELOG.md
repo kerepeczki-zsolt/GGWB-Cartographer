@@ -8,6 +8,21 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- Web atlas interface round on `feat/web-atlas-v2`: visible stop
+  banner (no auxiliary-channel/GPS binding, physical
+  identification stops), extended filters (epoch, disputed,
+  GPS N/A, licence N/A, blind-test locked, Q range) with reset,
+  blind-locked instant classifier view (labels hidden until
+  annotation, `annotator_id`, `verified=false`, JSONL export),
+  model vs human vs previous-run comparison with live coverage
+  counter and disputed-28 note, honest access section (static
+  page has no server-side authentication; real owner
+  login/registration needs a separate auth/backend layer, no
+  fake protection claimed), and `web/PAGES_DECISION.md`
+  (Pages not enabled pending licence clarification). Published
+  archive and recorded numbers untouched.
+
+### Added
 - Web atlas GPS/licence round on `feat/web-atlas-v2`: Q value
   recovered for all 105 cards from Panoptes subject metadata
   (committed snapshot `web/panoptes-provenance.json`, verified

@@ -28,6 +28,11 @@ section{margin:2rem 0}
 <body>
 <p class="version-stamp">__VERSION_STAMP__</p>
 <h1>GGWB-Cartographer — web atlas v2</h1>
+<p role="alert" style="border:3px solid #b3261e;padding:.7rem">
+<b>Stop:</b> Csatorna- és GPS-kapcsolat nélkül itt megáll a fizikai
+azonosítás. (Without auxiliary-channel and GPS binding, physical
+identification stops here; this atlas is a morphological pre-filter
+and provenance layer, not a final physical diagnosis.)</p>
 <p>Static, dependency-free diagnostic gallery generated from
 <code>gallery-index.json</code>. No external scripts, no trackers.
 Every slice keeps its honest scope badge; slices are never merged.
@@ -50,9 +55,84 @@ There is no untouched blind-test set yet.</p>
 <label>Result <select id="f-result">
 <option value="">all</option><option value="true">correct</option>
 <option value="false">wrong</option></select></label>
+<label>Epoch <select id="f-epoch"></select></label>
+<label>Disputed <select id="f-disputed">
+<option value="">all</option><option value="true">disputed (wrong)</option>
+<option value="false">not disputed</option></select></label>
+<label>GPS N/A <select id="f-gps">
+<option value="">all</option><option value="na">GPS N/A only</option>
+<option value="present">GPS present only</option></select></label>
+<label>Licence N/A <select id="f-licence">
+<option value="">all</option><option value="na">licence N/A only</option>
+<option value="present">licence present only</option></select></label>
+<label>Blind-test locked <select id="f-locked">
+<option value="">all</option><option value="locked">locked slices</option>
+<option value="open">open slices</option></select></label>
+<label>Q min <input id="f-q-min" type="number" step="any"></label>
+<label>Q max <input id="f-q-max" type="number" step="any"></label>
+<button id="f-reset" type="button">Reset filters</button>
 </div>
 <p id="count" role="status"></p>
 <div id="gallery"></div>
+</section>
+
+<section aria-label="Instant classifier view">
+<h2>Instant Gravity Spy classifier view (blind-locked)</h2>
+<p>Pick a card, label it without seeing the true or predicted label
+(blind-test lock: labels stay hidden until you annotate; this view
+never merges with the 105-card blind set or the 13-item retest).
+Annotations are local, exported as JSONL with
+<code>verified=false</code> by default.</p>
+<label>Card <select id="cl-card"></select></label>
+<label>Annotator ID <input id="cl-annotator" type="text"
+placeholder="annotator_id"></label>
+<div id="cl-view"></div>
+<div id="cl-options" role="group" aria-label="Label options"></div>
+<p id="cl-status" role="status"></p>
+<button id="cl-export" type="button">Export annotations JSONL</button>
+</section>
+
+<section aria-label="Comparison view">
+<h2>Comparison: model vs human vs previous run</h2>
+<div id="coverage"></div>
+<table>
+<tr><th>Slice</th><th>Baseline o4-v9</th><th>Experiment (exp branch)</th>
+<th>Human</th></tr>
+<tr><td>Blind 105 (checked selection)</td>
+<td>known-class 74/80, 70 Hz unseen (22 forced Power_Line)</td>
+<td>99/105, 70Hz_Line 23/25, Power_Line L1 25/25</td>
+<td>blind labelling pending</td></tr>
+<tr><td>Disputed 88 (H1, expert band)</td>
+<td>agreement 60/88, high-confidence disagreement 17</td>
+<td>agreement 59/88, high-confidence disagreement 23</td>
+<td>88/88 Power_Line expert labels, 70 Hz caveat</td></tr>
+<tr><td>Measurement 75 (unseen classes)</td>
+<td>0/75, 53.3% high-confidence forced labels</td>
+<td>0/75, 49.3% high-confidence forced labels</td>
+<td>n/a</td></tr>
+<tr><td>Open-set directing numbers</td>
+<td colspan="3">rejection 63.0% / known recognition 83.1% /
+high-confidence error 16.2%; gate 95% / 90% / at most 2% not met;
+unchanged by the experiment</td></tr>
+</table>
+<p>Disputed-note log: the 28 disputed events (20 Scattered_Light,
+8 No_Glitch model predictions against 88/88 expert Power_Line
+labels, 17 high-confidence) are a disputed zone, not proof of
+model error; see the exp-branch audit log.</p>
+</section>
+
+<section aria-label="Access and registration">
+<h2>Access, owner login and registration</h2>
+<p><b>Honest limit:</b> this is a static page. Static GitHub Pages
+has no server-side authentication, so an owner login or
+username/code registration here would be decoration, not
+protection. Real access control requires a separate auth/backend
+layer (institutional login, server-side session, audit log of
+owner actions). No fake protection is claimed: anyone with the
+files can read them, annotations stay in the browser until
+exported, and researcher connection recipes (local/institutional
+gwpy/IGWN) belong in that backend, without promising live LIGO
+login from a web form.</p>
 </section>
 
 <section aria-label="Exports and reproducibility">
@@ -107,7 +187,8 @@ document.getElementById("summary").innerHTML =
 
 const fields = [["f-slice","slice"],["f-class","true_label"],
   ["f-predicted","predicted_label"],["f-pair","confusion_pair"],
-  ["f-detector","detector"],["f-band","confidence_band"]];
+  ["f-detector","detector"],["f-band","confidence_band"],
+  ["f-epoch","epoch"]];
 for (const [id, key] of fields) {
   const values = [...new Set(idx.cards.map(c => c[key]))].sort();
   document.getElementById(id).innerHTML =
@@ -149,9 +230,22 @@ function render() {
   const ev = document.getElementById("f-event").value.trim();
   const cmin = parseFloat(document.getElementById("f-conf-min").value);
   const cmax = parseFloat(document.getElementById("f-conf-max").value);
+  const disputed = document.getElementById("f-disputed").value;
+  const gps = document.getElementById("f-gps").value;
+  const lic = document.getElementById("f-licence").value;
+  const locked = document.getElementById("f-locked").value;
+  const qmin = parseFloat(document.getElementById("f-q-min").value);
+  const qmax = parseFloat(document.getElementById("f-q-max").value);
+  const lockedSlices = new Set(["selected_gallery","measurement_open_set"]);
   const shown = idx.cards.filter(c =>
     fields.every(([, key]) => !want[key] || c[key] === want[key]) &&
     (!result || String(c.correct) === result) &&
+    (!disputed || String(!c.correct) === disputed) &&
+    (!gps || (gps === "na") === (c.gps_time === "N/A")) &&
+    (!lic || (lic === "na") === (c.licence === "N/A")) &&
+    (!locked || (locked === "locked") === lockedSlices.has(c.slice)) &&
+    (isNaN(qmin) || (typeof c.q_value === "number" && c.q_value >= qmin)) &&
+    (isNaN(qmax) || (typeof c.q_value === "number" && c.q_value <= qmax)) &&
     (!ev || c.event_id.includes(ev)) &&
     (isNaN(cmin) || (c.confidence !== null && c.confidence >= cmin)) &&
     (isNaN(cmax) || (c.confidence !== null && c.confidence <= cmax)));
@@ -168,9 +262,81 @@ function render() {
     }).join("") || "<p>No cards match. JSON fallback: gallery-index.json</p>";
 }
 for (const id of [...fields.map(f => f[0]), "f-result", "f-event",
-                  "f-conf-min", "f-conf-max"])
+                  "f-conf-min", "f-conf-max", "f-disputed", "f-gps",
+                  "f-licence", "f-locked", "f-q-min", "f-q-max"])
   document.getElementById(id).addEventListener("input", render);
+document.getElementById("f-reset").addEventListener("click", () => {
+  for (const el of document.querySelectorAll(".filters select, .filters input"))
+    el.value = "";
+  render();
+});
 render();
+
+// coverage counter
+{
+  const count = (fn) => idx.cards.filter(fn).length;
+  document.getElementById("coverage").innerHTML =
+    "<p>Live coverage: H1 " + count(c => c.detector === "H1") +
+    " · L1 " + count(c => c.detector === "L1") +
+    " · wrong/disputed " + count(c => !c.correct) +
+    " · GPS N/A " + count(c => c.gps_time === "N/A") +
+    " · licence N/A " + count(c => c.licence === "N/A") +
+    " · No_Glitch true " + count(c => c.true_label === "No_Glitch") +
+    " of " + idx.cards.length + " cards</p>";
+}
+
+// instant classifier, blind-locked
+const annotations = [];
+const clCard = document.getElementById("cl-card");
+clCard.innerHTML = idx.cards.map((c, i) =>
+  `<option value="${i}">card ${i + 1} · ${esc(c.detector)} · ` +
+  `${esc(c.slice)}</option>`).join("");
+const clLabels = [...new Set(idx.cards.flatMap(c =>
+  [c.true_label, c.predicted_label]))].sort()
+  .concat(["70Hz_Line", "Uncertain", "Mixed/70Hz-suspect"]);
+function clRender() {
+  const c = idx.cards[Number(clCard.value)];
+  const img = images[c.card_id];
+  document.getElementById("cl-view").innerHTML =
+    (img && img !== "N/A"
+      ? `<img loading="lazy" alt="Spectrogram cache preview, labels hidden" src="${img}">`
+      : "<p>Image: N/A</p>") +
+    `<p class="meta">detector: ${esc(c.detector)} · epoch: ${esc(c.epoch)}` +
+    ` · Q value: ${esc(c.q_value)} · GPS time: ${esc(c.gps_time)}` +
+    ` · commit: ${esc(c.commit_sha)} · true/predicted label: ` +
+    `hidden (blind-test lock)</p>`;
+  document.getElementById("cl-options").innerHTML =
+    clLabels.map(l => `<button type="button" data-label="${esc(l)}">` +
+      `${esc(l)}</button>`).join(" ");
+  for (const b of document.querySelectorAll("#cl-options button"))
+    b.addEventListener("click", () => {
+      const ann = {
+        event_id: c.event_id, card_id: c.card_id,
+        annotator_id: document.getElementById("cl-annotator").value || "N/A",
+        label: b.dataset.label,
+        reason_code: b.dataset.label === "Mixed/70Hz-suspect"
+          ? "mixed_or_70hz_suspect" : null,
+        commit_sha: c.commit_sha, verified: false,
+        blind_locked: true
+      };
+      annotations.push(ann);
+      document.getElementById("cl-status").textContent =
+        annotations.length + " annotation(s); last: " + ann.label +
+        " (verified=false). True label was " + c.true_label +
+        ", model predicted " + c.predicted_label + ".";
+    });
+}
+clCard.addEventListener("input", clRender);
+clRender();
+document.getElementById("cl-export").addEventListener("click", () => {
+  const blob = new Blob([annotations.map(a => JSON.stringify(a)).join("\n")],
+    {type: "application/x-ndjson"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "atlas-annotations.jsonl";
+  a.click();
+  URL.revokeObjectURL(a.href);
+});
 
 const cite = [
   "GGWB-Cartographer web atlas v2",
