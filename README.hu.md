@@ -55,11 +55,17 @@ Opcionális csomagok: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
 > `pipeline/`, `framework/`, nem automatikus `tests/` fájlok, korai
 > szöveges jelentések) átkerült az
 > [`archive/legacy-experiments/`](archive/legacy-experiments/README.hu.md)
-> mappába, és az eredeti helyükről törölve lettek. A bináris régi anyag —
-> 2 200 szimulált `.npy` tömb a `LIGO_Gold_Standard/` és
-> `LIGO_VALIDATED_DATA/` mappákban, `v12_deep_model.pth`, `logs/*.png` —
-> még az eredeti helyén van, mert a feltöltési út csak UTF-8 szöveget
-> fogad. Mindez csak történeti anyag: rögzített helyi útvonalak,
+> mappába, és az eredeti helyükről törölve lettek. A bináris régi anyag
+> (2 200 szimulált `.npy` tömb, `v12_deep_model.pth`, `logs/*.png`;
+> összesen 2 203 fájl) egyetlen jelölt archív csomagba került:
+> `ggwb-legacy-archive-2026-12-28.zip` (78 478 805 bájt, SHA-256
+> `5bd75a4515f8500a0af857715fe26a8c166f4ee9dad3fc92807288ba700527e9`, fájlonkénti jegyzékkel, 2 203/2 203 ellenőrző összeg
+> egyezik), 2026-12-28-án elkészítve kiadási csatolmánynak; lásd
+> [`audit_log/2026-12-28-legacy-archive-package.md`](audit_log/2026-12-28-legacy-archive-package.md).
+> Amíg a csatolmány közzététele és az egyetlen eltávolító commit meg
+> nem történik, az eredeti fájlok még az eredeti helyükön vannak — a
+> feltöltési út csak UTF-8 szöveget fogad, és 2 203 fájlt egy
+> commitban törölni nem tud. Mindez csak történeti anyag: rögzített helyi útvonalak,
 > szintetikus adat és meghaladott állítások; **nem** része a jelenlegi
 > rendszernek, a tesztek nem fedik, eredményként nem hivatkozható.
 > Lásd a [docs/LEGACY.md](docs/LEGACY.md) fájlt. A karbantartott kód a

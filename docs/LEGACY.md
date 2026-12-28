@@ -65,10 +65,23 @@ not finally deleted, and preserved for the record. The manifest
 (per-directory and per-class counts, sizes, origin, reason, git
 reference) is `audit_log/2026-12-27-legacy-npy-manifest.json`.
 
-Status: manifest recorded, removal pending. The files still sit at
-their original paths because the connector path would need one
-approval window per file (2,200 windows), which is not acceptable.
-The planned route is a release archive plus a single local git
-commit; the files remain in git history either way. Until that
-commit lands, treat this section and the manifest as the
-authoritative warning: these arrays are historical material only.
+Status (2026-12-28): the single archive package is built and
+verified — `ggwb-legacy-archive-2026-12-28.zip`, 78,478,805 bytes,
+SHA-256 `5bd75a4515f8500a0af857715fe26a8c166f4ee9dad3fc92807288ba700527e9`, containing all 2,200 `.npy` arrays plus
+`v12_deep_model.pth` and `logs/*.png` (2,203 files), a
+`README-LEGACY-NOT-USED.md` stating origin and why the material is
+not used, and `MANIFEST.json` with per-file SHA-256 checksums
+(2,203/2,203 verified after packing). Record:
+`audit_log/2026-12-28-legacy-archive-package.md`. The speculative
+technosignature material is not in the package; it stays separate in
+`speculative/` with its own labelling.
+
+Removal from the main branch is still pending, honestly: the package
+must first be published as a release asset (the 78 MB binary cannot
+travel through the UTF-8 text upload path), and physical removal
+needs a single local git commit by the repository owner, because the
+available upload path deletes only one file at a time
+(2,203 separate commits), which is not acceptable. No history rewrite is planned;
+the files remain in git history either way. Until that commit lands,
+treat this section and the manifest as the authoritative warning:
+these arrays are historical material only, not used anywhere.

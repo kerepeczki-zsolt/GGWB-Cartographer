@@ -56,11 +56,17 @@ Optional extras: `pip install -e ".[spectrogram]"` (GWpy, matplotlib),
 > `pipeline/`, `framework/`, non-automated `tests/` files, early text
 > reports) have been moved into
 > [`archive/legacy-experiments/`](archive/legacy-experiments/README.md)
-> and removed from their original paths. The binary legacy artefacts —
-> 2,200 simulated `.npy` arrays in `LIGO_Gold_Standard/` and
-> `LIGO_VALIDATED_DATA/`, `v12_deep_model.pth`, `logs/*.png` — still
-> remain at their original paths because the upload path accepts UTF-8
-> text only. All of this is historical material only: hard-coded local
+> and removed from their original paths. The binary legacy artefacts
+> (2,200 simulated `.npy` arrays, `v12_deep_model.pth`, `logs/*.png`;
+> 2,203 files) have been collected into a single labelled archive
+> package, `ggwb-legacy-archive-2026-12-28.zip` (78,478,805 bytes,
+> SHA-256 `5bd75a4515f8500a0af857715fe26a8c166f4ee9dad3fc92807288ba700527e9`, per-file manifest inside, 2,203/2,203 checksums
+> verified), built 2026-12-28 for publication as a release asset; see
+> [`audit_log/2026-12-28-legacy-archive-package.md`](audit_log/2026-12-28-legacy-archive-package.md).
+> Until that asset is published and the single removal commit lands,
+> the original files still sit at their original paths — the upload
+> path accepts UTF-8 text only and cannot delete 2,203 files in one
+> commit. All of this is historical material only: hard-coded local
 > paths, synthetic data and superseded claims; **not** part of the
 > current system, not covered by the tests, and must not be cited as
 > results. See [docs/LEGACY.md](docs/LEGACY.md). The maintained code is

@@ -8,6 +8,16 @@ with an `-experimental` suffix while the system is not finished.
 ## [Unreleased]
 
 ### Added
+- Legacy archive package built and verified (2026-12-28):
+  `ggwb-legacy-archive-2026-12-28.zip`, 78,478,805 bytes, SHA-256
+  `5bd75a4515f8500a0af857715fe26a8c166f4ee9dad3fc92807288ba700527e9` — all 2,200 legacy `.npy` arrays plus `v12_deep_model.pth`
+  and `logs/*.png` (2,203 files) in one labelled package with origin
+  note and per-file manifest (2,203/2,203 checksums verified).
+  Recorded in `audit_log/2026-12-28-legacy-archive-package.md`;
+  README (EN/HU) and `docs/LEGACY.md` updated. Publication as a
+  release asset and the single removal commit are still pending;
+  the original files remain at their original paths until then, and
+  no reported number changed.
 - `tests/test_golden_inference.py` + `tests/golden_inference.json`:
   golden-inference regression test (4 fixed spectrograms, top-1/
   top-3/logit tolerance, verified restore, fixed seed); skips
