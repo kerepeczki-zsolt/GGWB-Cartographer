@@ -7,6 +7,16 @@ with an `-experimental` suffix while the system is not finished.
 
 ## [Unreleased]
 
+### Added
+- Channel lexicon descriptive reference layer on the web atlas:
+  frozen extract `web/channel-lexicon.json`
+  (frozen-2026-12-28), mandatory not-diagnostic-evidence label,
+  channel-family hints (lines mains/magnetic, Scattered_Light
+  seismic/mirror-motion, No_Glitch detector-state/noise-level),
+  annotation export fields `lexicon_ref`,
+  `channel_family_hint`, `diagnostic_status: unverified_no_aux`.
+  No live wiki dependency in CI.
+
 ### Fixed
 - Web atlas classifier gates: blind-test locked slices
   (`selected_gallery`, `measurement_open_set`) are excluded from

@@ -38,6 +38,16 @@ and provenance layer, not a final physical diagnosis.)</p>
 Every slice keeps its honest scope badge; slices are never merged.
 There is no untouched blind-test set yet.</p>
 
+<section aria-label="Channel lexicon">
+<h2>Channel lexicon (Wiki.js reference)</h2>
+<p><b>Csak leírás — nem diagnosztikai bizonyíték (GPS/idősor-illesztés és segédcsatorna-hozzáférés nélkül).</b></p>
+<p>Descriptive reference layer only, frozen extract
+<code>channel-lexicon.json</code> version frozen-2026-12-28;
+diagnostic_status: unverified_no_aux. Channel-family hints:
+lines (Power_Line, 70Hz_Line) mains/magnetic; Scattered_Light
+seismic/mirror-motion; No_Glitch detector-state/noise-level.
+No live wiki dependency.</p>
+</section>
 <section id="summary" aria-label="Summary slices"></section>
 
 <section aria-label="Filters">
@@ -324,7 +334,13 @@ function clRender() {
         gps_time: c.gps_time,
         gps_reason_code: (c.provenance_gaps || {}).gps_time || null,
         source_manifest_digest: c.source_manifest_digest,
-        release_tag: c.release_tag
+        release_tag: c.release_tag,
+        lexicon_ref: "wiki.js-channel-lexicon@frozen-2026-12-28",
+        channel_family_hint: ({Power_Line:"mains/magnetic",
+          "70Hz_Line":"mains/magnetic",
+          Scattered_Light:"seismic/mirror-motion",
+          No_Glitch:"detector-state/noise-level"})[b.dataset.label] || null,
+        diagnostic_status: "unverified_no_aux"
       };
       annotations.push(ann);
       document.getElementById("cl-status").textContent =

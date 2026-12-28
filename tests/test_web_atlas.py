@@ -82,7 +82,7 @@ def test_exports_and_checksums():
     first = json.loads(lines[0])
     assert first["card_id"] == INDEX["cards"][0]["card_id"]
     sums = (ROOT / "web/SHA256SUMS").read_text("utf-8").splitlines()
-    assert len(sums) == 112  # 7 exports + 105 cards
+    assert len(sums) == 113  # 8 exports + 105 cards
     # SHA256SUMS covers the JSONL manifest and every card image
     # without listing itself (no circular reference), and the
     # export hashes verify against the committed files.
@@ -129,3 +129,15 @@ def test_classifier_gates_locked_verified_export():
                  "source_manifest_digest: c.source_manifest_digest",
                  "release_tag: c.release_tag"):
         assert text in HTML, text
+
+
+def test_channel_lexicon_descriptive_only():
+    assert "Csak leírás — nem diagnosztikai bizonyíték" in HTML
+    assert "unverified_no_aux" in HTML
+    for text in ("lexicon_ref", "channel_family_hint",
+                 "diagnostic_status", "mains/magnetic",
+                 "seismic/mirror-motion", "detector-state/noise-level"):
+        assert text in HTML, text
+    lex = json.loads((ROOT / "web/channel-lexicon.json").read_text("utf-8"))
+    assert lex["diagnostic_status"] == "unverified_no_aux"
+    assert lex["lexicon_version"] == "frozen-2026-12-28"
