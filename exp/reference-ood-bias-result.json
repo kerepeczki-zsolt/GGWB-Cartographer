@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-28",
+  "status": "diagnostic, not adopted",
+  "reference_filtering": {
+    "sure_reference_counts": {
+      "Power_Line": 40,
+      "70Hz_Line": 40,
+      "Scattered_Light": 30,
+      "No_Glitch": 30,
+      "Power_Line_H1_O3": 20
+    },
+    "blind_test_counts_locked": {
+      "Power_Line": 25,
+      "70Hz_Line": 25,
+      "Scattered_Light": 20,
+      "No_Glitch": 20,
+      "Power_Line_H1_O3": 15
+    },
+    "disputed_band_excluded_from_reference": {
+      "n": 28,
+      "expert_band": "blind expert band 0.50-0.69 volunteer majority; not consensus ground truth",
+      "by_model_top1": {
+        "Scattered_Light": 20,
+        "No_Glitch": 8
+      },
+      "high_confidence_ge_0.90": 17,
+      "reason": "blind expert band, not consensus ground truth; kept as disputed zone only"
+    },
+    "proven_subpopulations": "0/40 proven; experimental subpopulation labels are not promoted to sure reference",
+    "overlap": {
+      "ref_blind": 0,
+      "ref_measurement": 0,
+      "blind_measurement": 0
+    }
+  },
+  "ood": {
+    "recorded_directing": {
+      "rejection": 0.6298969072164948,
+      "known_recognition": 0.8313341493268054,
+      "high_confidence_error": 0.1618556701030928
+    },
+    "pre_registered_bar": {
+      "rejection_min": 0.95,
+      "known_recognition_min": 0.9,
+      "high_confidence_error_max": 0.02,
+      "improvement_requires": "high_confidence_error < 0.162 at known_recognition >= 0.831"
+    },
+    "bar_met": false,
+    "best_arm_at_recorded_recognition": {
+      "arm": "A_raw",
+      "validation_quantile": 0.01,
+      "n_unknown": 970,
+      "rejected": 55,
+      "rejection": 0.05670103092783505,
+      "n_known": 8170,
+      "known_recognition": 0.8505507955936352,
+      "closed_accuracy": 0.8602203182374542,
+      "high_confidence_accepted_unknown": 332,
+      "high_confidence_error": 0.3422680412371134
+    },
+    "measurement75_cause": {
+      "true_labels_unseen_in_training": {
+        "1080Lines": 34,
+        "1400Ripples": 1,
+        "Air_Compressor": 11,
+        "Light_Modulation": 1,
+        "Scratchy": 18,
+        "Violin_Mode": 8,
+        "Wandering_Line": 2
+      },
+      "top1_in_true_label": 0,
+      "mean_max_prob": 0.8275777101516724,
+      "frac_max_prob_ge_0.90": 0.5333333333333333,
+      "pred_counts": {
+        "No_Glitch": 38,
+        "Scattered_Light": 13,
+        "Repeating_Blips": 13,
+        "Power_Line": 3,
+        "Koi_Fish": 2,
+        "Extremely_Loud": 6
+      },
+      "cause": "closed-set forced labelling of unseen classes; confidence is not evidence of membership"
+    },
+    "verdict": "no OOD arm adopted; threshold not retuned on disputed or measurement slices"
+  },
+  "bias_diagnosis": {
+    "era_detector_q_table": {
+      "Power_Line": {
+        "reference": {
+          "n": 40,
+          "ifo": {
+            "L1": 40
+          },
+          "q": {
+            "45.25": 17,
+            "22.63": 16,
+            "11.31": 5,
+            "5.66": 2
+          }
+        },
+        "blind_test": {
+          "n": 25,
+          "ifo": {
+            "L1": 25
+          },
+          "q": {
+            "45.25": 14,
+            "22.63": 8,
+            "11.31": 3
+          }
+        }
+      },
+      "70Hz_Line": {
+        "reference": {
+          "n": 40,
+          "ifo": {
+            "L1": 32,
+            "H1": 8
+          },
+          "q": {
+            "22.63": 18,
+            "45.25": 22
+          }
+        },
+        "blind_test": {
+          "n": 25,
+          "ifo": {
+            "L1": 20,
+            "H1": 5
+          },
+          "q": {
+            "22.63": 7,
+            "45.25": 18
+          }
+        }
+      },
+      "Scattered_Light": {
+        "reference": {
+          "n": 30,
+          "ifo": {
+            "H1": 30
+          },
+          "q": {
+            "45.25": 27,
+            "22.63": 3
+          }
+        },
+        "blind_test": {
+          "n": 20,
+          "ifo": {
+            "H1": 20
+          },
+          "q": {
+            "45.25": 18,
+            "22.63": 2
+          }
+        }
+      },
+      "No_Glitch": {
+        "reference": {
+          "n": 30,
+          "ifo": {
+            "H1": 30
+          },
+          "q": {
+            "45.25": 1,
+            "22.63": 15,
+            "11.31": 8,
+            "5.66": 6
+          }
+        },
+        "blind_test": {
+          "n": 20,
+          "ifo": {
+            "H1": 20
+          },
+          "q": {
+            "5.66": 5,
+            "45.25": 2,
+            "11.31": 10,
+            "22.63": 3
+          }
+        }
+      },
+      "Power_Line_H1_O3": {
+        "reference": {
+          "n": 20,
+          "ifo": {
+            "H1": 20
+          },
+          "q": {
+            "45.25": 19,
+            "22.63": 1
+          }
+        },
+        "blind_test": {
+          "n": 15,
+          "ifo": {
+            "H1": 15
+          },
+          "q": {
+            "45.25": 15
+          }
+        }
+      }
+    },
+    "detector_era_bias": [
+      "Power_Line reference/blind all L1; Scattered_Light control all H1",
+      "Power_Line H1 supplement is O3 era, not O4 evidence",
+      "O4 H1 Power_Line disjoint consensus material = 0",
+      "No_Glitch control H1 O4a/ER15, no O4b in selection"
+    ],
+    "separation": "Power_Line reference/blind are all L1 while Scattered_Light and No_Glitch controls are all H1, and the H1 Power_Line supplement is O3; detector/era effect cannot be separated from morphology with this material (O4 H1 Power_Line = 0)"
+  },
+  "limits": {
+    "gps_time": "N/A",
+    "gps_reason_code": "missing_in_source",
+    "verified": false,
+    "diagnostic_status": "unverified_no_aux",
+    "pages": "disabled pending licence clarification"
+  }
+}
